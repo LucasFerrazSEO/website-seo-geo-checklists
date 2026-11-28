@@ -1,0 +1,104 @@
+id: MKT
+slug: 08-marketing
+titulo: Marketing do site
+pedido_original: true
+introducao: Itens verificáveis de presença e aquisição. Não promete posição nem resultado.
+itens:
+- id: MKT-01
+  etapa: Base
+  item: Definir metas e indicadores (sessões orgânicas, conversões, custo por contato)
+  prioridade: obrigatorio
+  porque: sem meta não se sabe se o marketing funciona
+  fontes: []
+- id: MKT-02
+  etapa: Base
+  item: Mapear quem aparece no Google e nas IAs para as buscas do negócio
+  prioridade: recomendado
+  porque: mostra o padrão do que já é escolhido
+  fontes: []
+- id: MKT-03
+  etapa: Base
+  item: Montar o plano de conteúdo por intenção de busca, com calendário
+  prioridade: recomendado
+  porque: conteúdo sem plano repete assunto e canibaliza
+  fontes:
+  - g-helpful
+- id: MKT-04
+  etapa: Base
+  item: Criar e verificar o Perfil da Empresa no Google seguindo as diretrizes (negócio com atendimento
+    local)
+  prioridade: obrigatorio
+  porque: é a vitrine no Maps e na busca local
+  fontes:
+  - gbp
+- id: MKT-05
+  etapa: Base
+  item: Criar perfis nas redes com o mesmo nome, mesma descrição e link do site
+  prioridade: recomendado
+  porque: coerência de nome e dados reforça a entidade
+  fontes: []
+- id: MKT-06
+  etapa: SEO
+  item: Revisar o SEO técnico pelos checklists de criação e de performance
+  prioridade: recomendado
+  porque: base técnica antes de conteúdo
+  fontes: []
+- id: MKT-07
+  etapa: SEO
+  item: Revisar título, headings, conteúdo e links internos de cada página
+  prioridade: recomendado
+  porque: é o SEO da página
+  fontes:
+  - g-starter
+- id: MKT-08
+  etapa: SEO
+  item: Buscar links e menções em diretórios, parceiros e imprensa, sem comprar links
+  prioridade: obrigatorio
+  porque: comprar link que passa PageRank viola as políticas do Google
+  fontes:
+  - g-spam
+- id: MKT-09
+  etapa: SEO
+  item: Revisar conteúdo antigo a cada trimestre
+  prioridade: recomendado
+  porque: dado e preço velhos perdem confiança
+  fontes: []
+- id: MKT-10
+  etapa: GEO
+  item: Rodar o checklist de GEO e visibilidade em IA
+  prioridade: recomendado
+  porque: ser recomendado pelas IAs depende de base técnica e de entidade
+  fontes: []
+- id: MKT-11
+  etapa: E-mail
+  item: Montar lista de e-mail só com consentimento e descadastro em um clique
+  prioridade: recomendado
+  porque: é exigência dos provedores para envio em volume
+  fontes:
+  - g-sender
+  - lgpd
+- id: MKT-12
+  etapa: Mídia paga
+  item: Se houver mídia paga, medir pelo mesmo evento-chave do orgânico
+  prioridade: opcional
+  porque: permite comparar canais com a mesma régua
+  fontes:
+  - ga4-key
+- id: MKT-13
+  etapa: Medição
+  item: Usar UTMs padronizadas em campanhas e links externos
+  prioridade: recomendado
+  porque: sem UTM a origem vira "direto"
+  fontes: []
+- id: MKT-14
+  etapa: Medição
+  item: Gerar relatório mensal com o mesmo recorte
+  prioridade: recomendado
+  porque: comparação só vale com a mesma régua
+  fontes: []
+- id: MKT-15
+  etapa: Medição
+  item: Revisar o plano a cada trimestre com base no dado
+  prioridade: recomendado
+  porque: substitui o "ajustar conforme o necessário" por uma data
+  fontes: []

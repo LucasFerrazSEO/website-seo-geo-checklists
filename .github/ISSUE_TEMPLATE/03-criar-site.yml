@@ -1,0 +1,63 @@
+name: 03 · Criar um site
+description: Da estratégia ao site pronto para lançar, com SEO, acessibilidade e medição embutidos.
+title: '[SIT] Criar um site: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Da estratégia ao site pronto para lançar, com SEO, acessibilidade e medição embutidos.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/03-criar-site.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/03-criar-site.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Estratégia
+    options:
+    - label: SIT-01 · Obrigatório. Definir o objetivo do site e a conversão principal (formulário, WhatsApp, ligação, venda).
+    - label: SIT-02 · Recomendado. Definir o público e a intenção de busca de cada página principal.
+    - label: SIT-03 · Recomendado. Fazer a pesquisa de palavras-chave e atribuir uma intenção por URL.
+    - label: SIT-04 · Obrigatório. Desenhar a arquitetura de páginas e as URLs legíveis antes do layout.
+    - label: SIT-05 · Opcional. Definir tom de voz e identidade da marca.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Conteúdo
+    options:
+    - label: SIT-06 · Obrigatório. Criar as páginas base (Home, Sobre, Serviços ou Produtos, Contato, Política de privacidade,
+        Termos).
+    - label: SIT-07 · Recomendado. Mostrar os dados da empresa (razão social, CNPJ, endereço, contato) no rodapé ou no Sobre.
+    - label: SIT-08 · Obrigatório. Escrever título e meta description únicos por página.
+    - label: SIT-09 · Recomendado. Organizar o texto com headings que descrevem cada seção.
+    - label: SIT-10 · Recomendado. Usar imagens com alt descritivo, largura e altura definidas e formato moderno.
+    - label: SIT-11 · Obrigatório. Escrever conteúdo útil para pessoas, com autor e fonte quando houver dado.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Técnico
+    options:
+    - label: SIT-12 · Obrigatório. Servir tudo em HTTPS com uma versão canônica (com ou sem www) e 301 para ela.
+    - label: SIT-13 · Obrigatório. Testar o site no celular como primeira versão.
+    - label: SIT-14 · Recomendado. Publicar dados estruturados (Organization ou LocalBusiness) e validar no Teste de pesquisa
+        aprimorada.
+    - label: SIT-15 · Obrigatório. Publicar sitemap.xml com lastmod real e robots.txt sem bloquear CSS e JS.
+    - label: SIT-16 · Recomendado. Configurar os cabeçalhos de segurança pelo checklist de segurança.
+    - label: SIT-17 · Recomendado. Atingir a faixa boa de Core Web Vitals nas páginas principais.
+    - label: SIT-18 · Recomendado. Configurar cache de página e otimização de imagem (no WordPress, por plugin ou tema).
+    - label: SIT-19 · Recomendado. Seguir WCAG 2.2 nível AA nas páginas principais.
+    - label: SIT-20 · Obrigatório. Proteger formulários contra spam e testar a entrega de cada um.
+    - label: SIT-21 · Recomendado. Criar página 404 útil que devolve status 404 de verdade.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Medição
+    options:
+    - label: SIT-22 · Obrigatório. Instalar GA4 com eventos-chave de conversão e verificar o Search Console, tudo depois do
+        consentimento.
+    - label: SIT-23 · Opcional. Instalar mapa de calor ou gravação de sessão.

@@ -1,0 +1,23 @@
+id,etapa,item,prioridade,porque,fontes,status
+SEG-01,Acesso,"Ativar dois fatores em registrador, hospedagem, CMS, Cloudflare, e-mail e Search Console.",obrigatorio,Senha sozinha não basta.,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html,Não iniciada
+SEG-02,Acesso,"Usar senhas longas e únicas em gerenciador de senhas, sem troca periódica forçada sem motivo.",obrigatorio,O NIST pede ao menos 15 caracteres quando a senha é o único fator e proíbe troca periódica sem indício de vazamento.,https://pages.nist.gov/800-63-4/sp800-63b.html,Não iniciada
+SEG-03,Acesso,Dar a cada pessoa um usuário próprio com o mínimo de permissão.,obrigatorio,Limita o estrago de uma conta vazada.,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html,Não iniciada
+SEG-04,Acesso,Remover acessos de ex-funcionários e ex-fornecedores.,obrigatorio,Acesso esquecido é porta aberta.,,Não iniciada
+SEG-05,Acesso,Usar SSH com chave e sem login de root por senha.,recomendado,Fecha a força bruta no servidor.,,Não iniciada
+SEG-06,Software,"Manter CMS, plugins, temas e PHP em versão com suporte, com atualização automática de segurança.",obrigatorio,Falha já corrigida pelo fabricante continua aberta em quem não atualiza.,https://wordpress.org/documentation/article/manage-plugins/ https://www.php.net/supported-versions.php,Não iniciada
+SEG-07,Software,Remover plugins e temas sem uso; nunca usar pirata.,obrigatorio,Código parado também é explorado.,https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+SEG-08,Software,Acompanhar avisos de vulnerabilidade dos plugins instalados.,recomendado,Dá para agir antes do ataque.,,Não iniciada
+SEG-09,Configuração,Ligar HTTPS com HSTS.,obrigatorio,Impede o rebaixamento para HTTP.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security,Não iniciada
+SEG-10,Configuração,"Configurar CSP, X-Content-Type-Options, Referrer-Policy, frame-ancestors e Permissions-Policy.",recomendado,"Reduzem XSS, clickjacking e vazamento de dados.",https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy,Não iniciada
+SEG-11,Configuração,Desligar a edição de arquivos pelo painel do WordPress (DISALLOW_FILE_EDIT).,recomendado,Invasor no painel não edita PHP.,https://developer.wordpress.org/advanced-administration/wordpress/wp-config/ https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+SEG-12,Configuração,Deixar wp-config.php e .env fora da pasta pública ou bloqueados.,obrigatorio,Guardam senha do banco e chaves.,https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+SEG-13,Configuração,Desligar o XML-RPC se não for usado.,recomendado,É alvo frequente de força bruta.,https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+SEG-14,Configuração,Limitar tentativas de login (no WAF ou no servidor).,recomendado,Corta força bruta.,,Não iniciada
+SEG-15,Configuração,Validar formulários no servidor e bloquear upload de arquivo executável.,obrigatorio,É a base contra injeção.,https://owasp.org/Top10/2025/0x00_2025-Introduction/,Não iniciada
+SEG-16,Configuração,Impedir execução de PHP na pasta de uploads.,recomendado,Arquivo enviado não vira código rodando.,https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+SEG-17,Monitorar,Configurar monitor de disponibilidade com alerta.,recomendado,Você sabe da queda antes do cliente.,,Não iniciada
+SEG-18,Monitorar,Usar verificação de integridade de arquivos ou scanner de malware.,recomendado,Acha alteração silenciosa.,,Não iniciada
+SEG-19,Monitorar,Deixar os alertas do Search Console chegando a um e-mail lido.,obrigatorio,O Google avisa invasão e problema de indexação.,https://support.google.com/webmasters/answer/9008080,Não iniciada
+SEG-20,Monitorar,Manter logs com retenção suficiente para investigar (sugestão: 90 dias).,recomendado,Invasão costuma ser descoberta semanas depois.,,Não iniciada
+SEG-21,Monitorar,"Manter backup 3-2-1 testado, pelo checklist de backup.",obrigatorio,É o seguro de todos os outros itens.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+SEG-22,Revisão,Fazer uma revisão anual usando o OWASP ASVS nível 1 como régua.,opcional,Régua pública e completa.,https://owasp.org/www-project-application-security-verification-standard/,Não iniciada

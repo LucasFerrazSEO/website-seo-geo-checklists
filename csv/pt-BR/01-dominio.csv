@@ -1,0 +1,19 @@
+id,etapa,item,prioridade,porque,fontes,status
+DOM-01,Antes de escolher,"Conferir se o nome está livre no registro do domínio (Registro.br para .br, registrador para .com e outros).",obrigatorio,Sem isso não há o que registrar.,https://registro.br/dominio/regras/,Não iniciada
+DOM-02,Antes de escolher,"Pesquisar o nome na base de marcas do INPI, na classe da atividade.",obrigatorio,Marca registrada por outro pode levar à disputa e à perda do domínio.,https://www.gov.br/inpi/pt-br/servicos/marcas,Não iniciada
+DOM-03,Antes de escolher,Conferir o nome empresarial e o nome fantasia já usados no CNPJ.,recomendado,Evita usar um nome que já identifica outra empresa.,,Não iniciada
+DOM-04,Antes de escolher,Conferir se o mesmo @ está livre nas redes que o negócio vai usar.,recomendado,Nome igual em todo lugar facilita achar e citar a marca.,,Não iniciada
+DOM-05,Antes de escolher,"Escolher a extensão (.com.br, .com ou outra) pelo público e pelas regras de quem pode registrar.",recomendado,O .br tem regras próprias de titularidade.,https://registro.br/dominio/regras/,Não iniciada
+DOM-06,Antes de escolher,"Evitar hífen, número e grafia difícil de ditar.",opcional,"O domínio é falado em telefone, rádio e conversa.",,Não iniciada
+DOM-07,Registro,"Registrar no CPF ou CNPJ do dono do negócio, nunca no do desenvolvedor ou da agência.",obrigatorio,Quem consta como titular é quem controla o domínio.,https://registro.br/dominio/regras/ https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en,Não iniciada
+DOM-08,Registro,"Usar e-mail de contato que não dependa do próprio domínio, e um segundo contato.",obrigatorio,"Avisos de vencimento chegam a esse e-mail; se o domínio cair, o e-mail cai junto.",https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en,Não iniciada
+DOM-09,Registro,Ativar autenticação em dois fatores na conta do registrador.,obrigatorio,A conta do registrador controla o DNS de tudo.,,Não iniciada
+DOM-10,Registro,Escolher o prazo do registro e ligar a renovação automática com cartão válido.,obrigatorio,Prazo longo e renovação automática reduzem o risco de vencer; não é atalho de SEO.,https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en,Não iniciada
+DOM-11,Registro,"Ativar a privacidade dos dados do titular quando o registrador oferecer (no .br, conferir o que o Registro.br publica).",recomendado,Reduz spam e golpe com os dados do titular.,https://registro.br/politica-de-privacidade/ https://www.icann.org/rdap,Não iniciada
+DOM-12,Registro,Manter o bloqueio de transferência ligado.,recomendado,Dificulta a transferência do domínio sem autorização.,https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy,Não iniciada
+DOM-13,Registro,"Guardar acesso, data de vencimento e comprovante em um cofre de senhas da empresa.",recomendado,A informação não pode morar só na cabeça de uma pessoa.,,Não iniciada
+DOM-14,DNS,"Decidir onde o DNS vai ficar (registrador, hospedagem ou Cloudflare) e anotar.",obrigatorio,Quem não sabe onde está o DNS não resolve uma queda.,,Não iniciada
+DOM-15,DNS,"Apontar os registros A, AAAA ou CNAME para a hospedagem e testar.",obrigatorio,É o que liga o domínio ao site.,,Não iniciada
+DOM-16,DNS,"Criar os registros de e-mail (MX, SPF, DKIM, DMARC) pelo checklist de e-mail do domínio.",obrigatorio,E-mail sem autenticação cai no spam ou é falsificado.,https://support.google.com/a/answer/81126,Não iniciada
+DOM-17,DNS,Ativar o DNSSEC no provedor de DNS e conferir o registro DS no registro do domínio.,recomendado,Protege contra respostas de DNS falsificadas.,https://registro.br/dominio/regras/ https://developers.cloudflare.com/dns/dnssec/,Não iniciada
+DOM-18,DNS,Criar lembrete próprio 60 e 30 dias antes do vencimento.,recomendado,O lembrete do registrador pode ir para um e-mail que ninguém lê.,,Não iniciada

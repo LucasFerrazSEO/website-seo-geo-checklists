@@ -1,0 +1,19 @@
+id,etapa,item,prioridade,porque,fontes,status
+MEM-01,Preparação,"Manter um documento de emergência com acessos (no cofre) e contatos de suporte de registrador, hospedagem, Cloudflare e desenvolvedor.",obrigatorio,Na emergência ninguém acha senha.,,Não iniciada
+MEM-02,Preparação,Manter backup recente fora do servidor com restauração testada.,obrigatorio,É a saída de quase toda emergência.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+MEM-03,Preparação,Configurar monitor de disponibilidade avisando por dois canais.,recomendado,Um canal falha justo na hora.,,Não iniciada
+MEM-04,Triagem,"Confirmar o problema de fora (outra rede, outro aparelho) e anotar a hora.",obrigatorio,Evita perseguir problema local.,,Não iniciada
+MEM-05,Triagem,"Achar a camada: domínio vencido, DNS, Cloudflare, servidor ou aplicação.",obrigatorio,Cada camada tem um dono e uma correção.,,Não iniciada
+MEM-06,Triagem,Conferir as páginas de status da Cloudflare e da hospedagem.,recomendado,A falha pode ser do fornecedor.,https://www.cloudflarestatus.com/,Não iniciada
+MEM-07,Triagem,"Conferir a última mudança (publicação, atualização de plugin) e desfazer.",obrigatorio,A causa costuma ser a última coisa que mudou.,,Não iniciada
+MEM-08,Por sintoma,"Site fora com erro 5xx: ler o log de erro, conferir recursos e desativar o último plugin (no WordPress, renomear a pasta ou usar o modo de recuperação).",recomendado,Isola a causa sem apagar nada.,https://make.wordpress.org/core/2019/04/16/fatal-error-recovery-mode-in-5-2/,Não iniciada
+MEM-09,Por sintoma,Erro de certificado: conferir validade e o modo SSL da Cloudflare.,recomendado,Certificado vencido ou modo errado são as causas comuns.,https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/,Não iniciada
+MEM-10,Por sintoma,"Domínio parou de resolver: conferir vencimento, congelamento e nameservers.",obrigatorio,"É a queda que leva tudo junto, inclusive e-mail.",https://registro.br/dominio/regras/,Não iniciada
+MEM-11,Por sintoma,Site lento ou fora por excesso de acesso: ligar o modo I'm Under Attack ou regra de limite de taxa.,recomendado,Segura ataque enquanto se investiga.,https://developers.cloudflare.com/fundamentals/reference/under-attack-mode/ https://developers.cloudflare.com/waf/rate-limiting-rules/,Não iniciada
+MEM-12,Por sintoma,Site invadido: seguir o checklist de site hackeado.,obrigatorio,Tem ordem própria.,,Não iniciada
+MEM-13,Por sintoma,"Queda brusca no Google: conferir ações manuais, problemas de segurança e noindex ou robots.txt acidental.",recomendado,São as causas que dependem só de você.,https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops https://support.google.com/webmasters/answer/9044175,Não iniciada
+MEM-14,Por sintoma,"E-mail parou: conferir MX, SPF e DKIM.",recomendado,E-mail depende do DNS tanto quanto o site.,https://www.rfc-editor.org/info/rfc7208,Não iniciada
+MEM-15,Durante,"Se o site precisar ficar fora, responder 503 com Retry-After, nunca página de erro com status 200.",recomendado,"O Google trata 503 como temporário; a orientação vale para 1 a 2 dias, poucos dias no máximo.",https://developers.google.com/search/docs/crawling-indexing/pause-online-business,Não iniciada
+MEM-16,Durante,Avisar clientes e equipe por outro canal.,recomendado,Silêncio na queda custa mais que a queda.,,Não iniciada
+MEM-17,Depois,"Escrever o registro do incidente (causa, correção, prevenção).",obrigatorio,"Sem registro, o mesmo erro volta.",https://csrc.nist.gov/pubs/sp/800/61/r3/final,Não iniciada
+MEM-18,Depois,Acompanhar o Search Console nos dias seguintes.,recomendado,Queda longa gera erro de rastreamento.,https://developers.google.com/search/docs/crawling-indexing/http-network-errors,Não iniciada

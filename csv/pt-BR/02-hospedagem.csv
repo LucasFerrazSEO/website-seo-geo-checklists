@@ -1,0 +1,20 @@
+id,etapa,item,prioridade,porque,fontes,status
+HOS-01,Requisitos,"Definir o tipo (compartilhada, VPS, gerenciada ou estática) pelo tráfego e pela tecnologia do site.",obrigatorio,O tipo errado vira lentidão ou custo sem uso.,,Não iniciada
+HOS-02,Requisitos,Conferir se o plano roda as versões de PHP e banco que o CMS pede.,obrigatorio,Versão antiga deixa o CMS sem atualização de segurança.,https://wordpress.org/about/requirements/ https://www.php.net/supported-versions.php,Não iniciada
+HOS-03,Requisitos,Conferir a localização do servidor e a latência para onde está o público.,recomendado,Distância pesa no tempo de resposta.,,Não iniciada
+HOS-04,Requisitos,Conferir certificado TLS gratuito com renovação automática.,obrigatorio,Certificado vencido derruba o acesso e a confiança.,,Não iniciada
+HOS-05,Requisitos,"Conferir o backup do plano: frequência, retenção, onde fica e se o cliente restaura sozinho.",obrigatorio,Backup que só o suporte restaura atrasa toda emergência.,,Não iniciada
+HOS-06,Requisitos,Conferir acesso por SFTP ou SSH (não FTP sem criptografia).,recomendado,FTP sem TLS manda a senha em texto aberto.,,Não iniciada
+HOS-07,Requisitos,"Ler os limites do contrato (CPU, memória, inodes, e-mails por hora).",recomendado,Limite estourado tira o site do ar sem aviso.,,Não iniciada
+HOS-08,Requisitos,Conferir canais e horário do suporte e se há garantia de disponibilidade por escrito.,recomendado,A emergência não espera o horário comercial.,,Não iniciada
+HOS-09,Requisitos,Conferir proteção contra DDoS ou compatibilidade com proxy na frente (ex.: Cloudflare).,recomendado,Ataque de volume derruba servidor sem proteção.,https://developers.cloudflare.com/dns/proxy-status/,Não iniciada
+HOS-10,Requisitos,Ler a política de cancelamento e de exportação dos arquivos.,recomendado,Sair do fornecedor sem perder o site.,,Não iniciada
+HOS-11,Contratação,Contratar no nome e no e-mail do dono do negócio.,obrigatorio,O dono precisa controlar o servidor.,,Não iniciada
+HOS-12,Contratação,Ativar autenticação em dois fatores no painel.,obrigatorio,"O painel dá acesso a arquivos, banco e e-mail.",,Não iniciada
+HOS-13,Contratação,"Criar um usuário para cada pessoa ou fornecedor, sem dividir a senha principal.",recomendado,Dá para tirar o acesso de um sem trocar o de todos.,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html,Não iniciada
+HOS-14,Configuração,Desligar FTP sem TLS e usar SFTP ou SSH com chave.,recomendado,Fecha uma porta de vazamento de senha.,,Não iniciada
+HOS-15,Configuração,Instalar o certificado e testar HTTPS com e sem www.,obrigatorio,Base de segurança e requisito de navegador.,https://developers.google.com/search/blog/2014/08/https-as-ranking-signal,Não iniciada
+HOS-16,Configuração,Selecionar uma versão de PHP com suporte ativo.,obrigatorio,Versão sem suporte não recebe correção de segurança.,https://www.php.net/supported-versions.php,Não iniciada
+HOS-17,Configuração,Desligar a listagem de diretórios.,recomendado,Evita expor arquivos que não deveriam ser públicos.,https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html,Não iniciada
+HOS-18,Configuração,Ligar logs de acesso e de erro com retenção.,recomendado,Sem log não se descobre como alguém entrou.,,Não iniciada
+HOS-19,Configuração,"Ativar um backup fora do servidor, pelo checklist de backup.",obrigatorio,O backup no mesmo servidor some junto com ele.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada

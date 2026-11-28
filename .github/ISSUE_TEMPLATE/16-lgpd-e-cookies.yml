@@ -1,0 +1,57 @@
+name: 16 · LGPD e cookies
+description: Todo site com formulário trata dado pessoal. Este checklist não substitui orientação jurídica.
+title: '[LGP] LGPD e cookies: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Todo site com formulário trata dado pessoal. Este checklist não substitui orientação jurídica.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/16-lgpd-e-cookies.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/16-lgpd-e-cookies.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Transparência
+    options:
+    - label: LGP-01 · Obrigatório. Publicar política de privacidade com controlador, finalidades, bases legais, direitos e
+        canal de contato.
+    - label: LGP-02 · Recomendado. Indicar o encarregado ou o canal de comunicação com o titular.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Cookies
+    options:
+    - label: LGP-03 · Obrigatório. Banner em que recusar é tão fácil quanto aceitar; cookie não necessário só depois do consentimento.
+    - label: LGP-04 · Recomendado. Manter inventário de cookies e tags.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Formulários
+    options:
+    - label: LGP-05 · Obrigatório. Pedir só o dado necessário e dizer para que serve.
+    - label: LGP-06 · Recomendado. Definir quanto tempo o lead fica guardado e como é excluído.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Registro
+    options:
+    - label: LGP-07 · Recomendado. Guardar o registro do consentimento.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Fornecedores
+    options:
+    - label: LGP-08 · Recomendado. Conferir os termos de quem trata dado por você (hospedagem, CRM, e-mail).
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Incidente
+    options:
+    - label: LGP-09 · Recomendado. Ter o roteiro de comunicação de incidente à ANPD e aos titulares.

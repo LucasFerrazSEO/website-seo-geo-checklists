@@ -1,0 +1,68 @@
+name: 15 · Performance e Core Web Vitals
+description: A parte de velocidade do site, medida com os limites publicados para Core Web Vitals.
+title: '[PER] Performance e Core Web Vitals: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'A parte de velocidade do site, medida com os limites publicados para Core Web Vitals.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/15-performance-core-web-vitals.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/15-performance-core-web-vitals.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Medir
+    options:
+    - label: PER-01 · Obrigatório. Ler os dados de campo (relatório de Core Web Vitals, CrUX) e os de laboratório (PageSpeed
+        Insights).
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Metas
+    options:
+    - label: PER-02 · Obrigatório. Atingir LCP, INP e CLS na faixa boa no percentil 75.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Imagem
+    options:
+    - label: PER-03 · Recomendado. Não usar lazy-load na imagem do LCP e dar prioridade alta a ela.
+    - label: PER-04 · Obrigatório. Definir largura e altura em toda imagem e embed.
+    - label: PER-05 · Recomendado. Servir WebP ou AVIF com srcset.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Entrega
+    options:
+    - label: PER-06 · Recomendado. Usar cache de página, cache de navegador e CDN.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Scripts
+    options:
+    - label: PER-07 · Recomendado. Auditar scripts de terceiros e adiar o que não é crítico.
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Fontes
+    options:
+    - label: PER-08 · Recomendado. Usar font-display e pré-carregar só a fonte principal.
+- type: checkboxes
+  id: etapa-7
+  attributes:
+    label: Servidor
+    options:
+    - label: PER-09 · Recomendado. Medir o TTFB e corrigir servidor ou cache.
+- type: checkboxes
+  id: etapa-8
+  attributes:
+    label: Rotina
+    options:
+    - label: PER-10 · Recomendado. Medir de novo a cada troca de tema ou plugin.

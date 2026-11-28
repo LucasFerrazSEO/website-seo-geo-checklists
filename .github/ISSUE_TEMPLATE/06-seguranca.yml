@@ -1,0 +1,64 @@
+name: 06 · Segurança do servidor e do site
+description: Acesso, software, configuração e monitoramento, com régua externa (OWASP, NIST, documentação do WordPress).
+title: '[SEG] Segurança do servidor e do site: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Acesso, software, configuração e monitoramento, com régua externa (OWASP, NIST, documentação do WordPress).
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/06-seguranca.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/06-seguranca.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Acesso
+    options:
+    - label: SEG-01 · Obrigatório. Ativar dois fatores em registrador, hospedagem, CMS, Cloudflare, e-mail e Search Console.
+    - label: SEG-02 · Obrigatório. Usar senhas longas e únicas em gerenciador de senhas, sem troca periódica forçada sem motivo.
+    - label: SEG-03 · Obrigatório. Dar a cada pessoa um usuário próprio com o mínimo de permissão.
+    - label: SEG-04 · Obrigatório. Remover acessos de ex-funcionários e ex-fornecedores.
+    - label: SEG-05 · Recomendado. Usar SSH com chave e sem login de root por senha.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Software
+    options:
+    - label: SEG-06 · Obrigatório. Manter CMS, plugins, temas e PHP em versão com suporte, com atualização automática de segurança.
+    - label: SEG-07 · Obrigatório. Remover plugins e temas sem uso; nunca usar pirata.
+    - label: SEG-08 · Recomendado. Acompanhar avisos de vulnerabilidade dos plugins instalados.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Configuração
+    options:
+    - label: SEG-09 · Obrigatório. Ligar HTTPS com HSTS.
+    - label: SEG-10 · Recomendado. Configurar CSP, X-Content-Type-Options, Referrer-Policy, frame-ancestors e Permissions-Policy.
+    - label: SEG-11 · Recomendado. Desligar a edição de arquivos pelo painel do WordPress (DISALLOW_FILE_EDIT).
+    - label: SEG-12 · Obrigatório. Deixar wp-config.php e .env fora da pasta pública ou bloqueados.
+    - label: SEG-13 · Recomendado. Desligar o XML-RPC se não for usado.
+    - label: SEG-14 · Recomendado. Limitar tentativas de login (no WAF ou no servidor).
+    - label: SEG-15 · Obrigatório. Validar formulários no servidor e bloquear upload de arquivo executável.
+    - label: SEG-16 · Recomendado. Impedir execução de PHP na pasta de uploads.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Monitorar
+    options:
+    - label: SEG-17 · Recomendado. Configurar monitor de disponibilidade com alerta.
+    - label: SEG-18 · Recomendado. Usar verificação de integridade de arquivos ou scanner de malware.
+    - label: SEG-19 · Obrigatório. Deixar os alertas do Search Console chegando a um e-mail lido.
+    - label: 'SEG-20 · Recomendado. Manter logs com retenção suficiente para investigar (sugestão: 90 dias).'
+    - label: SEG-21 · Obrigatório. Manter backup 3-2-1 testado, pelo checklist de backup.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Revisão
+    options:
+    - label: SEG-22 · Opcional. Fazer uma revisão anual usando o OWASP ASVS nível 1 como régua.

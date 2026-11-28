@@ -1,0 +1,58 @@
+name: 09 · Manutenção periódica
+description: Organizada por frequência, para virar rotina com dono e data.
+title: '[MPE] Manutenção periódica: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Organizada por frequência, para virar rotina com dono e data.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/09-manutencao-periodica.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/09-manutencao-periodica.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Semanal
+    options:
+    - label: MPE-01 · Obrigatório. Aplicar atualizações de segurança de CMS e plugins, com backup antes.
+    - label: MPE-02 · Obrigatório. Conferir que o backup rodou.
+    - label: MPE-03 · Obrigatório. Olhar alertas do Search Console e do monitor de disponibilidade.
+    - label: MPE-04 · Recomendado. Testar o formulário principal.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Mensal
+    options:
+    - label: MPE-05 · Recomendado. Aplicar as demais atualizações, primeiro em homologação.
+    - label: 'MPE-06 · Recomendado. Ler Search Console e GA4: cliques, conversões e páginas que caíram.'
+    - label: MPE-07 · Recomendado. Procurar links quebrados e redirects em cadeia.
+    - label: MPE-08 · Recomendado. Conferir erros 404 e 5xx no Search Console ou nos logs.
+    - label: MPE-09 · Recomendado. Revisar usuários e acessos.
+    - label: MPE-10 · Opcional. Limpar spam de comentários e formulários, revisões e dados temporários.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Trimestral
+    options:
+    - label: MPE-11 · Obrigatório. Testar a restauração do backup em ambiente separado.
+    - label: MPE-12 · Recomendado. Ler o relatório de Core Web Vitals.
+    - label: MPE-13 · Recomendado. Revisar conteúdo antigo (datas, preços, fatos).
+    - label: MPE-14 · Recomendado. Trocar plugins abandonados pelo autor.
+    - label: MPE-15 · Recomendado. Conferir dados estruturados no Teste de pesquisa aprimorada.
+    - label: MPE-16 · Recomendado. Conferir robots.txt e regras de robôs de IA na Cloudflare.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Anual
+    options:
+    - label: MPE-17 · Obrigatório. Conferir renovação de domínio, hospedagem e certificado e os dados do titular.
+    - label: MPE-18 · Recomendado. Revisar política de privacidade e cookies.
+    - label: MPE-19 · Obrigatório. Conferir a versão do PHP e o fim do suporte.
+    - label: MPE-20 · Recomendado. Fazer a auditoria de segurança completa.
+    - label: MPE-21 · Opcional. Revisar a acessibilidade das páginas principais.

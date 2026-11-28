@@ -1,0 +1,61 @@
+name: 18 · GEO e visibilidade em IA (técnico)
+description: A camada técnica para o site poder ser lido e citado por buscadores com IA. Entidade e prova social estão nos
+  checklists do repositório a-empresa-que-a-ia-recomenda. Nenhum item garante citação.
+title: '[GEO] GEO e visibilidade em IA (técnico): '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'A camada técnica para o site poder ser lido e citado por buscadores com IA. Entidade e prova social estão nos
+      checklists do repositório a-empresa-que-a-ia-recomenda. Nenhum item garante citação.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/18-geo-visibilidade-em-ia.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/18-geo-visibilidade-em-ia.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Acesso
+    options:
+    - label: GEO-01 · Obrigatório. Decidir no robots.txt quais robôs de IA liberar, separando busca (OAI-SearchBot, Claude-SearchBot,
+        PerplexityBot) de treino.
+    - label: GEO-02 · Obrigatório. Conferir que a Cloudflare ou o WAF não bloqueiam esses robôs sem querer.
+    - label: GEO-03 · Recomendado. Entregar o conteúdo principal no HTML, sem depender de JavaScript.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Google
+    options:
+    - label: GEO-04 · Obrigatório. Garantir que a página é indexável e pode ter snippet (não há requisito extra para AI Overviews
+        e AI Mode).
+    - label: GEO-05 · Recomendado. Evitar nosnippet e max-snippet:0 nas páginas que devem ser citadas.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Entidade
+    options:
+    - label: GEO-06 · Recomendado. Publicar Organization ou Person com sameAs coerentes.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Bing
+    options:
+    - label: GEO-07 · Recomendado. Manter o site no Bing Webmaster Tools.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Arquivos
+    options:
+    - label: GEO-08 · Opcional. Avaliar o llms.txt como opcional (proposta sem adoção declarada pelos buscadores).
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Medição
+    options:
+    - label: GEO-09 · Recomendado. Medir citação com protocolo repetível e datado.
+    - label: GEO-10 · Opcional. Ler os logs para ver quais robôs de IA visitam o site.

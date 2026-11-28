@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these checklists, please cite them as below. Se você usar estes checklists, cite conforme abaixo."
+title: "website-seo-geo-checklists: checklists de SEO, GEO e operação de sites"
+version: 1.0.0
+date-released: 2026-11-28
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+url: "https://lucasferraz.com"
+repository-code: "https://github.com/LucasFerrazSEO/website-seo-geo-checklists"
+keywords:
+  - checklist
+  - SEO
+  - GEO
+  - website security
+  - website maintenance
+  - Cloudflare
+  - WordPress

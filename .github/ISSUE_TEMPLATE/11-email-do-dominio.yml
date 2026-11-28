@@ -1,0 +1,64 @@
+name: 11 · E-mail do domínio (SPF, DKIM, DMARC)
+description: Autenticação de e-mail é exigência dos grandes provedores e proteção contra golpe com o nome da empresa.
+title: '[EML] E-mail do domínio (SPF, DKIM, DMARC): '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Autenticação de e-mail é exigência dos grandes provedores e proteção contra golpe com o nome da empresa.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/11-email-do-dominio.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/11-email-do-dominio.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Provedor
+    options:
+    - label: EML-01 · Recomendado. Escolher o provedor de e-mail sem depender só da hospedagem compartilhada.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: DNS
+    options:
+    - label: EML-02 · Obrigatório. Configurar e testar os registros MX.
+    - label: EML-03 · Obrigatório. Publicar um único registro SPF por domínio, com até 10 consultas de DNS.
+    - label: EML-04 · Obrigatório. Ativar DKIM no provedor, com chave de 2048 bits quando suportado.
+    - label: EML-05 · Obrigatório. Publicar DMARC começando em p=none com relatório e subir para quarantine ou reject.
+    - label: EML-06 · Obrigatório. Incluir no SPF e no DKIM todo serviço que envia em nome do domínio (site, CRM, newsletter).
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Site
+    options:
+    - label: EML-07 · Recomendado. Enviar e-mails do site por SMTP autenticado, não pela função mail() do servidor.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: DNS
+    options:
+    - label: EML-08 · Recomendado. Em domínios que não enviam e-mail, publicar SPF v=spf1 -all e DMARC p=reject.
+    - label: EML-09 · Opcional. Publicar MTA-STS e TLS-RPT.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Teste
+    options:
+    - label: EML-10 · Obrigatório. Enviar para Gmail e Outlook e conferir no cabeçalho spf=pass, dkim=pass e dmarc=pass.
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Envio em volume
+    options:
+    - label: EML-11 · Recomendado. Seguir as exigências para envio em volume (descadastro em um clique, taxa de spam baixa).
+- type: checkboxes
+  id: etapa-7
+  attributes:
+    label: Monitorar
+    options:
+    - label: EML-12 · Recomendado. Ler os relatórios de DMARC.

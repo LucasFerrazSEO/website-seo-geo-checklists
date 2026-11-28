@@ -1,0 +1,3655 @@
+{
+ "versao": "1.0.0",
+ "idioma": "pt-BR",
+ "licenca": "CC-BY-4.0",
+ "fontes": {
+  "anpd-cookies": {
+   "conferida_em": "2026-11-28",
+   "nota": "PDF não extraído; versão e data conferidas pela notícia da ANPD",
+   "titulo": "ANPD, guia orientativo de cookies (v1.0, out. 2022)",
+   "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf"
+  },
+  "anpd-incidente": {
+   "conferida_em": "2026-11-28",
+   "nota": "3 dias úteis",
+   "titulo": "ANPD, comunicado de incidente de segurança (Resolução CD/ANPD nº 15/2024)",
+   "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis"
+  },
+  "anthropic-bots": {
+   "conferida_em": "2026-11-28",
+   "nota": "ClaudeBot, Claude-User, Claude-SearchBot",
+   "titulo": "Anthropic, crawlers",
+   "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+  },
+  "bing": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Bing Webmaster Tools",
+   "url": "https://www.bing.com/webmasters/about"
+  },
+  "cdc": {
+   "conferida_em": "2026-11-28",
+   "nota": "arrependimento em 7 dias",
+   "titulo": "Código de Defesa do Consumidor, art. 49",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  "certbr-inc": {
+   "conferida_em": "2026-11-28",
+   "nota": "cert@cert.br em cópia",
+   "titulo": "CERT.br, recomendações para notificação de incidentes",
+   "url": "https://cert.br/docs/notificacoes/"
+  },
+  "cf-ai": {
+   "conferida_em": "2026-11-28",
+   "nota": "fontes divergem: a documentação diz que vem tudo liberado; o changelog de 01/07/2026 diz que domínio novo, desde 15/09/2026, bloqueia treino e agente em páginas com anúncio. Conferir no painel",
+   "titulo": "Cloudflare, bloqueio de robôs de IA (AI Crawl Control)",
+   "url": "https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/"
+  },
+  "cf-attack": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Under Attack mode",
+   "url": "https://developers.cloudflare.com/fundamentals/reference/under-attack-mode/"
+  },
+  "cf-bfm": {
+   "conferida_em": "2026-11-28",
+   "nota": "pode desafiar tráfego de API e de app",
+   "titulo": "Cloudflare, Bot Fight Mode",
+   "url": "https://developers.cloudflare.com/bots/get-started/bot-fight-mode/"
+  },
+  "cf-cache": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Cache Rules",
+   "url": "https://developers.cloudflare.com/cache/how-to/cache-rules/"
+  },
+  "cf-crawler": {
+   "conferida_em": "2026-11-28",
+   "nota": "usa IndexNow",
+   "titulo": "Cloudflare, Crawler Hints",
+   "url": "https://developers.cloudflare.com/cache/advanced-configuration/crawler-hints/"
+  },
+  "cf-dnssec": {
+   "conferida_em": "2026-11-28",
+   "nota": "o DS vai no registrador",
+   "titulo": "Cloudflare, DNSSEC",
+   "url": "https://developers.cloudflare.com/dns/dnssec/"
+  },
+  "cf-early": {
+   "conferida_em": "2026-11-28",
+   "nota": "só em HTTP/2 e HTTP/3",
+   "titulo": "Cloudflare, Early Hints",
+   "url": "https://developers.cloudflare.com/cache/advanced-configuration/early-hints/"
+  },
+  "cf-email": {
+   "conferida_em": "2026-11-28",
+   "nota": "vem ligado no cadastro",
+   "titulo": "Cloudflare, Email Address Obfuscation",
+   "url": "https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"
+  },
+  "cf-fonts": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare Fonts",
+   "url": "https://developers.cloudflare.com/speed/optimization/content/fonts/"
+  },
+  "cf-hotlink": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Hotlink Protection",
+   "url": "https://developers.cloudflare.com/waf/tools/scrape-shield/hotlink-protection/"
+  },
+  "cf-hsts": {
+   "conferida_em": "2026-11-28",
+   "nota": "aviso: tirar HTTPS com HSTS ativo deixa o site inacessível",
+   "titulo": "Cloudflare, HSTS",
+   "url": "https://developers.cloudflare.com/ssl/edge-certificates/additional-options/http-strict-transport-security/"
+  },
+  "cf-https": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Always Use HTTPS",
+   "url": "https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/"
+  },
+  "cf-lockdown": {
+   "conferida_em": "2026-11-28",
+   "nota": "ainda existe, mas a Cloudflare recomenda regras personalizadas",
+   "titulo": "Cloudflare, Zone Lockdown",
+   "url": "https://developers.cloudflare.com/waf/tools/zone-lockdown/"
+  },
+  "cf-online": {
+   "conferida_em": "2026-11-28",
+   "nota": "usa o Internet Archive",
+   "titulo": "Cloudflare, Always Online",
+   "url": "https://developers.cloudflare.com/cache/how-to/always-online/"
+  },
+  "cf-proxy": {
+   "conferida_em": "2026-11-28",
+   "nota": "só A, AAAA e CNAME passam pelo proxy",
+   "titulo": "Cloudflare, proxy status",
+   "url": "https://developers.cloudflare.com/dns/proxy-status/"
+  },
+  "cf-rate": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, rate limiting rules",
+   "url": "https://developers.cloudflare.com/waf/rate-limiting-rules/"
+  },
+  "cf-rewrites": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Automatic HTTPS Rewrites",
+   "url": "https://developers.cloudflare.com/ssl/edge-certificates/additional-options/automatic-https-rewrites/"
+  },
+  "cf-rocket": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Rocket Loader",
+   "url": "https://developers.cloudflare.com/speed/optimization/content/rocket-loader/"
+  },
+  "cf-ssl": {
+   "conferida_em": "2026-11-28",
+   "nota": "recomenda Full ou Full (strict)",
+   "titulo": "Cloudflare, modos de criptografia SSL/TLS",
+   "url": "https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/"
+  },
+  "cf-status": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare Status",
+   "url": "https://www.cloudflarestatus.com/"
+  },
+  "cf-tls": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, Minimum TLS Version",
+   "url": "https://developers.cloudflare.com/ssl/edge-certificates/additional-options/minimum-tls/"
+  },
+  "cf-waf": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Cloudflare, WAF custom rules",
+   "url": "https://developers.cloudflare.com/waf/custom-rules/"
+  },
+  "cisa-backup": {
+   "conferida_em": "2026-11-28",
+   "nota": "regra 3-2-1",
+   "titulo": "CISA, Back Up Business Data",
+   "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+  },
+  "crux": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Chrome UX Report",
+   "url": "https://developer.chrome.com/docs/crux"
+  },
+  "dec7962": {
+   "conferida_em": "2026-11-28",
+   "nota": "informações obrigatórias em comércio eletrônico",
+   "titulo": "Decreto 7.962/2013",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm"
+  },
+  "emag": {
+   "conferida_em": "2026-11-28",
+   "nota": "modelo do governo; referência, não obrigação para empresa privada",
+   "titulo": "eMAG 3.1",
+   "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/modelo-de-acessibilidade"
+  },
+  "g-503": {
+   "conferida_em": "2026-11-28",
+   "nota": "503 para 1 a 2 dias",
+   "titulo": "Google, pausar ou desativar o site",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/pause-online-business"
+  },
+  "g-ai": {
+   "conferida_em": "2026-11-28",
+   "nota": "sem requisito técnico adicional",
+   "titulo": "Google, AI features and your website",
+   "url": "https://developers.google.com/search/docs/appearance/ai-features"
+  },
+  "g-coa": {
+   "conferida_em": "2026-11-28",
+   "nota": "redirects por pelo menos 180 dias",
+   "titulo": "Search Console, ferramenta Mudança de endereço",
+   "url": "https://support.google.com/webmasters/answer/9370220"
+  },
+  "g-cwv": {
+   "conferida_em": "2026-11-28",
+   "nota": "LCP até 2,5 s, INP até 200 ms, CLS até 0,1",
+   "titulo": "web.dev, Web Vitals",
+   "url": "https://web.dev/articles/vitals"
+  },
+  "g-dkim": {
+   "conferida_em": "2026-11-28",
+   "nota": "chave de 2048 bits quando o provedor de DNS suporta",
+   "titulo": "Google Workspace, configurar DKIM",
+   "url": "https://support.google.com/a/answer/180504"
+  },
+  "g-dmarc": {
+   "conferida_em": "2026-11-28",
+   "nota": "recomenda começar com p=none",
+   "titulo": "Google Workspace, configurar DMARC",
+   "url": "https://support.google.com/a/answer/10032169"
+  },
+  "g-drops": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, queda de tráfego na Busca",
+   "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  "g-hacked": {
+   "conferida_em": "2026-11-28",
+   "nota": "o antigo guia de site hackeado do Search Central dá 404",
+   "titulo": "Google, Prevent abuse on your site",
+   "url": "https://developers.google.com/search/docs/monitor-debug/security"
+  },
+  "g-helpful": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, conteúdo útil e feito para pessoas",
+   "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  "g-https": {
+   "conferida_em": "2026-11-28",
+   "nota": "a página atual de HTTPS do Search Central não existe mais; sinal declarado leve",
+   "titulo": "Google, HTTPS como sinal de ranqueamento (blog, 2014)",
+   "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal"
+  },
+  "g-images": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, SEO para imagens",
+   "url": "https://developers.google.com/search/docs/appearance/google-images"
+  },
+  "g-manual": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Search Console, relatório de ações manuais",
+   "url": "https://support.google.com/webmasters/answer/9044175"
+  },
+  "g-mobile": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, indexação mobile-first",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+  },
+  "g-move": {
+   "conferida_em": "2026-11-28",
+   "nota": "redirects por pelo menos 1 ano",
+   "titulo": "Google, Site moves with URL changes",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+  },
+  "g-removals": {
+   "conferida_em": "2026-11-28",
+   "nota": "remoção temporária de cerca de seis meses",
+   "titulo": "Search Console, ferramenta de remoções",
+   "url": "https://support.google.com/webmasters/answer/9689846"
+  },
+  "g-robots": {
+   "conferida_em": "2026-11-28",
+   "nota": "robots.txt não esconde página do índice",
+   "titulo": "Google, introdução ao robots.txt",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+  },
+  "g-sec-report": {
+   "conferida_em": "2026-11-28",
+   "nota": "revisão de alguns dias a algumas semanas",
+   "titulo": "Search Console, relatório Problemas de segurança",
+   "url": "https://support.google.com/webmasters/answer/9044101"
+  },
+  "g-sender": {
+   "conferida_em": "2026-11-28",
+   "nota": "todos: SPF ou DKIM; acima de 5.000 mensagens por dia para Gmail: SPF, DKIM e DMARC",
+   "titulo": "Google, diretrizes para remetentes de e-mail",
+   "url": "https://support.google.com/a/answer/81126"
+  },
+  "g-sitemap": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, criar e enviar sitemap",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+  },
+  "g-spam": {
+   "conferida_em": "2026-11-28",
+   "nota": "compra e venda de links",
+   "titulo": "Google, políticas de spam",
+   "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  },
+  "g-starter": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, SEO Starter Guide",
+   "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  "g-status": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, como os códigos HTTP afetam o rastreamento",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors"
+  },
+  "g-title": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, links de título",
+   "url": "https://developers.google.com/search/docs/appearance/title-link"
+  },
+  "g-url": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, estrutura de URL",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/url-structure"
+  },
+  "ga4-gsc": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "GA4, integração com Search Console",
+   "url": "https://support.google.com/analytics/answer/10737381"
+  },
+  "ga4-key": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "GA4, eventos-chave",
+   "url": "https://support.google.com/analytics/answer/9267568"
+  },
+  "ga4-ret": {
+   "conferida_em": "2026-11-28",
+   "nota": "opções de 2 e 14 meses",
+   "titulo": "GA4, retenção de dados",
+   "url": "https://support.google.com/analytics/answer/7667196"
+  },
+  "gbp": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, diretrizes do Perfil da Empresa",
+   "url": "https://support.google.com/business/answer/3038177"
+  },
+  "gsc-verify": {
+   "conferida_em": "2026-11-28",
+   "nota": "propriedade de domínio exige DNS",
+   "titulo": "Search Console, verificar propriedade",
+   "url": "https://support.google.com/webmasters/answer/9008080"
+  },
+  "hsts-preload": {
+   "conferida_em": "2026-11-28",
+   "nota": "requisitos para entrar na lista de preload",
+   "titulo": "HSTS Preload List",
+   "url": "https://hstspreload.org/"
+  },
+  "icann-rdap": {
+   "conferida_em": "2026-11-28",
+   "nota": "RDAP substitui o WHOIS nos gTLDs",
+   "titulo": "ICANN, RDAP",
+   "url": "https://www.icann.org/rdap"
+  },
+  "icann-reg": {
+   "conferida_em": "2026-11-28",
+   "nota": "ao menos dois avisos antes de vencer, cerca de um mês e uma semana antes",
+   "titulo": "ICANN, lembretes de renovação (ERRP)",
+   "url": "https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en"
+  },
+  "icann-transfer": {
+   "conferida_em": "2026-11-28",
+   "nota": "bloqueio de 60 dias após registro e troca de titular; a GNSO recomendou em 2025 eliminar esse bloqueio, adoção não confirmada",
+   "titulo": "ICANN, Transfer Policy",
+   "url": "https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy"
+  },
+  "indexnow": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "IndexNow, documentação",
+   "url": "https://www.indexnow.org/documentation"
+  },
+  "inpi": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "INPI, marcas (busca e guia básico)",
+   "url": "https://www.gov.br/inpi/pt-br/servicos/marcas"
+  },
+  "lbi": {
+   "conferida_em": "2026-11-28",
+   "nota": "acessibilidade obrigatória em sites de empresas",
+   "titulo": "Lei 13.146/2015, art. 63",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+  },
+  "lcp": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "web.dev, otimizar LCP",
+   "url": "https://web.dev/articles/optimize-lcp"
+  },
+  "lgpd": {
+   "conferida_em": "2026-11-28",
+   "nota": "art. 48: comunicação de incidente",
+   "titulo": "Lei 13.709/2018 (LGPD)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "mdn-csp": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "MDN, Content-Security-Policy",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy"
+  },
+  "mdn-hsts": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "MDN, Strict-Transport-Security",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security"
+  },
+  "nist-61": {
+   "conferida_em": "2026-11-28",
+   "nota": "resposta a incidentes",
+   "titulo": "NIST SP 800-61 Rev. 3 (abril de 2025)",
+   "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  },
+  "nist-63b": {
+   "conferida_em": "2026-11-28",
+   "nota": "15 caracteres para senha como fator único; sem troca periódica obrigatória",
+   "titulo": "NIST SP 800-63B Rev. 4",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  "openai-bots": {
+   "conferida_em": "2026-11-28",
+   "nota": "OAI-SearchBot (busca) e GPTBot (treino) independentes",
+   "titulo": "OpenAI, crawlers",
+   "url": "https://platform.openai.com/docs/bots"
+  },
+  "owasp-asvs": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "OWASP ASVS 5.0.0",
+   "url": "https://owasp.org/www-project-application-security-verification-standard/"
+  },
+  "owasp-auth": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "OWASP, Authentication Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+  },
+  "owasp-headers": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "OWASP, HTTP Headers Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
+  },
+  "owasp-top10": {
+   "conferida_em": "2026-11-28",
+   "nota": "edição 2025 confirmada; lista das categorias não lida na página",
+   "titulo": "OWASP Top 10:2025",
+   "url": "https://owasp.org/Top10/2025/0x00_2025-Introduction/"
+  },
+  "perplexity-bots": {
+   "conferida_em": "2026-11-28",
+   "nota": "PerplexityBot não é usado para treino",
+   "titulo": "Perplexity, crawlers",
+   "url": "https://docs.perplexity.ai/guides/bots"
+  },
+  "php-ver": {
+   "conferida_em": "2026-11-28",
+   "nota": "8.4 e 8.5 com suporte ativo em 28/11/2026",
+   "titulo": "PHP, versões com suporte",
+   "url": "https://www.php.net/supported-versions.php"
+  },
+  "psi": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "PageSpeed Insights",
+   "url": "https://pagespeed.web.dev/"
+  },
+  "rb": {
+   "conferida_em": "2026-11-28",
+   "nota": "página em JavaScript; texto conferido só por trecho de busca, reler antes de publicar",
+   "titulo": "Registro.br, regras do domínio .br",
+   "url": "https://registro.br/dominio/regras/"
+  },
+  "rb-whois": {
+   "conferida_em": "2026-11-28",
+   "nota": "idem: dados publicados do titular pessoa física conferidos só por trecho de busca",
+   "titulo": "Registro.br, política de privacidade",
+   "url": "https://registro.br/politica-de-privacidade/"
+  },
+  "rfc6376": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "RFC 6376, DKIM",
+   "url": "https://www.rfc-editor.org/info/rfc6376"
+  },
+  "rfc7208": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "RFC 7208, SPF",
+   "url": "https://www.rfc-editor.org/info/rfc7208"
+  },
+  "rfc8461": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "RFC 8461, MTA-STS",
+   "url": "https://www.rfc-editor.org/info/rfc8461"
+  },
+  "rfc9989": {
+   "conferida_em": "2026-11-28",
+   "nota": "a RFC 7489 está obsoleta; 9990 e 9991 tratam dos relatórios",
+   "titulo": "RFC 9989, DMARC (substitui a RFC 7489)",
+   "url": "https://www.rfc-editor.org/info/rfc9989"
+  },
+  "rich-test": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "Google, Teste de pesquisa aprimorada",
+   "url": "https://search.google.com/test/rich-results"
+  },
+  "safe-browsing": {
+   "conferida_em": "2026-11-28",
+   "nota": "página em JavaScript, função não lida",
+   "titulo": "Google Transparency Report, Navegação segura",
+   "url": "https://transparencyreport.google.com/safe-browsing/search"
+  },
+  "schema-org": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "schema.org, Organization",
+   "url": "https://schema.org/Organization"
+  },
+  "wcag22": {
+   "conferida_em": "2026-11-28",
+   "nota": "edição atual de 12/12/2024",
+   "titulo": "W3C, WCAG 2.2",
+   "url": "https://www.w3.org/TR/WCAG22/"
+  },
+  "wp-auto": {
+   "conferida_em": "2026-11-28",
+   "nota": "desde a versão 5.5",
+   "titulo": "WordPress, gerenciar plugins (atualização automática)",
+   "url": "https://wordpress.org/documentation/article/manage-plugins/"
+  },
+  "wp-config": {
+   "conferida_em": "2026-11-28",
+   "nota": "DISALLOW_FILE_EDIT e salts",
+   "titulo": "WordPress, wp-config.php",
+   "url": "https://developer.wordpress.org/advanced-administration/wordpress/wp-config/"
+  },
+  "wp-hardening": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "WordPress, Hardening WordPress",
+   "url": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+  },
+  "wp-recovery": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "WordPress, modo de recuperação (5.2)",
+   "url": "https://make.wordpress.org/core/2019/04/16/fatal-error-recovery-mode-in-5-2/"
+  },
+  "wp-req": {
+   "conferida_em": "2026-11-28",
+   "nota": "PHP 8.3 ou superior em 28/11/2026",
+   "titulo": "WordPress, requisitos",
+   "url": "https://wordpress.org/about/requirements/"
+  },
+  "wpcli-checksums": {
+   "conferida_em": "2026-11-28",
+   "nota": "",
+   "titulo": "WP-CLI, core verify-checksums",
+   "url": "https://developer.wordpress.org/cli/commands/core/verify-checksums/"
+  }
+ },
+ "checklists": [
+  {
+   "id": "DOM",
+   "slug": "01-dominio",
+   "titulo": "Comprar domínio",
+   "pedido_original": true,
+   "introducao": "Do nome livre ao domínio protegido, registrado no nome do dono e com DNS anotado.",
+   "itens": [
+    {
+     "id": "DOM-01",
+     "etapa": "Antes de escolher",
+     "item": "Conferir se o nome está livre no registro do domínio (Registro.br para .br, registrador para .com e outros)",
+     "prioridade": "obrigatorio",
+     "porque": "sem isso não há o que registrar",
+     "fontes": [
+      "rb"
+     ]
+    },
+    {
+     "id": "DOM-02",
+     "etapa": "Antes de escolher",
+     "item": "Pesquisar o nome na base de marcas do INPI, na classe da atividade",
+     "prioridade": "obrigatorio",
+     "porque": "marca registrada por outro pode levar à disputa e à perda do domínio",
+     "fontes": [
+      "inpi"
+     ]
+    },
+    {
+     "id": "DOM-03",
+     "etapa": "Antes de escolher",
+     "item": "Conferir o nome empresarial e o nome fantasia já usados no CNPJ",
+     "prioridade": "recomendado",
+     "porque": "evita usar um nome que já identifica outra empresa",
+     "fontes": []
+    },
+    {
+     "id": "DOM-04",
+     "etapa": "Antes de escolher",
+     "item": "Conferir se o mesmo @ está livre nas redes que o negócio vai usar",
+     "prioridade": "recomendado",
+     "porque": "nome igual em todo lugar facilita achar e citar a marca",
+     "fontes": []
+    },
+    {
+     "id": "DOM-05",
+     "etapa": "Antes de escolher",
+     "item": "Escolher a extensão (.com.br, .com ou outra) pelo público e pelas regras de quem pode registrar",
+     "prioridade": "recomendado",
+     "porque": "o .br tem regras próprias de titularidade",
+     "fontes": [
+      "rb"
+     ]
+    },
+    {
+     "id": "DOM-06",
+     "etapa": "Antes de escolher",
+     "item": "Evitar hífen, número e grafia difícil de ditar",
+     "prioridade": "opcional",
+     "porque": "o domínio é falado em telefone, rádio e conversa",
+     "fontes": []
+    },
+    {
+     "id": "DOM-07",
+     "etapa": "Registro",
+     "item": "Registrar no CPF ou CNPJ do dono do negócio, nunca no do desenvolvedor ou da agência",
+     "prioridade": "obrigatorio",
+     "porque": "quem consta como titular é quem controla o domínio",
+     "fontes": [
+      "rb",
+      "icann-reg"
+     ]
+    },
+    {
+     "id": "DOM-08",
+     "etapa": "Registro",
+     "item": "Usar e-mail de contato que não dependa do próprio domínio, e um segundo contato",
+     "prioridade": "obrigatorio",
+     "porque": "avisos de vencimento chegam a esse e-mail; se o domínio cair, o e-mail cai junto",
+     "fontes": [
+      "icann-reg"
+     ]
+    },
+    {
+     "id": "DOM-09",
+     "etapa": "Registro",
+     "item": "Ativar autenticação em dois fatores na conta do registrador",
+     "prioridade": "obrigatorio",
+     "porque": "a conta do registrador controla o DNS de tudo",
+     "fontes": []
+    },
+    {
+     "id": "DOM-10",
+     "etapa": "Registro",
+     "item": "Escolher o prazo do registro e ligar a renovação automática com cartão válido",
+     "prioridade": "obrigatorio",
+     "porque": "prazo longo e renovação automática reduzem o risco de vencer; não é atalho de SEO",
+     "fontes": [
+      "icann-reg"
+     ]
+    },
+    {
+     "id": "DOM-11",
+     "etapa": "Registro",
+     "item": "Ativar a privacidade dos dados do titular quando o registrador oferecer (no .br, conferir o que o Registro.br publica)",
+     "prioridade": "recomendado",
+     "porque": "reduz spam e golpe com os dados do titular",
+     "fontes": [
+      "rb-whois",
+      "icann-rdap"
+     ]
+    },
+    {
+     "id": "DOM-12",
+     "etapa": "Registro",
+     "item": "Manter o bloqueio de transferência ligado",
+     "prioridade": "recomendado",
+     "porque": "dificulta a transferência do domínio sem autorização",
+     "fontes": [
+      "icann-transfer"
+     ]
+    },
+    {
+     "id": "DOM-13",
+     "etapa": "Registro",
+     "item": "Guardar acesso, data de vencimento e comprovante em um cofre de senhas da empresa",
+     "prioridade": "recomendado",
+     "porque": "a informação não pode morar só na cabeça de uma pessoa",
+     "fontes": []
+    },
+    {
+     "id": "DOM-14",
+     "etapa": "DNS",
+     "item": "Decidir onde o DNS vai ficar (registrador, hospedagem ou Cloudflare) e anotar",
+     "prioridade": "obrigatorio",
+     "porque": "quem não sabe onde está o DNS não resolve uma queda",
+     "fontes": []
+    },
+    {
+     "id": "DOM-15",
+     "etapa": "DNS",
+     "item": "Apontar os registros A, AAAA ou CNAME para a hospedagem e testar",
+     "prioridade": "obrigatorio",
+     "porque": "é o que liga o domínio ao site",
+     "fontes": []
+    },
+    {
+     "id": "DOM-16",
+     "etapa": "DNS",
+     "item": "Criar os registros de e-mail (MX, SPF, DKIM, DMARC) pelo checklist de e-mail do domínio",
+     "prioridade": "obrigatorio",
+     "porque": "e-mail sem autenticação cai no spam ou é falsificado",
+     "fontes": [
+      "g-sender"
+     ]
+    },
+    {
+     "id": "DOM-17",
+     "etapa": "DNS",
+     "item": "Ativar o DNSSEC no provedor de DNS e conferir o registro DS no registro do domínio",
+     "prioridade": "recomendado",
+     "porque": "protege contra respostas de DNS falsificadas",
+     "fontes": [
+      "rb",
+      "cf-dnssec"
+     ]
+    },
+    {
+     "id": "DOM-18",
+     "etapa": "DNS",
+     "item": "Criar lembrete próprio 60 e 30 dias antes do vencimento",
+     "prioridade": "recomendado",
+     "porque": "o lembrete do registrador pode ir para um e-mail que ninguém lê",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "HOS",
+   "slug": "02-hospedagem",
+   "titulo": "Contratar hospedagem",
+   "pedido_original": true,
+   "introducao": "Escolher pelo que o site precisa, contratar no nome do dono e deixar o acesso seguro desde o primeiro dia.",
+   "itens": [
+    {
+     "id": "HOS-01",
+     "etapa": "Requisitos",
+     "item": "Definir o tipo (compartilhada, VPS, gerenciada ou estática) pelo tráfego e pela tecnologia do site",
+     "prioridade": "obrigatorio",
+     "porque": "o tipo errado vira lentidão ou custo sem uso",
+     "fontes": []
+    },
+    {
+     "id": "HOS-02",
+     "etapa": "Requisitos",
+     "item": "Conferir se o plano roda as versões de PHP e banco que o CMS pede",
+     "prioridade": "obrigatorio",
+     "porque": "versão antiga deixa o CMS sem atualização de segurança",
+     "fontes": [
+      "wp-req",
+      "php-ver"
+     ]
+    },
+    {
+     "id": "HOS-03",
+     "etapa": "Requisitos",
+     "item": "Conferir a localização do servidor e a latência para onde está o público",
+     "prioridade": "recomendado",
+     "porque": "distância pesa no tempo de resposta",
+     "fontes": []
+    },
+    {
+     "id": "HOS-04",
+     "etapa": "Requisitos",
+     "item": "Conferir certificado TLS gratuito com renovação automática",
+     "prioridade": "obrigatorio",
+     "porque": "certificado vencido derruba o acesso e a confiança",
+     "fontes": []
+    },
+    {
+     "id": "HOS-05",
+     "etapa": "Requisitos",
+     "item": "Conferir o backup do plano: frequência, retenção, onde fica e se o cliente restaura sozinho",
+     "prioridade": "obrigatorio",
+     "porque": "backup que só o suporte restaura atrasa toda emergência",
+     "fontes": []
+    },
+    {
+     "id": "HOS-06",
+     "etapa": "Requisitos",
+     "item": "Conferir acesso por SFTP ou SSH (não FTP sem criptografia)",
+     "prioridade": "recomendado",
+     "porque": "FTP sem TLS manda a senha em texto aberto",
+     "fontes": []
+    },
+    {
+     "id": "HOS-07",
+     "etapa": "Requisitos",
+     "item": "Ler os limites do contrato (CPU, memória, inodes, e-mails por hora)",
+     "prioridade": "recomendado",
+     "porque": "limite estourado tira o site do ar sem aviso",
+     "fontes": []
+    },
+    {
+     "id": "HOS-08",
+     "etapa": "Requisitos",
+     "item": "Conferir canais e horário do suporte e se há garantia de disponibilidade por escrito",
+     "prioridade": "recomendado",
+     "porque": "a emergência não espera o horário comercial",
+     "fontes": []
+    },
+    {
+     "id": "HOS-09",
+     "etapa": "Requisitos",
+     "item": "Conferir proteção contra DDoS ou compatibilidade com proxy na frente (ex.: Cloudflare)",
+     "prioridade": "recomendado",
+     "porque": "ataque de volume derruba servidor sem proteção",
+     "fontes": [
+      "cf-proxy"
+     ]
+    },
+    {
+     "id": "HOS-10",
+     "etapa": "Requisitos",
+     "item": "Ler a política de cancelamento e de exportação dos arquivos",
+     "prioridade": "recomendado",
+     "porque": "sair do fornecedor sem perder o site",
+     "fontes": []
+    },
+    {
+     "id": "HOS-11",
+     "etapa": "Contratação",
+     "item": "Contratar no nome e no e-mail do dono do negócio",
+     "prioridade": "obrigatorio",
+     "porque": "o dono precisa controlar o servidor",
+     "fontes": []
+    },
+    {
+     "id": "HOS-12",
+     "etapa": "Contratação",
+     "item": "Ativar autenticação em dois fatores no painel",
+     "prioridade": "obrigatorio",
+     "porque": "o painel dá acesso a arquivos, banco e e-mail",
+     "fontes": []
+    },
+    {
+     "id": "HOS-13",
+     "etapa": "Contratação",
+     "item": "Criar um usuário para cada pessoa ou fornecedor, sem dividir a senha principal",
+     "prioridade": "recomendado",
+     "porque": "dá para tirar o acesso de um sem trocar o de todos",
+     "fontes": [
+      "owasp-auth"
+     ]
+    },
+    {
+     "id": "HOS-14",
+     "etapa": "Configuração",
+     "item": "Desligar FTP sem TLS e usar SFTP ou SSH com chave",
+     "prioridade": "recomendado",
+     "porque": "fecha uma porta de vazamento de senha",
+     "fontes": []
+    },
+    {
+     "id": "HOS-15",
+     "etapa": "Configuração",
+     "item": "Instalar o certificado e testar HTTPS com e sem www",
+     "prioridade": "obrigatorio",
+     "porque": "base de segurança e requisito de navegador",
+     "fontes": [
+      "g-https"
+     ]
+    },
+    {
+     "id": "HOS-16",
+     "etapa": "Configuração",
+     "item": "Selecionar uma versão de PHP com suporte ativo",
+     "prioridade": "obrigatorio",
+     "porque": "versão sem suporte não recebe correção de segurança",
+     "fontes": [
+      "php-ver"
+     ]
+    },
+    {
+     "id": "HOS-17",
+     "etapa": "Configuração",
+     "item": "Desligar a listagem de diretórios",
+     "prioridade": "recomendado",
+     "porque": "evita expor arquivos que não deveriam ser públicos",
+     "fontes": [
+      "owasp-headers"
+     ]
+    },
+    {
+     "id": "HOS-18",
+     "etapa": "Configuração",
+     "item": "Ligar logs de acesso e de erro com retenção",
+     "prioridade": "recomendado",
+     "porque": "sem log não se descobre como alguém entrou",
+     "fontes": []
+    },
+    {
+     "id": "HOS-19",
+     "etapa": "Configuração",
+     "item": "Ativar um backup fora do servidor, pelo checklist de backup",
+     "prioridade": "obrigatorio",
+     "porque": "o backup no mesmo servidor some junto com ele",
+     "fontes": [
+      "cisa-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SIT",
+   "slug": "03-criar-site",
+   "titulo": "Criar um site",
+   "pedido_original": true,
+   "introducao": "Da estratégia ao site pronto para lançar, com SEO, acessibilidade e medição embutidos.",
+   "itens": [
+    {
+     "id": "SIT-01",
+     "etapa": "Estratégia",
+     "item": "Definir o objetivo do site e a conversão principal (formulário, WhatsApp, ligação, venda)",
+     "prioridade": "obrigatorio",
+     "porque": "sem conversão definida não há como medir se o site funciona",
+     "fontes": []
+    },
+    {
+     "id": "SIT-02",
+     "etapa": "Estratégia",
+     "item": "Definir o público e a intenção de busca de cada página principal",
+     "prioridade": "recomendado",
+     "porque": "cada página responde a uma pergunta de quem procura",
+     "fontes": [
+      "g-starter"
+     ]
+    },
+    {
+     "id": "SIT-03",
+     "etapa": "Estratégia",
+     "item": "Fazer a pesquisa de palavras-chave e atribuir uma intenção por URL",
+     "prioridade": "recomendado",
+     "porque": "duas páginas para a mesma busca disputam entre si",
+     "fontes": [
+      "g-starter"
+     ]
+    },
+    {
+     "id": "SIT-04",
+     "etapa": "Estratégia",
+     "item": "Desenhar a arquitetura de páginas e as URLs legíveis antes do layout",
+     "prioridade": "obrigatorio",
+     "porque": "mudar URL depois custa redirect e posição",
+     "fontes": [
+      "g-url"
+     ]
+    },
+    {
+     "id": "SIT-05",
+     "etapa": "Estratégia",
+     "item": "Definir tom de voz e identidade da marca",
+     "prioridade": "opcional",
+     "porque": "texto e visual coerentes reforçam a marca",
+     "fontes": []
+    },
+    {
+     "id": "SIT-06",
+     "etapa": "Conteúdo",
+     "item": "Criar as páginas base (Home, Sobre, Serviços ou Produtos, Contato, Política de privacidade, Termos)",
+     "prioridade": "obrigatorio",
+     "porque": "são as páginas que todo visitante e todo robô procura",
+     "fontes": []
+    },
+    {
+     "id": "SIT-07",
+     "etapa": "Conteúdo",
+     "item": "Mostrar os dados da empresa (razão social, CNPJ, endereço, contato) no rodapé ou no Sobre",
+     "prioridade": "recomendado",
+     "porque": "obrigatório em comércio eletrônico e sinal de confiança nos demais",
+     "fontes": [
+      "dec7962"
+     ]
+    },
+    {
+     "id": "SIT-08",
+     "etapa": "Conteúdo",
+     "item": "Escrever título e meta description únicos por página",
+     "prioridade": "obrigatorio",
+     "porque": "é o que aparece no resultado do Google",
+     "fontes": [
+      "g-title"
+     ]
+    },
+    {
+     "id": "SIT-09",
+     "etapa": "Conteúdo",
+     "item": "Organizar o texto com headings que descrevem cada seção",
+     "prioridade": "recomendado",
+     "porque": "ajuda leitor, leitor de tela e buscador",
+     "fontes": [
+      "g-starter",
+      "wcag22"
+     ]
+    },
+    {
+     "id": "SIT-10",
+     "etapa": "Conteúdo",
+     "item": "Usar imagens com alt descritivo, largura e altura definidas e formato moderno",
+     "prioridade": "recomendado",
+     "porque": "acessibilidade, Google Imagens e estabilidade de layout",
+     "fontes": [
+      "g-images"
+     ]
+    },
+    {
+     "id": "SIT-11",
+     "etapa": "Conteúdo",
+     "item": "Escrever conteúdo útil para pessoas, com autor e fonte quando houver dado",
+     "prioridade": "obrigatorio",
+     "porque": "é o critério que o Google declara para ranquear conteúdo",
+     "fontes": [
+      "g-helpful"
+     ]
+    },
+    {
+     "id": "SIT-12",
+     "etapa": "Técnico",
+     "item": "Servir tudo em HTTPS com uma versão canônica (com ou sem www) e 301 para ela",
+     "prioridade": "obrigatorio",
+     "porque": "evita conteúdo duplicado e aviso de site inseguro",
+     "fontes": [
+      "g-https"
+     ]
+    },
+    {
+     "id": "SIT-13",
+     "etapa": "Técnico",
+     "item": "Testar o site no celular como primeira versão",
+     "prioridade": "obrigatorio",
+     "porque": "o Google indexa pela versão de celular",
+     "fontes": [
+      "g-mobile"
+     ]
+    },
+    {
+     "id": "SIT-14",
+     "etapa": "Técnico",
+     "item": "Publicar dados estruturados (Organization ou LocalBusiness) e validar no Teste de pesquisa aprimorada",
+     "prioridade": "recomendado",
+     "porque": "deixa explícito quem é a empresa",
+     "fontes": [
+      "schema-org",
+      "rich-test"
+     ]
+    },
+    {
+     "id": "SIT-15",
+     "etapa": "Técnico",
+     "item": "Publicar sitemap.xml com lastmod real e robots.txt sem bloquear CSS e JS",
+     "prioridade": "obrigatorio",
+     "porque": "o robô precisa achar e renderizar as páginas",
+     "fontes": [
+      "g-sitemap",
+      "g-robots"
+     ]
+    },
+    {
+     "id": "SIT-16",
+     "etapa": "Técnico",
+     "item": "Configurar os cabeçalhos de segurança pelo checklist de segurança",
+     "prioridade": "recomendado",
+     "porque": "HSTS, CSP e afins fecham ataques comuns no navegador",
+     "fontes": [
+      "owasp-headers"
+     ]
+    },
+    {
+     "id": "SIT-17",
+     "etapa": "Técnico",
+     "item": "Atingir a faixa boa de Core Web Vitals nas páginas principais",
+     "prioridade": "recomendado",
+     "porque": "experiência de página medida pelo Google",
+     "fontes": [
+      "g-cwv"
+     ]
+    },
+    {
+     "id": "SIT-18",
+     "etapa": "Técnico",
+     "item": "Configurar cache de página e otimização de imagem (no WordPress, por plugin ou tema)",
+     "prioridade": "recomendado",
+     "porque": "é o ganho de velocidade mais barato",
+     "fontes": []
+    },
+    {
+     "id": "SIT-19",
+     "etapa": "Técnico",
+     "item": "Seguir WCAG 2.2 nível AA nas páginas principais",
+     "prioridade": "recomendado",
+     "porque": "a lei brasileira exige acessibilidade em sites de empresas",
+     "fontes": [
+      "wcag22",
+      "lbi"
+     ]
+    },
+    {
+     "id": "SIT-20",
+     "etapa": "Técnico",
+     "item": "Proteger formulários contra spam e testar a entrega de cada um",
+     "prioridade": "obrigatorio",
+     "porque": "formulário que não entrega é venda perdida",
+     "fontes": []
+    },
+    {
+     "id": "SIT-21",
+     "etapa": "Técnico",
+     "item": "Criar página 404 útil que devolve status 404 de verdade",
+     "prioridade": "recomendado",
+     "porque": "status errado vira soft 404 no Search Console",
+     "fontes": [
+      "g-status"
+     ]
+    },
+    {
+     "id": "SIT-22",
+     "etapa": "Medição",
+     "item": "Instalar GA4 com eventos-chave de conversão e verificar o Search Console, tudo depois do consentimento",
+     "prioridade": "obrigatorio",
+     "porque": "sem medição não há decisão; sem consentimento, risco de LGPD",
+     "fontes": [
+      "ga4-key",
+      "gsc-verify",
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "SIT-23",
+     "etapa": "Medição",
+     "item": "Instalar mapa de calor ou gravação de sessão",
+     "prioridade": "opcional",
+     "porque": "mostra onde o visitante trava",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "HCK",
+   "slug": "04-site-hackeado",
+   "titulo": "Recuperar site hackeado",
+   "pedido_original": true,
+   "introducao": "Conter, diagnosticar, limpar e recuperar a presença no Google, nessa ordem.",
+   "itens": [
+    {
+     "id": "HCK-01",
+     "etapa": "Conter",
+     "item": "Copiar arquivos, banco e logs antes de mexer em qualquer coisa",
+     "prioridade": "obrigatorio",
+     "porque": "é a evidência para achar a porta de entrada",
+     "fontes": [
+      "nist-61",
+      "certbr-inc"
+     ]
+    },
+    {
+     "id": "HCK-02",
+     "etapa": "Conter",
+     "item": "Colocar o site em manutenção (503) ou tirar do ar se estiver servindo malware ou phishing",
+     "prioridade": "obrigatorio",
+     "porque": "protege visitantes e reduz dano à reputação",
+     "fontes": [
+      "g-hacked",
+      "g-503"
+     ]
+    },
+    {
+     "id": "HCK-03",
+     "etapa": "Conter",
+     "item": "Trocar, de um dispositivo limpo, as senhas de registrador, hospedagem, CMS, SFTP ou SSH, banco e e-mail",
+     "prioridade": "obrigatorio",
+     "porque": "com senha vazada, o invasor volta pela mesma porta",
+     "fontes": [
+      "g-hacked"
+     ]
+    },
+    {
+     "id": "HCK-04",
+     "etapa": "Conter",
+     "item": "Encerrar sessões ativas e revogar chaves de API e tokens",
+     "prioridade": "obrigatorio",
+     "porque": "sessão aberta continua valendo depois da troca de senha",
+     "fontes": []
+    },
+    {
+     "id": "HCK-05",
+     "etapa": "Conter",
+     "item": "Avisar a hospedagem",
+     "prioridade": "recomendado",
+     "porque": "ela tem logs e às vezes ferramenta de limpeza",
+     "fontes": []
+    },
+    {
+     "id": "HCK-06",
+     "etapa": "Conter",
+     "item": "Conferir se o registrador e o DNS não foram alterados",
+     "prioridade": "obrigatorio",
+     "porque": "invasão no DNS desvia o site inteiro",
+     "fontes": []
+    },
+    {
+     "id": "HCK-07",
+     "etapa": "Diagnosticar",
+     "item": "Ler o relatório Problemas de segurança no Search Console e o status no Navegação segura",
+     "prioridade": "obrigatorio",
+     "porque": "mostra o que o Google viu e quais URLs foram marcadas",
+     "fontes": [
+      "g-sec-report",
+      "safe-browsing"
+     ]
+    },
+    {
+     "id": "HCK-08",
+     "etapa": "Diagnosticar",
+     "item": "Identificar o tipo: spam de SEO, redirecionamento, phishing, malware ou desfiguração",
+     "prioridade": "recomendado",
+     "porque": "cada tipo tem limpeza própria",
+     "fontes": [
+      "g-hacked"
+     ]
+    },
+    {
+     "id": "HCK-09",
+     "etapa": "Diagnosticar",
+     "item": "Procurar administradores desconhecidos no CMS, no servidor e no Search Console",
+     "prioridade": "obrigatorio",
+     "porque": "o invasor costuma deixar um acesso de volta",
+     "fontes": [
+      "g-hacked"
+     ]
+    },
+    {
+     "id": "HCK-10",
+     "etapa": "Diagnosticar",
+     "item": "Comparar os arquivos do núcleo com a versão oficial (no WordPress, wp core verify-checksums)",
+     "prioridade": "recomendado",
+     "porque": "acha arquivo alterado sem olhar um por um",
+     "fontes": [
+      "wpcli-checksums"
+     ]
+    },
+    {
+     "id": "HCK-11",
+     "etapa": "Diagnosticar",
+     "item": "Procurar arquivos alterados recentemente, PHP na pasta de uploads, .htaccess modificado e tarefas agendadas estranhas",
+     "prioridade": "recomendado",
+     "porque": "são os esconderijos mais comuns",
+     "fontes": []
+    },
+    {
+     "id": "HCK-12",
+     "etapa": "Diagnosticar",
+     "item": "Ler os logs de acesso para achar a porta de entrada (plugin vulnerável, senha vazada, formulário)",
+     "prioridade": "recomendado",
+     "porque": "sem fechar a porta, a invasão volta",
+     "fontes": [
+      "nist-61"
+     ]
+    },
+    {
+     "id": "HCK-13",
+     "etapa": "Limpar",
+     "item": "Restaurar um backup limpo anterior à invasão ou reinstalar núcleo, tema e plugins de fonte oficial",
+     "prioridade": "obrigatorio",
+     "porque": "arquivo limpo da fonte oficial é mais seguro que limpeza manual",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "HCK-14",
+     "etapa": "Limpar",
+     "item": "Remover plugins e temas abandonados ou piratas",
+     "prioridade": "obrigatorio",
+     "porque": "código pirata costuma vir com porta dos fundos",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "HCK-15",
+     "etapa": "Limpar",
+     "item": "Fechar a porta de entrada (atualizar, remover ou trocar o que foi explorado)",
+     "prioridade": "obrigatorio",
+     "porque": "é a diferença entre limpar e resolver",
+     "fontes": []
+    },
+    {
+     "id": "HCK-16",
+     "etapa": "Limpar",
+     "item": "Limpar o banco (usuários, opções e conteúdo com script injetado)",
+     "prioridade": "obrigatorio",
+     "porque": "a injeção costuma ficar no banco, não só nos arquivos",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "HCK-17",
+     "etapa": "Limpar",
+     "item": "Trocar as chaves e salts do WordPress no wp-config.php",
+     "prioridade": "obrigatorio",
+     "porque": "derruba qualquer sessão que tenha sobrado",
+     "fontes": [
+      "wp-config"
+     ]
+    },
+    {
+     "id": "HCK-18",
+     "etapa": "Recuperar presença",
+     "item": "Fazer as URLs de spam devolverem 404 ou 410 e, se preciso, pedir remoção temporária",
+     "prioridade": "recomendado",
+     "porque": "tira o lixo do resultado mais rápido",
+     "fontes": [
+      "g-removals",
+      "g-status"
+     ]
+    },
+    {
+     "id": "HCK-19",
+     "etapa": "Recuperar presença",
+     "item": "Pedir revisão no relatório Problemas de segurança depois da limpeza",
+     "prioridade": "obrigatorio",
+     "porque": "o aviso só sai depois da revisão",
+     "fontes": [
+      "g-sec-report"
+     ]
+    },
+    {
+     "id": "HCK-20",
+     "etapa": "Recuperar presença",
+     "item": "Conferir sitemaps e usuários extras no Search Console",
+     "prioridade": "obrigatorio",
+     "porque": "invasor adiciona sitemap de spam e propriedade própria",
+     "fontes": [
+      "g-hacked"
+     ]
+    },
+    {
+     "id": "HCK-21",
+     "etapa": "Recuperar presença",
+     "item": "Se o e-mail do domínio mandou spam, conferir listas de bloqueio e o DMARC",
+     "prioridade": "recomendado",
+     "porque": "reputação do e-mail cai junto com o site",
+     "fontes": [
+      "rfc9989"
+     ]
+    },
+    {
+     "id": "HCK-22",
+     "etapa": "Depois",
+     "item": "Avaliar a comunicação à ANPD e aos titulares se houve dado pessoal exposto",
+     "prioridade": "recomendado",
+     "porque": "a LGPD obriga a comunicar incidente com risco relevante",
+     "fontes": [
+      "lgpd",
+      "anpd-incidente"
+     ]
+    },
+    {
+     "id": "HCK-23",
+     "etapa": "Depois",
+     "item": "Notificar o CERT.br se o site atacou terceiros",
+     "prioridade": "opcional",
+     "porque": "ajuda a conter a origem do ataque",
+     "fontes": [
+      "certbr-inc"
+     ]
+    },
+    {
+     "id": "HCK-24",
+     "etapa": "Depois",
+     "item": "Registrar a linha do tempo, a causa e a correção",
+     "prioridade": "recomendado",
+     "porque": "o registro evita repetir o erro",
+     "fontes": [
+      "nist-61"
+     ]
+    },
+    {
+     "id": "HCK-25",
+     "etapa": "Depois",
+     "item": "Fazer uma varredura de conferência 30 dias depois",
+     "prioridade": "recomendado",
+     "porque": "reinfecção costuma aparecer em semanas",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "CFL",
+   "slug": "05-cloudflare",
+   "titulo": "Configurar a Cloudflare",
+   "pedido_original": true,
+   "introducao": "DNS, SSL, segurança e cache na ordem que não derruba o site, com o cuidado de não bloquear robôs de busca e de IA sem querer.",
+   "itens": [
+    {
+     "id": "CFL-01",
+     "etapa": "Conta e DNS",
+     "item": "Criar a conta no nome do dono, com dois fatores e membros com papel próprio",
+     "prioridade": "obrigatorio",
+     "porque": "a Cloudflare passa a controlar o tráfego do site",
+     "fontes": []
+    },
+    {
+     "id": "CFL-02",
+     "etapa": "Conta e DNS",
+     "item": "Conferir a zona importada registro a registro antes de trocar os nameservers (MX, TXT de verificação, subdomínios)",
+     "prioridade": "obrigatorio",
+     "porque": "registro esquecido derruba e-mail ou verificação",
+     "fontes": []
+    },
+    {
+     "id": "CFL-03",
+     "etapa": "Conta e DNS",
+     "item": "Trocar os nameservers no registrador e esperar a zona ficar ativa",
+     "prioridade": "obrigatorio",
+     "porque": "é o que liga a Cloudflare ao domínio",
+     "fontes": []
+    },
+    {
+     "id": "CFL-04",
+     "etapa": "Conta e DNS",
+     "item": "Decidir o que passa pelo proxy e o que fica só no DNS (MX e serviços que não são web ficam fora do proxy)",
+     "prioridade": "obrigatorio",
+     "porque": "proxy em registro errado quebra o serviço",
+     "fontes": [
+      "cf-proxy"
+     ]
+    },
+    {
+     "id": "CFL-05",
+     "etapa": "Conta e DNS",
+     "item": "Ativar o DNSSEC na Cloudflare e cadastrar o DS no registrador",
+     "prioridade": "recomendado",
+     "porque": "a ativação só vale com o DS no registro",
+     "fontes": [
+      "cf-dnssec"
+     ]
+    },
+    {
+     "id": "CFL-06",
+     "etapa": "SSL/TLS",
+     "item": "Usar o modo Full (strict) com certificado válido na origem; nunca Flexible",
+     "prioridade": "obrigatorio",
+     "porque": "Flexible deixa o trecho até o servidor sem criptografia",
+     "fontes": [
+      "cf-ssl"
+     ]
+    },
+    {
+     "id": "CFL-07",
+     "etapa": "SSL/TLS",
+     "item": "Ligar Always Use HTTPS",
+     "prioridade": "obrigatorio",
+     "porque": "manda todo acesso para HTTPS",
+     "fontes": [
+      "cf-https"
+     ]
+    },
+    {
+     "id": "CFL-08",
+     "etapa": "SSL/TLS",
+     "item": "Ligar Automatic HTTPS Rewrites",
+     "prioridade": "recomendado",
+     "porque": "corrige recursos misturados em HTTP",
+     "fontes": [
+      "cf-rewrites"
+     ]
+    },
+    {
+     "id": "CFL-09",
+     "etapa": "SSL/TLS",
+     "item": "Ligar HSTS só com o site todo em HTTPS, começando com max-age curto",
+     "prioridade": "recomendado",
+     "porque": "HSTS errado tranca visitantes fora do site",
+     "fontes": [
+      "cf-hsts",
+      "hsts-preload"
+     ]
+    },
+    {
+     "id": "CFL-10",
+     "etapa": "SSL/TLS",
+     "item": "Definir a versão mínima de TLS em 1.2",
+     "prioridade": "recomendado",
+     "porque": "versões antigas têm falhas conhecidas",
+     "fontes": [
+      "cf-tls"
+     ]
+    },
+    {
+     "id": "CFL-11",
+     "etapa": "Segurança",
+     "item": "Criar regra personalizada do WAF para login e admin (desafio ou bloqueio por país ou IP)",
+     "prioridade": "recomendado",
+     "porque": "corta força bruta antes do servidor",
+     "fontes": [
+      "cf-waf"
+     ]
+    },
+    {
+     "id": "CFL-12",
+     "etapa": "Segurança",
+     "item": "Restringir áreas administrativas a IPs conhecidos com regra personalizada (no lugar do antigo Zone Lockdown)",
+     "prioridade": "opcional",
+     "porque": "só quem precisa enxerga o painel",
+     "fontes": [
+      "cf-waf",
+      "cf-lockdown"
+     ]
+    },
+    {
+     "id": "CFL-13",
+     "etapa": "Segurança",
+     "item": "Avaliar o Bot Fight Mode antes de ligar",
+     "prioridade": "opcional",
+     "porque": "pode afetar integrações e robôs legítimos",
+     "fontes": [
+      "cf-bfm"
+     ]
+    },
+    {
+     "id": "CFL-14",
+     "etapa": "Segurança",
+     "item": "Conferir a configuração de bloqueio de robôs de IA e decidir quais liberar (busca) e quais bloquear (treino)",
+     "prioridade": "obrigatorio",
+     "porque": "bloqueio padrão pode tirar o site das respostas de IA sem ninguém perceber",
+     "fontes": [
+      "cf-ai"
+     ]
+    },
+    {
+     "id": "CFL-15",
+     "etapa": "Segurança",
+     "item": "Criar regra de limite de taxa para login e formulários",
+     "prioridade": "opcional",
+     "porque": "reduz abuso e spam",
+     "fontes": [
+      "cf-rate"
+     ]
+    },
+    {
+     "id": "CFL-16",
+     "etapa": "Velocidade e cache",
+     "item": "Criar Cache Rules: estáticos em cache, admin, carrinho e área logada fora",
+     "prioridade": "obrigatorio",
+     "porque": "cache em página logada mostra dado de um usuário para outro",
+     "fontes": [
+      "cf-cache"
+     ]
+    },
+    {
+     "id": "CFL-17",
+     "etapa": "Velocidade e cache",
+     "item": "Ligar Early Hints",
+     "prioridade": "opcional",
+     "porque": "o navegador começa a baixar recursos antes",
+     "fontes": [
+      "cf-early"
+     ]
+    },
+    {
+     "id": "CFL-18",
+     "etapa": "Velocidade e cache",
+     "item": "Ligar Cloudflare Fonts se o site usa Google Fonts",
+     "prioridade": "opcional",
+     "porque": "serve as fontes pelo próprio domínio",
+     "fontes": [
+      "cf-fonts"
+     ]
+    },
+    {
+     "id": "CFL-19",
+     "etapa": "Velocidade e cache",
+     "item": "Testar o Rocket Loader antes de deixar ligado",
+     "prioridade": "opcional",
+     "porque": "pode quebrar scripts do site",
+     "fontes": [
+      "cf-rocket"
+     ]
+    },
+    {
+     "id": "CFL-20",
+     "etapa": "Velocidade e cache",
+     "item": "Ligar Crawler Hints",
+     "prioridade": "opcional",
+     "porque": "avisa buscadores quando o conteúdo muda",
+     "fontes": [
+      "cf-crawler"
+     ]
+    },
+    {
+     "id": "CFL-21",
+     "etapa": "Velocidade e cache",
+     "item": "Avaliar o Always Online",
+     "prioridade": "opcional",
+     "porque": "mostra uma cópia quando a origem cai, com limitações",
+     "fontes": [
+      "cf-online"
+     ]
+    },
+    {
+     "id": "CFL-22",
+     "etapa": "Velocidade e cache",
+     "item": "Limpar o cache a cada publicação ou automatizar a limpeza",
+     "prioridade": "recomendado",
+     "porque": "evita servir versão velha",
+     "fontes": []
+    },
+    {
+     "id": "CFL-23",
+     "etapa": "Scrape Shield",
+     "item": "Conferir o Email Address Obfuscation, que vem ligado no cadastro, e desligar se quebrar algum script",
+     "prioridade": "opcional",
+     "porque": "esconde e-mails de robôs coletores",
+     "fontes": [
+      "cf-email"
+     ]
+    },
+    {
+     "id": "CFL-24",
+     "etapa": "Scrape Shield",
+     "item": "Ligar Hotlink Protection",
+     "prioridade": "opcional",
+     "porque": "impede outros sites de usar suas imagens e sua banda",
+     "fontes": [
+      "cf-hotlink"
+     ]
+    },
+    {
+     "id": "CFL-25",
+     "etapa": "Conferência",
+     "item": "Conferir cabeçalhos (cf-cache-status) e testar login, formulário e carrinho depois de cada regra",
+     "prioridade": "recomendado",
+     "porque": "regra nova quebra fluxo sem dar erro visível",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "SEG",
+   "slug": "06-seguranca",
+   "titulo": "Segurança do servidor e do site",
+   "pedido_original": true,
+   "introducao": "Acesso, software, configuração e monitoramento, com régua externa (OWASP, NIST, documentação do WordPress).",
+   "itens": [
+    {
+     "id": "SEG-01",
+     "etapa": "Acesso",
+     "item": "Ativar dois fatores em registrador, hospedagem, CMS, Cloudflare, e-mail e Search Console",
+     "prioridade": "obrigatorio",
+     "porque": "senha sozinha não basta",
+     "fontes": [
+      "owasp-auth"
+     ]
+    },
+    {
+     "id": "SEG-02",
+     "etapa": "Acesso",
+     "item": "Usar senhas longas e únicas em gerenciador de senhas, sem troca periódica forçada sem motivo",
+     "prioridade": "obrigatorio",
+     "porque": "o NIST pede ao menos 15 caracteres quando a senha é o único fator e proíbe troca periódica sem indício de vazamento",
+     "fontes": [
+      "nist-63b"
+     ]
+    },
+    {
+     "id": "SEG-03",
+     "etapa": "Acesso",
+     "item": "Dar a cada pessoa um usuário próprio com o mínimo de permissão",
+     "prioridade": "obrigatorio",
+     "porque": "limita o estrago de uma conta vazada",
+     "fontes": [
+      "owasp-auth"
+     ]
+    },
+    {
+     "id": "SEG-04",
+     "etapa": "Acesso",
+     "item": "Remover acessos de ex-funcionários e ex-fornecedores",
+     "prioridade": "obrigatorio",
+     "porque": "acesso esquecido é porta aberta",
+     "fontes": []
+    },
+    {
+     "id": "SEG-05",
+     "etapa": "Acesso",
+     "item": "Usar SSH com chave e sem login de root por senha",
+     "prioridade": "recomendado",
+     "porque": "fecha a força bruta no servidor",
+     "fontes": []
+    },
+    {
+     "id": "SEG-06",
+     "etapa": "Software",
+     "item": "Manter CMS, plugins, temas e PHP em versão com suporte, com atualização automática de segurança",
+     "prioridade": "obrigatorio",
+     "porque": "falha já corrigida pelo fabricante continua aberta em quem não atualiza",
+     "fontes": [
+      "wp-auto",
+      "php-ver"
+     ]
+    },
+    {
+     "id": "SEG-07",
+     "etapa": "Software",
+     "item": "Remover plugins e temas sem uso; nunca usar pirata",
+     "prioridade": "obrigatorio",
+     "porque": "código parado também é explorado",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "SEG-08",
+     "etapa": "Software",
+     "item": "Acompanhar avisos de vulnerabilidade dos plugins instalados",
+     "prioridade": "recomendado",
+     "porque": "dá para agir antes do ataque",
+     "fontes": []
+    },
+    {
+     "id": "SEG-09",
+     "etapa": "Configuração",
+     "item": "Ligar HTTPS com HSTS",
+     "prioridade": "obrigatorio",
+     "porque": "impede o rebaixamento para HTTP",
+     "fontes": [
+      "mdn-hsts"
+     ]
+    },
+    {
+     "id": "SEG-10",
+     "etapa": "Configuração",
+     "item": "Configurar CSP, X-Content-Type-Options, Referrer-Policy, frame-ancestors e Permissions-Policy",
+     "prioridade": "recomendado",
+     "porque": "reduzem XSS, clickjacking e vazamento de dados",
+     "fontes": [
+      "owasp-headers",
+      "mdn-csp"
+     ]
+    },
+    {
+     "id": "SEG-11",
+     "etapa": "Configuração",
+     "item": "Desligar a edição de arquivos pelo painel do WordPress (DISALLOW_FILE_EDIT)",
+     "prioridade": "recomendado",
+     "porque": "invasor no painel não edita PHP",
+     "fontes": [
+      "wp-config",
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "SEG-12",
+     "etapa": "Configuração",
+     "item": "Deixar wp-config.php e .env fora da pasta pública ou bloqueados",
+     "prioridade": "obrigatorio",
+     "porque": "guardam senha do banco e chaves",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "SEG-13",
+     "etapa": "Configuração",
+     "item": "Desligar o XML-RPC se não for usado",
+     "prioridade": "recomendado",
+     "porque": "é alvo frequente de força bruta",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "SEG-14",
+     "etapa": "Configuração",
+     "item": "Limitar tentativas de login (no WAF ou no servidor)",
+     "prioridade": "recomendado",
+     "porque": "corta força bruta",
+     "fontes": []
+    },
+    {
+     "id": "SEG-15",
+     "etapa": "Configuração",
+     "item": "Validar formulários no servidor e bloquear upload de arquivo executável",
+     "prioridade": "obrigatorio",
+     "porque": "é a base contra injeção",
+     "fontes": [
+      "owasp-top10"
+     ]
+    },
+    {
+     "id": "SEG-16",
+     "etapa": "Configuração",
+     "item": "Impedir execução de PHP na pasta de uploads",
+     "prioridade": "recomendado",
+     "porque": "arquivo enviado não vira código rodando",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "SEG-17",
+     "etapa": "Monitorar",
+     "item": "Configurar monitor de disponibilidade com alerta",
+     "prioridade": "recomendado",
+     "porque": "você sabe da queda antes do cliente",
+     "fontes": []
+    },
+    {
+     "id": "SEG-18",
+     "etapa": "Monitorar",
+     "item": "Usar verificação de integridade de arquivos ou scanner de malware",
+     "prioridade": "recomendado",
+     "porque": "acha alteração silenciosa",
+     "fontes": []
+    },
+    {
+     "id": "SEG-19",
+     "etapa": "Monitorar",
+     "item": "Deixar os alertas do Search Console chegando a um e-mail lido",
+     "prioridade": "obrigatorio",
+     "porque": "o Google avisa invasão e problema de indexação",
+     "fontes": [
+      "gsc-verify"
+     ]
+    },
+    {
+     "id": "SEG-20",
+     "etapa": "Monitorar",
+     "item": "Manter logs com retenção suficiente para investigar (sugestão: 90 dias)",
+     "prioridade": "recomendado",
+     "porque": "invasão costuma ser descoberta semanas depois",
+     "fontes": []
+    },
+    {
+     "id": "SEG-21",
+     "etapa": "Monitorar",
+     "item": "Manter backup 3-2-1 testado, pelo checklist de backup",
+     "prioridade": "obrigatorio",
+     "porque": "é o seguro de todos os outros itens",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "SEG-22",
+     "etapa": "Revisão",
+     "item": "Fazer uma revisão anual usando o OWASP ASVS nível 1 como régua",
+     "prioridade": "opcional",
+     "porque": "régua pública e completa",
+     "fontes": [
+      "owasp-asvs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LAN",
+   "slug": "07-lancamento",
+   "titulo": "Lançamento do site",
+   "pedido_original": true,
+   "introducao": "Antes, na virada e nos 30 dias seguintes. Os erros mais caros de lançamento são noindex esquecido e redirect que falta.",
+   "itens": [
+    {
+     "id": "LAN-01",
+     "etapa": "Antes (D-7)",
+     "item": "Revisar todo o texto (ortografia, preço, telefone, endereço, links)",
+     "prioridade": "obrigatorio",
+     "porque": "erro no ar custa confiança",
+     "fontes": []
+    },
+    {
+     "id": "LAN-02",
+     "etapa": "Antes (D-7)",
+     "item": "Testar cada formulário e botão de WhatsApp de ponta a ponta, até chegar no e-mail ou no CRM",
+     "prioridade": "obrigatorio",
+     "porque": "conversão que não chega é perda invisível",
+     "fontes": []
+    },
+    {
+     "id": "LAN-03",
+     "etapa": "Antes (D-7)",
+     "item": "Testar em celular, tablet e computador nos navegadores principais",
+     "prioridade": "obrigatorio",
+     "porque": "o visitante não usa só o seu navegador",
+     "fontes": [
+      "g-mobile"
+     ]
+    },
+    {
+     "id": "LAN-04",
+     "etapa": "Antes (D-7)",
+     "item": "Conferir que todas as páginas estão publicadas, sem texto provisório",
+     "prioridade": "obrigatorio",
+     "porque": "página vazia passa impressão de abandono",
+     "fontes": []
+    },
+    {
+     "id": "LAN-05",
+     "etapa": "Antes (D-7)",
+     "item": "Conferir a política de privacidade e o banner de consentimento",
+     "prioridade": "obrigatorio",
+     "porque": "tag antes do consentimento é risco de LGPD",
+     "fontes": [
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "LAN-06",
+     "etapa": "Antes (D-7)",
+     "item": "Medir a velocidade das páginas principais",
+     "prioridade": "recomendado",
+     "porque": "lançar lento é começar atrás",
+     "fontes": [
+      "psi"
+     ]
+    },
+    {
+     "id": "LAN-07",
+     "etapa": "Antes (D-7)",
+     "item": "Mapear os redirects 301 do site antigo, se houver, pelo checklist de migração",
+     "prioridade": "obrigatorio",
+     "porque": "URL antiga sem redirect perde posição e link",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "LAN-08",
+     "etapa": "Antes (D-7)",
+     "item": "Fazer backup completo antes da virada",
+     "prioridade": "obrigatorio",
+     "porque": "permite voltar atrás",
+     "fontes": []
+    },
+    {
+     "id": "LAN-09",
+     "etapa": "Virada (D0)",
+     "item": "Tirar o noindex e a senha do ambiente de testes e conferir o robots.txt sem Disallow: /",
+     "prioridade": "obrigatorio",
+     "porque": "com noindex ou Disallow esquecido, o site novo não entra no Google",
+     "fontes": [
+      "g-robots"
+     ]
+    },
+    {
+     "id": "LAN-10",
+     "etapa": "Virada (D0)",
+     "item": "Conferir canonical, sitemap e links apontando para o domínio final, não para o de testes",
+     "prioridade": "obrigatorio",
+     "porque": "canonical errado manda o Google para o lugar errado",
+     "fontes": [
+      "g-sitemap"
+     ]
+    },
+    {
+     "id": "LAN-11",
+     "etapa": "Virada (D0)",
+     "item": "Baixar o TTL do DNS um ou dois dias antes e fazer a virada",
+     "prioridade": "recomendado",
+     "porque": "a troca propaga mais rápido",
+     "fontes": []
+    },
+    {
+     "id": "LAN-12",
+     "etapa": "Virada (D0)",
+     "item": "Conferir HTTPS no domínio final, com e sem www",
+     "prioridade": "obrigatorio",
+     "porque": "certificado faltando bloqueia o acesso",
+     "fontes": [
+      "g-https"
+     ]
+    },
+    {
+     "id": "LAN-13",
+     "etapa": "Virada (D0)",
+     "item": "Enviar o sitemap no Search Console e no Bing Webmaster Tools (IndexNow opcional)",
+     "prioridade": "recomendado",
+     "porque": "acelera a descoberta",
+     "fontes": [
+      "g-sitemap",
+      "bing",
+      "indexnow"
+     ]
+    },
+    {
+     "id": "LAN-14",
+     "etapa": "Virada (D0)",
+     "item": "Inspecionar a URL da Home no Search Console",
+     "prioridade": "recomendado",
+     "porque": "confirma que o Google consegue ler a página",
+     "fontes": [
+      "gsc-verify"
+     ]
+    },
+    {
+     "id": "LAN-15",
+     "etapa": "Virada (D0)",
+     "item": "Conferir que o GA4 recebe dados e que os eventos-chave disparam",
+     "prioridade": "obrigatorio",
+     "porque": "sem dado desde o dia 1 não há comparação",
+     "fontes": [
+      "ga4-key"
+     ]
+    },
+    {
+     "id": "LAN-16",
+     "etapa": "Depois (D+1 a D+30)",
+     "item": "Acompanhar o relatório de páginas e os erros 404 e 5xx no Search Console",
+     "prioridade": "obrigatorio",
+     "porque": "pega problema de indexação cedo",
+     "fontes": [
+      "g-status"
+     ]
+    },
+    {
+     "id": "LAN-17",
+     "etapa": "Depois (D+1 a D+30)",
+     "item": "Conferir a indexação das páginas principais",
+     "prioridade": "recomendado",
+     "porque": "página fora do índice não aparece",
+     "fontes": []
+    },
+    {
+     "id": "LAN-18",
+     "etapa": "Depois (D+1 a D+30)",
+     "item": "Fazer um lançamento restrito para um grupo antes do anúncio",
+     "prioridade": "opcional",
+     "porque": "gente real acha erro que teste não acha",
+     "fontes": []
+    },
+    {
+     "id": "LAN-19",
+     "etapa": "Depois (D+1 a D+30)",
+     "item": "Atualizar o Perfil da Empresa, as redes e as assinaturas de e-mail com o site",
+     "prioridade": "recomendado",
+     "porque": "todo canal passa a levar para o site",
+     "fontes": [
+      "gbp"
+     ]
+    },
+    {
+     "id": "LAN-20",
+     "etapa": "Depois (D+1 a D+30)",
+     "item": "Fazer a revisão de 30 dias com os dados de busca e de conversão",
+     "prioridade": "recomendado",
+     "porque": "corrige rota com dado, não com impressão",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "MKT",
+   "slug": "08-marketing",
+   "titulo": "Marketing do site",
+   "pedido_original": true,
+   "introducao": "Itens verificáveis de presença e aquisição. Não promete posição nem resultado.",
+   "itens": [
+    {
+     "id": "MKT-01",
+     "etapa": "Base",
+     "item": "Definir metas e indicadores (sessões orgânicas, conversões, custo por contato)",
+     "prioridade": "obrigatorio",
+     "porque": "sem meta não se sabe se o marketing funciona",
+     "fontes": []
+    },
+    {
+     "id": "MKT-02",
+     "etapa": "Base",
+     "item": "Mapear quem aparece no Google e nas IAs para as buscas do negócio",
+     "prioridade": "recomendado",
+     "porque": "mostra o padrão do que já é escolhido",
+     "fontes": []
+    },
+    {
+     "id": "MKT-03",
+     "etapa": "Base",
+     "item": "Montar o plano de conteúdo por intenção de busca, com calendário",
+     "prioridade": "recomendado",
+     "porque": "conteúdo sem plano repete assunto e canibaliza",
+     "fontes": [
+      "g-helpful"
+     ]
+    },
+    {
+     "id": "MKT-04",
+     "etapa": "Base",
+     "item": "Criar e verificar o Perfil da Empresa no Google seguindo as diretrizes (negócio com atendimento local)",
+     "prioridade": "obrigatorio",
+     "porque": "é a vitrine no Maps e na busca local",
+     "fontes": [
+      "gbp"
+     ]
+    },
+    {
+     "id": "MKT-05",
+     "etapa": "Base",
+     "item": "Criar perfis nas redes com o mesmo nome, mesma descrição e link do site",
+     "prioridade": "recomendado",
+     "porque": "coerência de nome e dados reforça a entidade",
+     "fontes": []
+    },
+    {
+     "id": "MKT-06",
+     "etapa": "SEO",
+     "item": "Revisar o SEO técnico pelos checklists de criação e de performance",
+     "prioridade": "recomendado",
+     "porque": "base técnica antes de conteúdo",
+     "fontes": []
+    },
+    {
+     "id": "MKT-07",
+     "etapa": "SEO",
+     "item": "Revisar título, headings, conteúdo e links internos de cada página",
+     "prioridade": "recomendado",
+     "porque": "é o SEO da página",
+     "fontes": [
+      "g-starter"
+     ]
+    },
+    {
+     "id": "MKT-08",
+     "etapa": "SEO",
+     "item": "Buscar links e menções em diretórios, parceiros e imprensa, sem comprar links",
+     "prioridade": "obrigatorio",
+     "porque": "comprar link que passa PageRank viola as políticas do Google",
+     "fontes": [
+      "g-spam"
+     ]
+    },
+    {
+     "id": "MKT-09",
+     "etapa": "SEO",
+     "item": "Revisar conteúdo antigo a cada trimestre",
+     "prioridade": "recomendado",
+     "porque": "dado e preço velhos perdem confiança",
+     "fontes": []
+    },
+    {
+     "id": "MKT-10",
+     "etapa": "GEO",
+     "item": "Rodar o checklist de GEO e visibilidade em IA",
+     "prioridade": "recomendado",
+     "porque": "ser recomendado pelas IAs depende de base técnica e de entidade",
+     "fontes": []
+    },
+    {
+     "id": "MKT-11",
+     "etapa": "E-mail",
+     "item": "Montar lista de e-mail só com consentimento e descadastro em um clique",
+     "prioridade": "recomendado",
+     "porque": "é exigência dos provedores para envio em volume",
+     "fontes": [
+      "g-sender",
+      "lgpd"
+     ]
+    },
+    {
+     "id": "MKT-12",
+     "etapa": "Mídia paga",
+     "item": "Se houver mídia paga, medir pelo mesmo evento-chave do orgânico",
+     "prioridade": "opcional",
+     "porque": "permite comparar canais com a mesma régua",
+     "fontes": [
+      "ga4-key"
+     ]
+    },
+    {
+     "id": "MKT-13",
+     "etapa": "Medição",
+     "item": "Usar UTMs padronizadas em campanhas e links externos",
+     "prioridade": "recomendado",
+     "porque": "sem UTM a origem vira \"direto\"",
+     "fontes": []
+    },
+    {
+     "id": "MKT-14",
+     "etapa": "Medição",
+     "item": "Gerar relatório mensal com o mesmo recorte",
+     "prioridade": "recomendado",
+     "porque": "comparação só vale com a mesma régua",
+     "fontes": []
+    },
+    {
+     "id": "MKT-15",
+     "etapa": "Medição",
+     "item": "Revisar o plano a cada trimestre com base no dado",
+     "prioridade": "recomendado",
+     "porque": "substitui o \"ajustar conforme o necessário\" por uma data",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "MPE",
+   "slug": "09-manutencao-periodica",
+   "titulo": "Manutenção periódica",
+   "pedido_original": true,
+   "introducao": "Organizada por frequência, para virar rotina com dono e data.",
+   "itens": [
+    {
+     "id": "MPE-01",
+     "etapa": "Semanal",
+     "item": "Aplicar atualizações de segurança de CMS e plugins, com backup antes",
+     "prioridade": "obrigatorio",
+     "porque": "janela entre a correção publicada e o ataque é curta",
+     "fontes": [
+      "wp-auto"
+     ]
+    },
+    {
+     "id": "MPE-02",
+     "etapa": "Semanal",
+     "item": "Conferir que o backup rodou",
+     "prioridade": "obrigatorio",
+     "porque": "backup que falha em silêncio não existe",
+     "fontes": []
+    },
+    {
+     "id": "MPE-03",
+     "etapa": "Semanal",
+     "item": "Olhar alertas do Search Console e do monitor de disponibilidade",
+     "prioridade": "obrigatorio",
+     "porque": "problema pego cedo custa menos",
+     "fontes": [
+      "gsc-verify"
+     ]
+    },
+    {
+     "id": "MPE-04",
+     "etapa": "Semanal",
+     "item": "Testar o formulário principal",
+     "prioridade": "recomendado",
+     "porque": "formulário quebra depois de atualização",
+     "fontes": []
+    },
+    {
+     "id": "MPE-05",
+     "etapa": "Mensal",
+     "item": "Aplicar as demais atualizações, primeiro em homologação",
+     "prioridade": "recomendado",
+     "porque": "atualização grande quebra layout ou função",
+     "fontes": []
+    },
+    {
+     "id": "MPE-06",
+     "etapa": "Mensal",
+     "item": "Ler Search Console e GA4: cliques, conversões e páginas que caíram",
+     "prioridade": "recomendado",
+     "porque": "queda pequena vira queda grande",
+     "fontes": []
+    },
+    {
+     "id": "MPE-07",
+     "etapa": "Mensal",
+     "item": "Procurar links quebrados e redirects em cadeia",
+     "prioridade": "recomendado",
+     "porque": "link quebrado desperdiça visita e rastreamento",
+     "fontes": [
+      "g-status"
+     ]
+    },
+    {
+     "id": "MPE-08",
+     "etapa": "Mensal",
+     "item": "Conferir erros 404 e 5xx no Search Console ou nos logs",
+     "prioridade": "recomendado",
+     "porque": "erro de servidor tira página do índice",
+     "fontes": [
+      "g-status"
+     ]
+    },
+    {
+     "id": "MPE-09",
+     "etapa": "Mensal",
+     "item": "Revisar usuários e acessos",
+     "prioridade": "recomendado",
+     "porque": "acesso que sobrou é risco",
+     "fontes": []
+    },
+    {
+     "id": "MPE-10",
+     "etapa": "Mensal",
+     "item": "Limpar spam de comentários e formulários, revisões e dados temporários",
+     "prioridade": "opcional",
+     "porque": "banco menor responde mais rápido",
+     "fontes": []
+    },
+    {
+     "id": "MPE-11",
+     "etapa": "Trimestral",
+     "item": "Testar a restauração do backup em ambiente separado",
+     "prioridade": "obrigatorio",
+     "porque": "só o teste prova que o backup serve",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "MPE-12",
+     "etapa": "Trimestral",
+     "item": "Ler o relatório de Core Web Vitals",
+     "prioridade": "recomendado",
+     "porque": "tema e plugin novos pioram a velocidade",
+     "fontes": [
+      "g-cwv"
+     ]
+    },
+    {
+     "id": "MPE-13",
+     "etapa": "Trimestral",
+     "item": "Revisar conteúdo antigo (datas, preços, fatos)",
+     "prioridade": "recomendado",
+     "porque": "informação velha perde confiança",
+     "fontes": []
+    },
+    {
+     "id": "MPE-14",
+     "etapa": "Trimestral",
+     "item": "Trocar plugins abandonados pelo autor",
+     "prioridade": "recomendado",
+     "porque": "plugin sem manutenção não recebe correção",
+     "fontes": [
+      "wp-hardening"
+     ]
+    },
+    {
+     "id": "MPE-15",
+     "etapa": "Trimestral",
+     "item": "Conferir dados estruturados no Teste de pesquisa aprimorada",
+     "prioridade": "recomendado",
+     "porque": "tema novo quebra schema em silêncio",
+     "fontes": [
+      "rich-test"
+     ]
+    },
+    {
+     "id": "MPE-16",
+     "etapa": "Trimestral",
+     "item": "Conferir robots.txt e regras de robôs de IA na Cloudflare",
+     "prioridade": "recomendado",
+     "porque": "configuração muda com atualização de serviço",
+     "fontes": [
+      "cf-ai",
+      "g-robots"
+     ]
+    },
+    {
+     "id": "MPE-17",
+     "etapa": "Anual",
+     "item": "Conferir renovação de domínio, hospedagem e certificado e os dados do titular",
+     "prioridade": "obrigatorio",
+     "porque": "domínio ou certificado vencido derruba o site inteiro",
+     "fontes": [
+      "icann-reg"
+     ]
+    },
+    {
+     "id": "MPE-18",
+     "etapa": "Anual",
+     "item": "Revisar política de privacidade e cookies",
+     "prioridade": "recomendado",
+     "porque": "ferramentas e tags mudam",
+     "fontes": [
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "MPE-19",
+     "etapa": "Anual",
+     "item": "Conferir a versão do PHP e o fim do suporte",
+     "prioridade": "obrigatorio",
+     "porque": "versão sem suporte não recebe correção",
+     "fontes": [
+      "php-ver"
+     ]
+    },
+    {
+     "id": "MPE-20",
+     "etapa": "Anual",
+     "item": "Fazer a auditoria de segurança completa",
+     "prioridade": "recomendado",
+     "porque": "olhar de fora acha o que a rotina não vê",
+     "fontes": [
+      "owasp-asvs"
+     ]
+    },
+    {
+     "id": "MPE-21",
+     "etapa": "Anual",
+     "item": "Revisar a acessibilidade das páginas principais",
+     "prioridade": "opcional",
+     "porque": "conteúdo novo traz problema novo",
+     "fontes": [
+      "wcag22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MEM",
+   "slug": "10-manutencao-emergencial",
+   "titulo": "Manutenção emergencial",
+   "pedido_original": true,
+   "introducao": "Preparar antes, fazer a triagem por camada nos primeiros minutos e resolver pelo sintoma.",
+   "itens": [
+    {
+     "id": "MEM-01",
+     "etapa": "Preparação",
+     "item": "Manter um documento de emergência com acessos (no cofre) e contatos de suporte de registrador, hospedagem, Cloudflare e desenvolvedor",
+     "prioridade": "obrigatorio",
+     "porque": "na emergência ninguém acha senha",
+     "fontes": []
+    },
+    {
+     "id": "MEM-02",
+     "etapa": "Preparação",
+     "item": "Manter backup recente fora do servidor com restauração testada",
+     "prioridade": "obrigatorio",
+     "porque": "é a saída de quase toda emergência",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "MEM-03",
+     "etapa": "Preparação",
+     "item": "Configurar monitor de disponibilidade avisando por dois canais",
+     "prioridade": "recomendado",
+     "porque": "um canal falha justo na hora",
+     "fontes": []
+    },
+    {
+     "id": "MEM-04",
+     "etapa": "Triagem",
+     "item": "Confirmar o problema de fora (outra rede, outro aparelho) e anotar a hora",
+     "prioridade": "obrigatorio",
+     "porque": "evita perseguir problema local",
+     "fontes": []
+    },
+    {
+     "id": "MEM-05",
+     "etapa": "Triagem",
+     "item": "Achar a camada: domínio vencido, DNS, Cloudflare, servidor ou aplicação",
+     "prioridade": "obrigatorio",
+     "porque": "cada camada tem um dono e uma correção",
+     "fontes": []
+    },
+    {
+     "id": "MEM-06",
+     "etapa": "Triagem",
+     "item": "Conferir as páginas de status da Cloudflare e da hospedagem",
+     "prioridade": "recomendado",
+     "porque": "a falha pode ser do fornecedor",
+     "fontes": [
+      "cf-status"
+     ]
+    },
+    {
+     "id": "MEM-07",
+     "etapa": "Triagem",
+     "item": "Conferir a última mudança (publicação, atualização de plugin) e desfazer",
+     "prioridade": "obrigatorio",
+     "porque": "a causa costuma ser a última coisa que mudou",
+     "fontes": []
+    },
+    {
+     "id": "MEM-08",
+     "etapa": "Por sintoma",
+     "item": "Site fora com erro 5xx: ler o log de erro, conferir recursos e desativar o último plugin (no WordPress, renomear a pasta ou usar o modo de recuperação)",
+     "prioridade": "recomendado",
+     "porque": "isola a causa sem apagar nada",
+     "fontes": [
+      "wp-recovery"
+     ]
+    },
+    {
+     "id": "MEM-09",
+     "etapa": "Por sintoma",
+     "item": "Erro de certificado: conferir validade e o modo SSL da Cloudflare",
+     "prioridade": "recomendado",
+     "porque": "certificado vencido ou modo errado são as causas comuns",
+     "fontes": [
+      "cf-ssl"
+     ]
+    },
+    {
+     "id": "MEM-10",
+     "etapa": "Por sintoma",
+     "item": "Domínio parou de resolver: conferir vencimento, congelamento e nameservers",
+     "prioridade": "obrigatorio",
+     "porque": "é a queda que leva tudo junto, inclusive e-mail",
+     "fontes": [
+      "rb"
+     ]
+    },
+    {
+     "id": "MEM-11",
+     "etapa": "Por sintoma",
+     "item": "Site lento ou fora por excesso de acesso: ligar o modo I'm Under Attack ou regra de limite de taxa",
+     "prioridade": "recomendado",
+     "porque": "segura ataque enquanto se investiga",
+     "fontes": [
+      "cf-attack",
+      "cf-rate"
+     ]
+    },
+    {
+     "id": "MEM-12",
+     "etapa": "Por sintoma",
+     "item": "Site invadido: seguir o checklist de site hackeado",
+     "prioridade": "obrigatorio",
+     "porque": "tem ordem própria",
+     "fontes": []
+    },
+    {
+     "id": "MEM-13",
+     "etapa": "Por sintoma",
+     "item": "Queda brusca no Google: conferir ações manuais, problemas de segurança e noindex ou robots.txt acidental",
+     "prioridade": "recomendado",
+     "porque": "são as causas que dependem só de você",
+     "fontes": [
+      "g-drops",
+      "g-manual"
+     ]
+    },
+    {
+     "id": "MEM-14",
+     "etapa": "Por sintoma",
+     "item": "E-mail parou: conferir MX, SPF e DKIM",
+     "prioridade": "recomendado",
+     "porque": "e-mail depende do DNS tanto quanto o site",
+     "fontes": [
+      "rfc7208"
+     ]
+    },
+    {
+     "id": "MEM-15",
+     "etapa": "Durante",
+     "item": "Se o site precisar ficar fora, responder 503 com Retry-After, nunca página de erro com status 200",
+     "prioridade": "recomendado",
+     "porque": "o Google trata 503 como temporário; a orientação vale para 1 a 2 dias, poucos dias no máximo",
+     "fontes": [
+      "g-503"
+     ]
+    },
+    {
+     "id": "MEM-16",
+     "etapa": "Durante",
+     "item": "Avisar clientes e equipe por outro canal",
+     "prioridade": "recomendado",
+     "porque": "silêncio na queda custa mais que a queda",
+     "fontes": []
+    },
+    {
+     "id": "MEM-17",
+     "etapa": "Depois",
+     "item": "Escrever o registro do incidente (causa, correção, prevenção)",
+     "prioridade": "obrigatorio",
+     "porque": "sem registro, o mesmo erro volta",
+     "fontes": [
+      "nist-61"
+     ]
+    },
+    {
+     "id": "MEM-18",
+     "etapa": "Depois",
+     "item": "Acompanhar o Search Console nos dias seguintes",
+     "prioridade": "recomendado",
+     "porque": "queda longa gera erro de rastreamento",
+     "fontes": [
+      "g-status"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EML",
+   "slug": "11-email-do-dominio",
+   "titulo": "E-mail do domínio (SPF, DKIM, DMARC)",
+   "pedido_original": false,
+   "introducao": "Autenticação de e-mail é exigência dos grandes provedores e proteção contra golpe com o nome da empresa.",
+   "itens": [
+    {
+     "id": "EML-01",
+     "etapa": "Provedor",
+     "item": "Escolher o provedor de e-mail sem depender só da hospedagem compartilhada",
+     "prioridade": "recomendado",
+     "porque": "e-mail da hospedagem cai junto com o site",
+     "fontes": []
+    },
+    {
+     "id": "EML-02",
+     "etapa": "DNS",
+     "item": "Configurar e testar os registros MX",
+     "prioridade": "obrigatorio",
+     "porque": "é o que faz o e-mail chegar",
+     "fontes": []
+    },
+    {
+     "id": "EML-03",
+     "etapa": "DNS",
+     "item": "Publicar um único registro SPF por domínio, com até 10 consultas de DNS",
+     "prioridade": "obrigatorio",
+     "porque": "dois SPF ou mais de 10 consultas fazem o SPF falhar",
+     "fontes": [
+      "rfc7208"
+     ]
+    },
+    {
+     "id": "EML-04",
+     "etapa": "DNS",
+     "item": "Ativar DKIM no provedor, com chave de 2048 bits quando suportado",
+     "prioridade": "obrigatorio",
+     "porque": "assina a mensagem e prova a origem",
+     "fontes": [
+      "rfc6376",
+      "g-dkim"
+     ]
+    },
+    {
+     "id": "EML-05",
+     "etapa": "DNS",
+     "item": "Publicar DMARC começando em p=none com relatório e subir para quarantine ou reject",
+     "prioridade": "obrigatorio",
+     "porque": "dá visibilidade antes de bloquear",
+     "fontes": [
+      "rfc9989",
+      "g-dmarc"
+     ]
+    },
+    {
+     "id": "EML-06",
+     "etapa": "DNS",
+     "item": "Incluir no SPF e no DKIM todo serviço que envia em nome do domínio (site, CRM, newsletter)",
+     "prioridade": "obrigatorio",
+     "porque": "envio esquecido falha na autenticação",
+     "fontes": [
+      "g-sender"
+     ]
+    },
+    {
+     "id": "EML-07",
+     "etapa": "Site",
+     "item": "Enviar e-mails do site por SMTP autenticado, não pela função mail() do servidor",
+     "prioridade": "recomendado",
+     "porque": "e-mail sem autenticação vai para o spam",
+     "fontes": []
+    },
+    {
+     "id": "EML-08",
+     "etapa": "DNS",
+     "item": "Em domínios que não enviam e-mail, publicar SPF v=spf1 -all e DMARC p=reject",
+     "prioridade": "recomendado",
+     "porque": "impede falsificação do domínio parado",
+     "fontes": [
+      "rfc7208",
+      "rfc9989"
+     ]
+    },
+    {
+     "id": "EML-09",
+     "etapa": "DNS",
+     "item": "Publicar MTA-STS e TLS-RPT",
+     "prioridade": "opcional",
+     "porque": "exige TLS na entrega",
+     "fontes": [
+      "rfc8461"
+     ]
+    },
+    {
+     "id": "EML-10",
+     "etapa": "Teste",
+     "item": "Enviar para Gmail e Outlook e conferir no cabeçalho spf=pass, dkim=pass e dmarc=pass",
+     "prioridade": "obrigatorio",
+     "porque": "a única prova é o cabeçalho",
+     "fontes": [
+      "g-sender"
+     ]
+    },
+    {
+     "id": "EML-11",
+     "etapa": "Envio em volume",
+     "item": "Seguir as exigências para envio em volume (descadastro em um clique, taxa de spam baixa)",
+     "prioridade": "recomendado",
+     "porque": "sem isso o Gmail recusa a mensagem",
+     "fontes": [
+      "g-sender"
+     ]
+    },
+    {
+     "id": "EML-12",
+     "etapa": "Monitorar",
+     "item": "Ler os relatórios de DMARC",
+     "prioridade": "recomendado",
+     "porque": "mostra quem envia em nome do domínio",
+     "fontes": [
+      "rfc9989"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BKP",
+   "slug": "12-backup-e-restauracao",
+   "titulo": "Backup e restauração",
+   "pedido_original": false,
+   "introducao": "Base dos checklists de segurança, site hackeado e manutenção emergencial. Backup só conta depois do teste de restauração.",
+   "itens": [
+    {
+     "id": "BKP-01",
+     "etapa": "Escopo",
+     "item": "Listar o que entra: arquivos, banco, configurações, zona de DNS, regras da Cloudflare e e-mails",
+     "prioridade": "obrigatorio",
+     "porque": "backup só do site não restaura o resto",
+     "fontes": []
+    },
+    {
+     "id": "BKP-02",
+     "etapa": "Escopo",
+     "item": "Seguir a regra 3-2-1 (três cópias, duas mídias, uma fora do local)",
+     "prioridade": "recomendado",
+     "porque": "régua simples e conhecida",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "BKP-03",
+     "etapa": "Frequência",
+     "item": "Definir a frequência pelo ritmo de mudança (diária para loja ou blog ativo)",
+     "prioridade": "recomendado",
+     "porque": "o que mudou depois do último backup se perde",
+     "fontes": []
+    },
+    {
+     "id": "BKP-04",
+     "etapa": "Frequência",
+     "item": "Manter retenção de pelo menos 30 dias",
+     "prioridade": "recomendado",
+     "porque": "invasão silenciosa só aparece depois",
+     "fontes": []
+    },
+    {
+     "id": "BKP-05",
+     "etapa": "Onde",
+     "item": "Guardar uma cópia fora do servidor e fora da conta da hospedagem",
+     "prioridade": "obrigatorio",
+     "porque": "conta suspensa ou invadida leva o backup junto",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "BKP-06",
+     "etapa": "Onde",
+     "item": "Criptografar a cópia externa",
+     "prioridade": "recomendado",
+     "porque": "backup tem dado pessoal e senha",
+     "fontes": []
+    },
+    {
+     "id": "BKP-07",
+     "etapa": "Rotina",
+     "item": "Fazer backup antes de toda atualização",
+     "prioridade": "obrigatorio",
+     "porque": "permite desfazer em minutos",
+     "fontes": []
+    },
+    {
+     "id": "BKP-08",
+     "etapa": "Rotina",
+     "item": "Configurar alerta de falha de backup",
+     "prioridade": "recomendado",
+     "porque": "falha sem aviso só aparece no dia em que o backup faz falta",
+     "fontes": []
+    },
+    {
+     "id": "BKP-09",
+     "etapa": "Restauração",
+     "item": "Testar a restauração a cada trimestre em ambiente separado e cronometrar",
+     "prioridade": "obrigatorio",
+     "porque": "só o teste prova que funciona",
+     "fontes": [
+      "cisa-backup"
+     ]
+    },
+    {
+     "id": "BKP-10",
+     "etapa": "Restauração",
+     "item": "Escrever o passo a passo da restauração",
+     "prioridade": "recomendado",
+     "porque": "na emergência ninguém lembra a ordem",
+     "fontes": []
+    },
+    {
+     "id": "BKP-11",
+     "etapa": "Restauração",
+     "item": "Exportar a zona de DNS e as configurações da Cloudflare",
+     "prioridade": "recomendado",
+     "porque": "refazer DNS de memória derruba serviço",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "MIG",
+   "slug": "13-migracao",
+   "titulo": "Migração de site, domínio ou hospedagem sem perder SEO",
+   "pedido_original": false,
+   "introducao": "A operação que mais derruba tráfego orgânico. Leitura técnica complementar: checklist técnico de migração em lucasferraz.com.",
+   "itens": [
+    {
+     "id": "MIG-01",
+     "etapa": "Antes",
+     "item": "Fazer inventário de URLs (sitemap, páginas com cliques no Search Console, links externos, logs)",
+     "prioridade": "obrigatorio",
+     "porque": "URL fora do inventário fica sem redirect",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "MIG-02",
+     "etapa": "Antes",
+     "item": "Montar o mapa de redirect 1 para 1 (URL antiga para a nova equivalente)",
+     "prioridade": "obrigatorio",
+     "porque": "redirect para a Home vira soft 404",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "MIG-03",
+     "etapa": "Antes",
+     "item": "Registrar o ponto de partida (posições, cliques, páginas principais)",
+     "prioridade": "recomendado",
+     "porque": "sem base não se mede o impacto",
+     "fontes": []
+    },
+    {
+     "id": "MIG-04",
+     "etapa": "Antes",
+     "item": "Montar a homologação com noindex ou senha",
+     "prioridade": "obrigatorio",
+     "porque": "evita indexar a cópia",
+     "fontes": []
+    },
+    {
+     "id": "MIG-05",
+     "etapa": "Antes",
+     "item": "Manter título, conteúdo e dados estruturados das páginas que ranqueiam",
+     "prioridade": "recomendado",
+     "porque": "mudar tudo junto dificulta achar a causa da queda",
+     "fontes": []
+    },
+    {
+     "id": "MIG-06",
+     "etapa": "Virada",
+     "item": "Usar redirect 301 sem cadeias",
+     "prioridade": "obrigatorio",
+     "porque": "sinal de mudança permanente",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "MIG-07",
+     "etapa": "Virada",
+     "item": "Usar a ferramenta Mudança de endereço no Search Console (troca de domínio)",
+     "prioridade": "obrigatorio",
+     "porque": "avisa o Google da troca",
+     "fontes": [
+      "g-coa"
+     ]
+    },
+    {
+     "id": "MIG-08",
+     "etapa": "Virada",
+     "item": "Atualizar links internos, canonical, hreflang e sitemap para as URLs novas",
+     "prioridade": "obrigatorio",
+     "porque": "sinal coerente acelera a troca",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "MIG-09",
+     "etapa": "Virada",
+     "item": "Manter os redirects por pelo menos 1 ano, como pede o guia de migração (a ferramenta Mudança de endereço exige no mínimo 180 dias), e o domínio antigo registrado",
+     "prioridade": "obrigatorio",
+     "porque": "tirar cedo perde o sinal acumulado",
+     "fontes": [
+      "g-move",
+      "g-coa"
+     ]
+    },
+    {
+     "id": "MIG-10",
+     "etapa": "Virada",
+     "item": "Trocar só de hospedagem: baixar o TTL, copiar, testar pelo arquivo hosts, virar o DNS e manter o servidor antigo alguns dias",
+     "prioridade": "recomendado",
+     "porque": "troca sem queda",
+     "fontes": []
+    },
+    {
+     "id": "MIG-11",
+     "etapa": "Depois",
+     "item": "Acompanhar as duas propriedades no Search Console, 404 e rastreamento",
+     "prioridade": "obrigatorio",
+     "porque": "pega redirect que faltou",
+     "fontes": [
+      "g-move"
+     ]
+    },
+    {
+     "id": "MIG-12",
+     "etapa": "Depois",
+     "item": "Atualizar Perfil da Empresa, redes e os principais links externos",
+     "prioridade": "recomendado",
+     "porque": "reduz dependência do redirect",
+     "fontes": [
+      "gbp"
+     ]
+    },
+    {
+     "id": "MIG-13",
+     "etapa": "Depois",
+     "item": "Comparar com o ponto de partida em 30, 60 e 90 dias",
+     "prioridade": "recomendado",
+     "porque": "a migração se mede em meses",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "MED",
+   "slug": "14-search-console-e-analytics",
+   "titulo": "Search Console e Analytics",
+   "pedido_original": false,
+   "introducao": "Marketing, lançamento e manutenção dependem de medição montada direito desde o primeiro dia.",
+   "itens": [
+    {
+     "id": "MED-01",
+     "etapa": "Search Console",
+     "item": "Criar propriedade de domínio com verificação por DNS",
+     "prioridade": "obrigatorio",
+     "porque": "cobre todos os subdomínios e protocolos",
+     "fontes": [
+      "gsc-verify"
+     ]
+    },
+    {
+     "id": "MED-02",
+     "etapa": "Search Console",
+     "item": "Enviar o sitemap",
+     "prioridade": "obrigatorio",
+     "porque": "acelera a descoberta",
+     "fontes": [
+      "g-sitemap"
+     ]
+    },
+    {
+     "id": "MED-03",
+     "etapa": "Search Console",
+     "item": "Revisar os usuários com acesso",
+     "prioridade": "recomendado",
+     "porque": "acesso que sobrou é risco",
+     "fontes": [
+      "gsc-verify"
+     ]
+    },
+    {
+     "id": "MED-04",
+     "etapa": "Bing",
+     "item": "Criar o Bing Webmaster Tools (dá para importar do Search Console)",
+     "prioridade": "recomendado",
+     "porque": "o Bing alimenta outros buscadores e assistentes",
+     "fontes": [
+      "bing"
+     ]
+    },
+    {
+     "id": "MED-05",
+     "etapa": "GA4",
+     "item": "Criar a propriedade com filtro de tráfego interno e retenção de dados no máximo disponível",
+     "prioridade": "recomendado",
+     "porque": "dado interno distorce; retenção curta limita comparação",
+     "fontes": [
+      "ga4-ret"
+     ]
+    },
+    {
+     "id": "MED-06",
+     "etapa": "GA4",
+     "item": "Marcar eventos-chave (formulário, WhatsApp, telefone)",
+     "prioridade": "obrigatorio",
+     "porque": "é o que mede orçamento",
+     "fontes": [
+      "ga4-key"
+     ]
+    },
+    {
+     "id": "MED-07",
+     "etapa": "GA4",
+     "item": "Vincular o GA4 ao Search Console",
+     "prioridade": "recomendado",
+     "porque": "junta busca e comportamento",
+     "fontes": [
+      "ga4-gsc"
+     ]
+    },
+    {
+     "id": "MED-08",
+     "etapa": "Consentimento",
+     "item": "Carregar as tags só depois do consentimento",
+     "prioridade": "obrigatorio",
+     "porque": "LGPD e o guia de cookies da ANPD",
+     "fontes": [
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "MED-09",
+     "etapa": "Rotina",
+     "item": "Padronizar UTMs",
+     "prioridade": "recomendado",
+     "porque": "origem coerente entre campanhas",
+     "fontes": []
+    },
+    {
+     "id": "MED-10",
+     "etapa": "Rotina",
+     "item": "Anotar publicações e atualizações para ler as quedas",
+     "prioridade": "recomendado",
+     "porque": "sem anotação, queda vira mistério",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "PER",
+   "slug": "15-performance-core-web-vitals",
+   "titulo": "Performance e Core Web Vitals",
+   "pedido_original": false,
+   "introducao": "A parte de velocidade do site, medida com os limites publicados para Core Web Vitals.",
+   "itens": [
+    {
+     "id": "PER-01",
+     "etapa": "Medir",
+     "item": "Ler os dados de campo (relatório de Core Web Vitals, CrUX) e os de laboratório (PageSpeed Insights)",
+     "prioridade": "obrigatorio",
+     "porque": "campo é o que o usuário vive; laboratório explica",
+     "fontes": [
+      "g-cwv",
+      "crux",
+      "psi"
+     ]
+    },
+    {
+     "id": "PER-02",
+     "etapa": "Metas",
+     "item": "Atingir LCP, INP e CLS na faixa boa no percentil 75",
+     "prioridade": "obrigatorio",
+     "porque": "são os limites publicados pelo Google",
+     "fontes": [
+      "g-cwv"
+     ]
+    },
+    {
+     "id": "PER-03",
+     "etapa": "Imagem",
+     "item": "Não usar lazy-load na imagem do LCP e dar prioridade alta a ela",
+     "prioridade": "recomendado",
+     "porque": "a maior imagem precisa chegar primeiro",
+     "fontes": [
+      "lcp"
+     ]
+    },
+    {
+     "id": "PER-04",
+     "etapa": "Imagem",
+     "item": "Definir largura e altura em toda imagem e embed",
+     "prioridade": "obrigatorio",
+     "porque": "evita pulo de layout (CLS)",
+     "fontes": [
+      "g-cwv"
+     ]
+    },
+    {
+     "id": "PER-05",
+     "etapa": "Imagem",
+     "item": "Servir WebP ou AVIF com srcset",
+     "prioridade": "recomendado",
+     "porque": "arquivo menor no celular",
+     "fontes": [
+      "g-images"
+     ]
+    },
+    {
+     "id": "PER-06",
+     "etapa": "Entrega",
+     "item": "Usar cache de página, cache de navegador e CDN",
+     "prioridade": "recomendado",
+     "porque": "reduz o tempo de resposta",
+     "fontes": []
+    },
+    {
+     "id": "PER-07",
+     "etapa": "Scripts",
+     "item": "Auditar scripts de terceiros e adiar o que não é crítico",
+     "prioridade": "recomendado",
+     "porque": "script de terceiro ocupa o navegador e piora o INP",
+     "fontes": []
+    },
+    {
+     "id": "PER-08",
+     "etapa": "Fontes",
+     "item": "Usar font-display e pré-carregar só a fonte principal",
+     "prioridade": "recomendado",
+     "porque": "evita texto invisível",
+     "fontes": []
+    },
+    {
+     "id": "PER-09",
+     "etapa": "Servidor",
+     "item": "Medir o TTFB e corrigir servidor ou cache",
+     "prioridade": "recomendado",
+     "porque": "sem resposta rápida nada mais adianta",
+     "fontes": []
+    },
+    {
+     "id": "PER-10",
+     "etapa": "Rotina",
+     "item": "Medir de novo a cada troca de tema ou plugin",
+     "prioridade": "recomendado",
+     "porque": "mudança pequena pesa",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "LGP",
+   "slug": "16-lgpd-e-cookies",
+   "titulo": "LGPD e cookies",
+   "pedido_original": false,
+   "introducao": "Todo site com formulário trata dado pessoal. Este checklist não substitui orientação jurídica.",
+   "itens": [
+    {
+     "id": "LGP-01",
+     "etapa": "Transparência",
+     "item": "Publicar política de privacidade com controlador, finalidades, bases legais, direitos e canal de contato",
+     "prioridade": "obrigatorio",
+     "porque": "a LGPD exige informação clara ao titular",
+     "fontes": [
+      "lgpd"
+     ]
+    },
+    {
+     "id": "LGP-02",
+     "etapa": "Transparência",
+     "item": "Indicar o encarregado ou o canal de comunicação com o titular",
+     "prioridade": "recomendado",
+     "porque": "o titular precisa de um canal para exercer os direitos",
+     "fontes": [
+      "lgpd"
+     ]
+    },
+    {
+     "id": "LGP-03",
+     "etapa": "Cookies",
+     "item": "Banner em que recusar é tão fácil quanto aceitar; cookie não necessário só depois do consentimento",
+     "prioridade": "obrigatorio",
+     "porque": "é a orientação do guia de cookies da ANPD",
+     "fontes": [
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "LGP-04",
+     "etapa": "Cookies",
+     "item": "Manter inventário de cookies e tags",
+     "prioridade": "recomendado",
+     "porque": "não dá para pedir consentimento do que não se conhece",
+     "fontes": [
+      "anpd-cookies"
+     ]
+    },
+    {
+     "id": "LGP-05",
+     "etapa": "Formulários",
+     "item": "Pedir só o dado necessário e dizer para que serve",
+     "prioridade": "obrigatorio",
+     "porque": "princípio da necessidade",
+     "fontes": [
+      "lgpd"
+     ]
+    },
+    {
+     "id": "LGP-06",
+     "etapa": "Formulários",
+     "item": "Definir quanto tempo o lead fica guardado e como é excluído",
+     "prioridade": "recomendado",
+     "porque": "dado guardado sem prazo é risco",
+     "fontes": [
+      "lgpd"
+     ]
+    },
+    {
+     "id": "LGP-07",
+     "etapa": "Registro",
+     "item": "Guardar o registro do consentimento",
+     "prioridade": "recomendado",
+     "porque": "prova o consentimento se for questionado",
+     "fontes": []
+    },
+    {
+     "id": "LGP-08",
+     "etapa": "Fornecedores",
+     "item": "Conferir os termos de quem trata dado por você (hospedagem, CRM, e-mail)",
+     "prioridade": "recomendado",
+     "porque": "o controlador responde pelo operador",
+     "fontes": [
+      "lgpd"
+     ]
+    },
+    {
+     "id": "LGP-09",
+     "etapa": "Incidente",
+     "item": "Ter o roteiro de comunicação de incidente à ANPD e aos titulares",
+     "prioridade": "recomendado",
+     "porque": "o prazo para comunicar é de 3 dias úteis",
+     "fontes": [
+      "lgpd",
+      "anpd-incidente"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ACE",
+   "slug": "17-acessibilidade",
+   "titulo": "Acessibilidade",
+   "pedido_original": false,
+   "introducao": "A régua é a WCAG 2.2 nível AA, e a Lei Brasileira de Inclusão exige acessibilidade em sites de empresas.",
+   "itens": [
+    {
+     "id": "ACE-01",
+     "etapa": "Texto",
+     "item": "Garantir contraste mínimo de 4,5:1 no texto comum",
+     "prioridade": "obrigatorio",
+     "porque": "critério 1.4.3 da WCAG",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-02",
+     "etapa": "Texto",
+     "item": "Declarar o idioma da página (lang=\"pt-BR\")",
+     "prioridade": "obrigatorio",
+     "porque": "o leitor de tela pronuncia certo",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-03",
+     "etapa": "Imagem",
+     "item": "Dar alt descritivo às imagens que informam e alt vazio às decorativas",
+     "prioridade": "obrigatorio",
+     "porque": "critério 1.1.1",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-04",
+     "etapa": "Navegação",
+     "item": "Navegar tudo pelo teclado com foco visível",
+     "prioridade": "obrigatorio",
+     "porque": "quem não usa mouse precisa chegar a tudo",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-05",
+     "etapa": "Formulários",
+     "item": "Dar rótulo visível a cada campo e mensagem de erro clara",
+     "prioridade": "obrigatorio",
+     "porque": "formulário inacessível perde contato",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-06",
+     "etapa": "Estrutura",
+     "item": "Usar headings em ordem e regiões (header, main, nav, footer)",
+     "prioridade": "recomendado",
+     "porque": "leitor de tela navega por elas",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-07",
+     "etapa": "Mídia",
+     "item": "Legendar os vídeos",
+     "prioridade": "recomendado",
+     "porque": "critério 1.2.2",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-08",
+     "etapa": "Layout",
+     "item": "Conferir zoom de 200% e tela de 320 px sem rolagem lateral",
+     "prioridade": "recomendado",
+     "porque": "critérios 1.4.4 e 1.4.10",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-09",
+     "etapa": "Layout",
+     "item": "Dar alvo de toque de pelo menos 24 por 24 pixels",
+     "prioridade": "recomendado",
+     "porque": "critério 2.5.8, novo na WCAG 2.2",
+     "fontes": [
+      "wcag22"
+     ]
+    },
+    {
+     "id": "ACE-10",
+     "etapa": "Teste",
+     "item": "Testar com leitor de tela e com verificador automático",
+     "prioridade": "recomendado",
+     "porque": "o verificador acha só parte dos problemas",
+     "fontes": []
+    },
+    {
+     "id": "ACE-11",
+     "etapa": "Declaração",
+     "item": "Publicar declaração de acessibilidade com contato",
+     "prioridade": "opcional",
+     "porque": "canal para quem encontrar barreira",
+     "fontes": [
+      "emag"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GEO",
+   "slug": "18-geo-visibilidade-em-ia",
+   "titulo": "GEO e visibilidade em IA (técnico)",
+   "pedido_original": false,
+   "introducao": "A camada técnica para o site poder ser lido e citado por buscadores com IA. Entidade e prova social estão nos checklists do repositório a-empresa-que-a-ia-recomenda. Nenhum item garante citação.",
+   "itens": [
+    {
+     "id": "GEO-01",
+     "etapa": "Acesso",
+     "item": "Decidir no robots.txt quais robôs de IA liberar, separando busca (OAI-SearchBot, Claude-SearchBot, PerplexityBot) de treino",
+     "prioridade": "obrigatorio",
+     "porque": "bloquear robô de busca tira o site das respostas",
+     "fontes": [
+      "openai-bots",
+      "anthropic-bots",
+      "perplexity-bots"
+     ]
+    },
+    {
+     "id": "GEO-02",
+     "etapa": "Acesso",
+     "item": "Conferir que a Cloudflare ou o WAF não bloqueiam esses robôs sem querer",
+     "prioridade": "obrigatorio",
+     "porque": "bloqueio na borda não aparece no robots.txt",
+     "fontes": [
+      "cf-ai"
+     ]
+    },
+    {
+     "id": "GEO-03",
+     "etapa": "Acesso",
+     "item": "Entregar o conteúdo principal no HTML, sem depender de JavaScript",
+     "prioridade": "recomendado",
+     "porque": "vários robôs de IA não executam JavaScript",
+     "fontes": []
+    },
+    {
+     "id": "GEO-04",
+     "etapa": "Google",
+     "item": "Garantir que a página é indexável e pode ter snippet (não há requisito extra para AI Overviews e AI Mode)",
+     "prioridade": "obrigatorio",
+     "porque": "é a regra publicada pelo Google",
+     "fontes": [
+      "g-ai"
+     ]
+    },
+    {
+     "id": "GEO-05",
+     "etapa": "Google",
+     "item": "Evitar nosnippet e max-snippet:0 nas páginas que devem ser citadas",
+     "prioridade": "recomendado",
+     "porque": "essas diretivas também limitam os recursos de IA",
+     "fontes": [
+      "g-ai"
+     ]
+    },
+    {
+     "id": "GEO-06",
+     "etapa": "Entidade",
+     "item": "Publicar Organization ou Person com sameAs coerentes",
+     "prioridade": "recomendado",
+     "porque": "ajuda a desambiguar a empresa",
+     "fontes": [
+      "schema-org"
+     ]
+    },
+    {
+     "id": "GEO-07",
+     "etapa": "Bing",
+     "item": "Manter o site no Bing Webmaster Tools",
+     "prioridade": "recomendado",
+     "porque": "o índice do Bing alimenta assistentes",
+     "fontes": [
+      "bing"
+     ]
+    },
+    {
+     "id": "GEO-08",
+     "etapa": "Arquivos",
+     "item": "Avaliar o llms.txt como opcional (proposta sem adoção declarada pelos buscadores)",
+     "prioridade": "opcional",
+     "porque": "custo baixo, efeito não comprovado",
+     "fontes": []
+    },
+    {
+     "id": "GEO-09",
+     "etapa": "Medição",
+     "item": "Medir citação com protocolo repetível e datado",
+     "prioridade": "recomendado",
+     "porque": "sem protocolo, a medição é anedota",
+     "fontes": []
+    },
+    {
+     "id": "GEO-10",
+     "etapa": "Medição",
+     "item": "Ler os logs para ver quais robôs de IA visitam o site",
+     "prioridade": "opcional",
+     "porque": "mostra o acesso real",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "FOR",
+   "slug": "19-troca-de-fornecedor",
+   "titulo": "Troca de fornecedor ou encerramento do site",
+   "pedido_original": false,
+   "introducao": "É na troca de fornecedor que o dono costuma descobrir que o domínio, o GA4 ou o Perfil da Empresa estão no nome de outra pessoa.",
+   "itens": [
+    {
+     "id": "FOR-01",
+     "etapa": "Propriedade",
+     "item": "Confirmar domínio no nome do dono e senha do registrador com o dono",
+     "prioridade": "obrigatorio",
+     "porque": "é o ativo mais difícil de recuperar",
+     "fontes": [
+      "rb",
+      "icann-reg"
+     ]
+    },
+    {
+     "id": "FOR-02",
+     "etapa": "Propriedade",
+     "item": "Listar todos os acessos (hospedagem, CMS, Cloudflare, Search Console, GA4, Perfil da Empresa, e-mail, redes) e transferir a propriedade",
+     "prioridade": "obrigatorio",
+     "porque": "acesso de administrador não é propriedade",
+     "fontes": []
+    },
+    {
+     "id": "FOR-03",
+     "etapa": "Propriedade",
+     "item": "Conferir em nome de quem estão as licenças de tema e plugins",
+     "prioridade": "recomendado",
+     "porque": "licença do fornecedor pode ser cancelada",
+     "fontes": []
+    },
+    {
+     "id": "FOR-04",
+     "etapa": "Propriedade",
+     "item": "Conferir em nome de quem estão contas de anúncio e pixels",
+     "prioridade": "recomendado",
+     "porque": "histórico de campanha é do dono",
+     "fontes": []
+    },
+    {
+     "id": "FOR-05",
+     "etapa": "Saída",
+     "item": "Exportar backup completo e conteúdo antes do fim do contrato",
+     "prioridade": "obrigatorio",
+     "porque": "depois do fim, o fornecedor pode apagar",
+     "fontes": []
+    },
+    {
+     "id": "FOR-06",
+     "etapa": "Saída",
+     "item": "Remover os usuários do fornecedor anterior e trocar as senhas",
+     "prioridade": "obrigatorio",
+     "porque": "fecha o acesso antigo",
+     "fontes": []
+    },
+    {
+     "id": "FOR-07",
+     "etapa": "Saída",
+     "item": "Revogar chaves de API e integrações",
+     "prioridade": "obrigatorio",
+     "porque": "integração esquecida continua com acesso",
+     "fontes": []
+    },
+    {
+     "id": "FOR-08",
+     "etapa": "Encerramento",
+     "item": "Ao fechar o site, manter o domínio registrado e redirecionar ou responder 410",
+     "prioridade": "recomendado",
+     "porque": "domínio solto pode ser comprado e usado por outro",
+     "fontes": [
+      "g-status"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ECO",
+   "slug": "20-loja-virtual",
+   "titulo": "Loja virtual (itens extras)",
+   "pedido_original": false,
+   "introducao": "Itens extras para quem vende online, somados aos do checklist de criação de site.",
+   "itens": [
+    {
+     "id": "ECO-01",
+     "etapa": "Obrigações",
+     "item": "Mostrar no site as informações exigidas para comércio eletrônico (CNPJ, endereço, atendimento, preço total)",
+     "prioridade": "obrigatorio",
+     "porque": "exigência do Decreto 7.962/2013",
+     "fontes": [
+      "dec7962"
+     ]
+    },
+    {
+     "id": "ECO-02",
+     "etapa": "Obrigações",
+     "item": "Publicar política de troca e devolução com o direito de arrependimento de 7 dias",
+     "prioridade": "obrigatorio",
+     "porque": "previsto no Código de Defesa do Consumidor",
+     "fontes": [
+      "cdc"
+     ]
+    },
+    {
+     "id": "ECO-03",
+     "etapa": "Pagamento",
+     "item": "Integrar gateway que não guarda dados de cartão no seu servidor",
+     "prioridade": "obrigatorio",
+     "porque": "dado de cartão no servidor é risco alto",
+     "fontes": []
+    },
+    {
+     "id": "ECO-04",
+     "etapa": "Frete",
+     "item": "Integrar transportadoras e conferir o cálculo com pedidos de teste",
+     "prioridade": "recomendado",
+     "porque": "frete errado vira prejuízo ou carrinho abandonado",
+     "fontes": []
+    },
+    {
+     "id": "ECO-05",
+     "etapa": "Estoque",
+     "item": "Integrar o controle de estoque e testar a baixa",
+     "prioridade": "recomendado",
+     "porque": "vender o que não há gera cancelamento",
+     "fontes": []
+    },
+    {
+     "id": "ECO-06",
+     "etapa": "Dados",
+     "item": "Publicar dados estruturados de produto e oferta",
+     "prioridade": "recomendado",
+     "porque": "elegibilidade para resultado com preço",
+     "fontes": [
+      "rich-test"
+     ]
+    },
+    {
+     "id": "ECO-07",
+     "etapa": "Teste",
+     "item": "Fazer pedido de ponta a ponta antes de lançar",
+     "prioridade": "obrigatorio",
+     "porque": "é o único teste que prova a loja",
+     "fontes": []
+    }
+   ]
+  }
+ ]
+}

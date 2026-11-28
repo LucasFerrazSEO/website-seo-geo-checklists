@@ -1,0 +1,8 @@
+id,etapa,item,prioridade,porque,fontes,status
+ECO-01,Obrigações,"Mostrar no site as informações exigidas para comércio eletrônico (CNPJ, endereço, atendimento, preço total).",obrigatorio,Exigência do Decreto 7.962/2013.,https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm,Não iniciada
+ECO-02,Obrigações,Publicar política de troca e devolução com o direito de arrependimento de 7 dias.,obrigatorio,Previsto no Código de Defesa do Consumidor.,https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm,Não iniciada
+ECO-03,Pagamento,Integrar gateway que não guarda dados de cartão no seu servidor.,obrigatorio,Dado de cartão no servidor é risco alto.,,Não iniciada
+ECO-04,Frete,Integrar transportadoras e conferir o cálculo com pedidos de teste.,recomendado,Frete errado vira prejuízo ou carrinho abandonado.,,Não iniciada
+ECO-05,Estoque,Integrar o controle de estoque e testar a baixa.,recomendado,Vender o que não há gera cancelamento.,,Não iniciada
+ECO-06,Dados,Publicar dados estruturados de produto e oferta.,recomendado,Elegibilidade para resultado com preço.,https://search.google.com/test/rich-results,Não iniciada
+ECO-07,Teste,Fazer pedido de ponta a ponta antes de lançar.,obrigatorio,É o único teste que prova a loja.,,Não iniciada

@@ -1,0 +1,80 @@
+name: 05 · Configurar a Cloudflare
+description: DNS, SSL, segurança e cache na ordem que não derruba o site, com o cuidado de não bloquear robôs de busca e de
+  IA sem querer.
+title: '[CFL] Configurar a Cloudflare: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'DNS, SSL, segurança e cache na ordem que não derruba o site, com o cuidado de não bloquear robôs de busca e de
+      IA sem querer.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/05-cloudflare.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/05-cloudflare.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Conta e DNS
+    options:
+    - label: CFL-01 · Obrigatório. Criar a conta no nome do dono, com dois fatores e membros com papel próprio.
+    - label: CFL-02 · Obrigatório. Conferir a zona importada registro a registro antes de trocar os nameservers (MX, TXT de
+        verificação, subdomínios).
+    - label: CFL-03 · Obrigatório. Trocar os nameservers no registrador e esperar a zona ficar ativa.
+    - label: CFL-04 · Obrigatório. Decidir o que passa pelo proxy e o que fica só no DNS (MX e serviços que não são web ficam
+        fora do proxy).
+    - label: CFL-05 · Recomendado. Ativar o DNSSEC na Cloudflare e cadastrar o DS no registrador.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: SSL/TLS
+    options:
+    - label: CFL-06 · Obrigatório. Usar o modo Full (strict) com certificado válido na origem; nunca Flexible.
+    - label: CFL-07 · Obrigatório. Ligar Always Use HTTPS.
+    - label: CFL-08 · Recomendado. Ligar Automatic HTTPS Rewrites.
+    - label: CFL-09 · Recomendado. Ligar HSTS só com o site todo em HTTPS, começando com max-age curto.
+    - label: CFL-10 · Recomendado. Definir a versão mínima de TLS em 1.2.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Segurança
+    options:
+    - label: CFL-11 · Recomendado. Criar regra personalizada do WAF para login e admin (desafio ou bloqueio por país ou IP).
+    - label: CFL-12 · Opcional. Restringir áreas administrativas a IPs conhecidos com regra personalizada (no lugar do antigo
+        Zone Lockdown).
+    - label: CFL-13 · Opcional. Avaliar o Bot Fight Mode antes de ligar.
+    - label: CFL-14 · Obrigatório. Conferir a configuração de bloqueio de robôs de IA e decidir quais liberar (busca) e quais
+        bloquear (treino).
+    - label: CFL-15 · Opcional. Criar regra de limite de taxa para login e formulários.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Velocidade e cache
+    options:
+    - label: 'CFL-16 · Obrigatório. Criar Cache Rules: estáticos em cache, admin, carrinho e área logada fora.'
+    - label: CFL-17 · Opcional. Ligar Early Hints.
+    - label: CFL-18 · Opcional. Ligar Cloudflare Fonts se o site usa Google Fonts.
+    - label: CFL-19 · Opcional. Testar o Rocket Loader antes de deixar ligado.
+    - label: CFL-20 · Opcional. Ligar Crawler Hints.
+    - label: CFL-21 · Opcional. Avaliar o Always Online.
+    - label: CFL-22 · Recomendado. Limpar o cache a cada publicação ou automatizar a limpeza.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Scrape Shield
+    options:
+    - label: CFL-23 · Opcional. Conferir o Email Address Obfuscation, que vem ligado no cadastro, e desligar se quebrar algum
+        script.
+    - label: CFL-24 · Opcional. Ligar Hotlink Protection.
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Conferência
+    options:
+    - label: CFL-25 · Recomendado. Conferir cabeçalhos (cf-cache-status) e testar login, formulário e carrinho depois de cada
+        regra.

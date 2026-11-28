@@ -1,0 +1,49 @@
+name: 13 · Migração de site, domínio ou hospedagem sem perder SEO
+description: 'A operação que mais derruba tráfego orgânico. Leitura técnica complementar: checklist técnico de migração em
+  lucasferraz.com.'
+title: '[MIG] Migração de site, domínio ou hospedagem sem perder SEO: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'A operação que mais derruba tráfego orgânico. Leitura técnica complementar: checklist técnico de migração em lucasferraz.com.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/13-migracao.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/13-migracao.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Antes
+    options:
+    - label: MIG-01 · Obrigatório. Fazer inventário de URLs (sitemap, páginas com cliques no Search Console, links externos,
+        logs).
+    - label: MIG-02 · Obrigatório. Montar o mapa de redirect 1 para 1 (URL antiga para a nova equivalente).
+    - label: MIG-03 · Recomendado. Registrar o ponto de partida (posições, cliques, páginas principais).
+    - label: MIG-04 · Obrigatório. Montar a homologação com noindex ou senha.
+    - label: MIG-05 · Recomendado. Manter título, conteúdo e dados estruturados das páginas que ranqueiam.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Virada
+    options:
+    - label: MIG-06 · Obrigatório. Usar redirect 301 sem cadeias.
+    - label: MIG-07 · Obrigatório. Usar a ferramenta Mudança de endereço no Search Console (troca de domínio).
+    - label: MIG-08 · Obrigatório. Atualizar links internos, canonical, hreflang e sitemap para as URLs novas.
+    - label: MIG-09 · Obrigatório. Manter os redirects por pelo menos 1 ano, como pede o guia de migração (a ferramenta Mudança
+        de endereço exige no mínimo 180 dias), e o domínio antigo registrado.
+    - label: 'MIG-10 · Recomendado. Trocar só de hospedagem: baixar o TTL, copiar, testar pelo arquivo hosts, virar o DNS
+        e manter o servidor antigo alguns dias.'
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Depois
+    options:
+    - label: MIG-11 · Obrigatório. Acompanhar as duas propriedades no Search Console, 404 e rastreamento.
+    - label: MIG-12 · Recomendado. Atualizar Perfil da Empresa, redes e os principais links externos.
+    - label: MIG-13 · Recomendado. Comparar com o ponto de partida em 30, 60 e 90 dias.

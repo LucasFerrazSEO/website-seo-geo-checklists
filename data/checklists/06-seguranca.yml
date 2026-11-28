@@ -1,0 +1,158 @@
+id: SEG
+slug: 06-seguranca
+titulo: Segurança do servidor e do site
+pedido_original: true
+introducao: Acesso, software, configuração e monitoramento, com régua externa (OWASP, NIST, documentação
+  do WordPress).
+itens:
+- id: SEG-01
+  etapa: Acesso
+  item: Ativar dois fatores em registrador, hospedagem, CMS, Cloudflare, e-mail e Search Console
+  prioridade: obrigatorio
+  porque: senha sozinha não basta
+  fontes:
+  - owasp-auth
+- id: SEG-02
+  etapa: Acesso
+  item: Usar senhas longas e únicas em gerenciador de senhas, sem troca periódica forçada sem motivo
+  prioridade: obrigatorio
+  porque: o NIST pede ao menos 15 caracteres quando a senha é o único fator e proíbe troca periódica sem
+    indício de vazamento
+  fontes:
+  - nist-63b
+- id: SEG-03
+  etapa: Acesso
+  item: Dar a cada pessoa um usuário próprio com o mínimo de permissão
+  prioridade: obrigatorio
+  porque: limita o estrago de uma conta vazada
+  fontes:
+  - owasp-auth
+- id: SEG-04
+  etapa: Acesso
+  item: Remover acessos de ex-funcionários e ex-fornecedores
+  prioridade: obrigatorio
+  porque: acesso esquecido é porta aberta
+  fontes: []
+- id: SEG-05
+  etapa: Acesso
+  item: Usar SSH com chave e sem login de root por senha
+  prioridade: recomendado
+  porque: fecha a força bruta no servidor
+  fontes: []
+- id: SEG-06
+  etapa: Software
+  item: Manter CMS, plugins, temas e PHP em versão com suporte, com atualização automática de segurança
+  prioridade: obrigatorio
+  porque: falha já corrigida pelo fabricante continua aberta em quem não atualiza
+  fontes:
+  - wp-auto
+  - php-ver
+- id: SEG-07
+  etapa: Software
+  item: Remover plugins e temas sem uso; nunca usar pirata
+  prioridade: obrigatorio
+  porque: código parado também é explorado
+  fontes:
+  - wp-hardening
+- id: SEG-08
+  etapa: Software
+  item: Acompanhar avisos de vulnerabilidade dos plugins instalados
+  prioridade: recomendado
+  porque: dá para agir antes do ataque
+  fontes: []
+- id: SEG-09
+  etapa: Configuração
+  item: Ligar HTTPS com HSTS
+  prioridade: obrigatorio
+  porque: impede o rebaixamento para HTTP
+  fontes:
+  - mdn-hsts
+- id: SEG-10
+  etapa: Configuração
+  item: Configurar CSP, X-Content-Type-Options, Referrer-Policy, frame-ancestors e Permissions-Policy
+  prioridade: recomendado
+  porque: reduzem XSS, clickjacking e vazamento de dados
+  fontes:
+  - owasp-headers
+  - mdn-csp
+- id: SEG-11
+  etapa: Configuração
+  item: Desligar a edição de arquivos pelo painel do WordPress (DISALLOW_FILE_EDIT)
+  prioridade: recomendado
+  porque: invasor no painel não edita PHP
+  fontes:
+  - wp-config
+  - wp-hardening
+- id: SEG-12
+  etapa: Configuração
+  item: Deixar wp-config.php e .env fora da pasta pública ou bloqueados
+  prioridade: obrigatorio
+  porque: guardam senha do banco e chaves
+  fontes:
+  - wp-hardening
+- id: SEG-13
+  etapa: Configuração
+  item: Desligar o XML-RPC se não for usado
+  prioridade: recomendado
+  porque: é alvo frequente de força bruta
+  fontes:
+  - wp-hardening
+- id: SEG-14
+  etapa: Configuração
+  item: Limitar tentativas de login (no WAF ou no servidor)
+  prioridade: recomendado
+  porque: corta força bruta
+  fontes: []
+- id: SEG-15
+  etapa: Configuração
+  item: Validar formulários no servidor e bloquear upload de arquivo executável
+  prioridade: obrigatorio
+  porque: é a base contra injeção
+  fontes:
+  - owasp-top10
+- id: SEG-16
+  etapa: Configuração
+  item: Impedir execução de PHP na pasta de uploads
+  prioridade: recomendado
+  porque: arquivo enviado não vira código rodando
+  fontes:
+  - wp-hardening
+- id: SEG-17
+  etapa: Monitorar
+  item: Configurar monitor de disponibilidade com alerta
+  prioridade: recomendado
+  porque: você sabe da queda antes do cliente
+  fontes: []
+- id: SEG-18
+  etapa: Monitorar
+  item: Usar verificação de integridade de arquivos ou scanner de malware
+  prioridade: recomendado
+  porque: acha alteração silenciosa
+  fontes: []
+- id: SEG-19
+  etapa: Monitorar
+  item: Deixar os alertas do Search Console chegando a um e-mail lido
+  prioridade: obrigatorio
+  porque: o Google avisa invasão e problema de indexação
+  fontes:
+  - gsc-verify
+- id: SEG-20
+  etapa: Monitorar
+  item: 'Manter logs com retenção suficiente para investigar (sugestão: 90 dias)'
+  prioridade: recomendado
+  porque: invasão costuma ser descoberta semanas depois
+  fontes: []
+- id: SEG-21
+  etapa: Monitorar
+  item: Manter backup 3-2-1 testado, pelo checklist de backup
+  prioridade: obrigatorio
+  porque: é o seguro de todos os outros itens
+  fontes:
+  - cisa-backup
+- id: SEG-22
+  etapa: Revisão
+  item: Fazer uma revisão anual usando o OWASP ASVS nível 1 como régua
+  prioridade: opcional
+  porque: régua pública e completa
+  fontes:
+  - owasp-asvs

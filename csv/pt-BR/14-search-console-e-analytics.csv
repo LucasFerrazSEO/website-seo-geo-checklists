@@ -1,0 +1,11 @@
+id,etapa,item,prioridade,porque,fontes,status
+MED-01,Search Console,Criar propriedade de domínio com verificação por DNS.,obrigatorio,Cobre todos os subdomínios e protocolos.,https://support.google.com/webmasters/answer/9008080,Não iniciada
+MED-02,Search Console,Enviar o sitemap.,obrigatorio,Acelera a descoberta.,https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap,Não iniciada
+MED-03,Search Console,Revisar os usuários com acesso.,recomendado,Acesso que sobrou é risco.,https://support.google.com/webmasters/answer/9008080,Não iniciada
+MED-04,Bing,Criar o Bing Webmaster Tools (dá para importar do Search Console).,recomendado,O Bing alimenta outros buscadores e assistentes.,https://www.bing.com/webmasters/about,Não iniciada
+MED-05,GA4,Criar a propriedade com filtro de tráfego interno e retenção de dados no máximo disponível.,recomendado,Dado interno distorce; retenção curta limita comparação.,https://support.google.com/analytics/answer/7667196,Não iniciada
+MED-06,GA4,"Marcar eventos-chave (formulário, WhatsApp, telefone).",obrigatorio,É o que mede orçamento.,https://support.google.com/analytics/answer/9267568,Não iniciada
+MED-07,GA4,Vincular o GA4 ao Search Console.,recomendado,Junta busca e comportamento.,https://support.google.com/analytics/answer/10737381,Não iniciada
+MED-08,Consentimento,Carregar as tags só depois do consentimento.,obrigatorio,LGPD e o guia de cookies da ANPD.,https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf,Não iniciada
+MED-09,Rotina,Padronizar UTMs.,recomendado,Origem coerente entre campanhas.,,Não iniciada
+MED-10,Rotina,Anotar publicações e atualizações para ler as quedas.,recomendado,"Sem anotação, queda vira mistério.",,Não iniciada

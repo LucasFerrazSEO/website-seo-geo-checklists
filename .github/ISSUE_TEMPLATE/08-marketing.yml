@@ -1,0 +1,63 @@
+name: 08 · Marketing do site
+description: Itens verificáveis de presença e aquisição. Não promete posição nem resultado.
+title: '[MKT] Marketing do site: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Itens verificáveis de presença e aquisição. Não promete posição nem resultado.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/08-marketing.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/08-marketing.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Base
+    options:
+    - label: MKT-01 · Obrigatório. Definir metas e indicadores (sessões orgânicas, conversões, custo por contato).
+    - label: MKT-02 · Recomendado. Mapear quem aparece no Google e nas IAs para as buscas do negócio.
+    - label: MKT-03 · Recomendado. Montar o plano de conteúdo por intenção de busca, com calendário.
+    - label: MKT-04 · Obrigatório. Criar e verificar o Perfil da Empresa no Google seguindo as diretrizes (negócio com atendimento
+        local).
+    - label: MKT-05 · Recomendado. Criar perfis nas redes com o mesmo nome, mesma descrição e link do site.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: SEO
+    options:
+    - label: MKT-06 · Recomendado. Revisar o SEO técnico pelos checklists de criação e de performance.
+    - label: MKT-07 · Recomendado. Revisar título, headings, conteúdo e links internos de cada página.
+    - label: MKT-08 · Obrigatório. Buscar links e menções em diretórios, parceiros e imprensa, sem comprar links.
+    - label: MKT-09 · Recomendado. Revisar conteúdo antigo a cada trimestre.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: GEO
+    options:
+    - label: MKT-10 · Recomendado. Rodar o checklist de GEO e visibilidade em IA.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: E-mail
+    options:
+    - label: MKT-11 · Recomendado. Montar lista de e-mail só com consentimento e descadastro em um clique.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Mídia paga
+    options:
+    - label: MKT-12 · Opcional. Se houver mídia paga, medir pelo mesmo evento-chave do orgânico.
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Medição
+    options:
+    - label: MKT-13 · Recomendado. Usar UTMs padronizadas em campanhas e links externos.
+    - label: MKT-14 · Recomendado. Gerar relatório mensal com o mesmo recorte.
+    - label: MKT-15 · Recomendado. Revisar o plano a cada trimestre com base no dado.

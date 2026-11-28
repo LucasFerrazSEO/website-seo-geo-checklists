@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checklists de SEO, GEO e operação de sites</title>
+<meta name="description" content="Checklists verificáveis para comprar domínio, contratar hospedagem, criar, lançar, proteger e manter sites, com prioridade, porquê e fonte primária em cada item.">
+<link rel="canonical" href="https://lucasferrazseo.github.io/website-seo-geo-checklists/">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0b0f,#e8ebf5);--mut:light-dark(#4a5068,#a3abc6);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d6dcf2,#26304f);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--co);color:#fff;padding:24px max(5vw,16px)}header h1{margin:0 0 6px;font-size:clamp(26px,4vw,40px);line-height:1.1}header p{margin:0;max-width:70ch}
+header a{color:#fff}
+main{max-width:1000px;margin:auto;padding:20px max(4vw,16px) 60px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+select,input,button{font:inherit;min-height:44px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--co2);outline-offset:2px}
+.meter{height:10px;background:var(--zone);margin:6px 0 18px}.meter i{display:block;height:100%;background:var(--co)}
+h2{font-size:26px;margin:10px 0 4px}h3{font-size:18px;margin:22px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.item{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.item input{width:22px;height:22px;min-height:0;margin-top:3px}
+.item b{font-weight:600}.why,.src{font-size:14px;color:var(--mut)}.src a{color:var(--co2)}
+.p-obrigatorio{color:var(--ink)}.p-recomendado{color:var(--co2)}.p-opcional{color:var(--mut)}
+.done label{text-decoration:line-through;opacity:.7}
+footer{font-size:14px;color:var(--mut);margin-top:30px}
+@media print{header,.tools,.meter,footer{display:none}body{background:#fff;color:#000}.item{break-inside:avoid}.why,.src{color:#333}}
+</style></head><body>
+<header><h1>Checklists de SEO, GEO e operação de sites</h1>
+<p>Do domínio à manutenção. Cada item tem prioridade, porquê e fonte primária. As marcações ficam salvas só neste navegador. <a href="https://github.com/LucasFerrazSEO/website-seo-geo-checklists">Repositório no GitHub</a>.</p></header>
+<main>
+<div class="tools">
+<select id="cl" aria-label="Checklist"></select>
+<select id="pr" aria-label="Prioridade"><option value="">Todas as prioridades</option><option value="obrigatorio">Só obrigatórios</option><option value="recomendado">Só recomendados</option><option value="opcional">Só opcionais</option></select>
+<button id="limpar" type="button">Desmarcar este checklist</button>
+<button id="imprimir" type="button">Imprimir</button>
+</div>
+<div id="progresso" class="why"></div><div class="meter"><i id="barra" style="width:0"></i></div>
+<div id="conteudo"></div>
+<footer>Conteúdo sob CC BY 4.0, por <a href="https://lucasferraz.com">Lucas Ferraz</a>. Os checklists não garantem posição no Google nem citação por IA.</footer>
+</main>
+<script>
+{
+const D=/*DATA*/null;
+const P={obrigatorio:'Obrigatório',recomendado:'Recomendado',opcional:'Opcional'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fim=s=>/[.?!]$/.test(s)?s:s+'.';
+let estado={};try{estado=JSON.parse(localStorage.getItem('wsgc')||'{}')}catch(e){}
+const salvar=()=>{try{localStorage.setItem('wsgc',JSON.stringify(estado))}catch(e){}};
+$('cl').innerHTML=D.checklists.map((c,i)=>`<option value="${i}">${String(i+1).padStart(2,'0')} · ${esc(c.titulo)}</option>`).join('');
+const h=location.hash.slice(1);const ini=D.checklists.findIndex(c=>c.slug===h);if(ini>=0)$('cl').value=ini;
+function desenhar(){
+ const c=D.checklists[$('cl').value],pr=$('pr').value;
+ if(location.hash.slice(1)!==c.slug)history.replaceState(null,'','#'+c.slug);
+ let etapa=null,html=`<h2>${esc(c.titulo)}</h2><p>${esc(c.introducao)}</p>`;
+ for(const it of c.itens){
+  if(pr&&it.prioridade!==pr)continue;
+  if(it.etapa!==etapa){etapa=it.etapa;html+=`<h3>${esc(etapa)}</h3>`}
+  const f=it.fontes.length?it.fontes.map(k=>`<a href="${esc(D.fontes[k].url)}">${esc(D.fontes[k].titulo)}</a>`).join(' · '):'boa prática';
+  const ok=!!estado[it.id];
+  html+=`<div class="item${ok?' done':''}"><input type="checkbox" id="${it.id}"${ok?' checked':''}><div><label for="${it.id}"><b class="p-${it.prioridade}">${it.id} · ${P[it.prioridade]}.</b> ${esc(fim(it.item))}</label><div class="why">Por quê: ${esc(fim(it.porque.charAt(0).toUpperCase()+it.porque.slice(1)))}</div><div class="src">Fonte: ${f}</div></div></div>`;
+ }
+ $('conteudo').innerHTML=html;progresso();
+}
+function progresso(){const c=D.checklists[$('cl').value];const n=c.itens.filter(i=>estado[i.id]).length;$('progresso').textContent=`${n} de ${c.itens.length} itens feitos`;$('barra').style.width=(n/c.itens.length*100)+'%'}
+$('conteudo').addEventListener('change',e=>{if(e.target.type!=='checkbox')return;if(e.target.checked)estado[e.target.id]=1;else delete estado[e.target.id];e.target.closest('.item').classList.toggle('done',e.target.checked);salvar();progresso()});
+$('cl').addEventListener('change',desenhar);$('pr').addEventListener('change',desenhar);
+$('limpar').addEventListener('click',()=>{for(const i of D.checklists[$('cl').value].itens)delete estado[i.id];salvar();desenhar()});
+$('imprimir').addEventListener('click',()=>window.print());
+window.addEventListener('hashchange',()=>{const i=D.checklists.findIndex(c=>c.slug===location.hash.slice(1));if(i>=0){$('cl').value=i;desenhar()}});
+desenhar();
+}
+</script>
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>
+</body></html>

@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 9 * * 1"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Validate the YAML data
+        run: python scripts/validate.py
+      - name: Generated files match the YAML
+        run: python scripts/build.py --check
+      - name: Source links answer (weekly only)
+        if: github.event_name == 'schedule'
+        run: python scripts/validate.py --links

@@ -1,0 +1,70 @@
+name: 04 · Recuperar site hackeado
+description: Conter, diagnosticar, limpar e recuperar a presença no Google, nessa ordem.
+title: '[HCK] Recuperar site hackeado: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Conter, diagnosticar, limpar e recuperar a presença no Google, nessa ordem.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/04-site-hackeado.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/04-site-hackeado.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Conter
+    options:
+    - label: HCK-01 · Obrigatório. Copiar arquivos, banco e logs antes de mexer em qualquer coisa.
+    - label: HCK-02 · Obrigatório. Colocar o site em manutenção (503) ou tirar do ar se estiver servindo malware ou phishing.
+    - label: HCK-03 · Obrigatório. Trocar, de um dispositivo limpo, as senhas de registrador, hospedagem, CMS, SFTP ou SSH,
+        banco e e-mail.
+    - label: HCK-04 · Obrigatório. Encerrar sessões ativas e revogar chaves de API e tokens.
+    - label: HCK-05 · Recomendado. Avisar a hospedagem.
+    - label: HCK-06 · Obrigatório. Conferir se o registrador e o DNS não foram alterados.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Diagnosticar
+    options:
+    - label: HCK-07 · Obrigatório. Ler o relatório Problemas de segurança no Search Console e o status no Navegação segura.
+    - label: 'HCK-08 · Recomendado. Identificar o tipo: spam de SEO, redirecionamento, phishing, malware ou desfiguração.'
+    - label: HCK-09 · Obrigatório. Procurar administradores desconhecidos no CMS, no servidor e no Search Console.
+    - label: HCK-10 · Recomendado. Comparar os arquivos do núcleo com a versão oficial (no WordPress, wp core verify-checksums).
+    - label: HCK-11 · Recomendado. Procurar arquivos alterados recentemente, PHP na pasta de uploads, .htaccess modificado
+        e tarefas agendadas estranhas.
+    - label: HCK-12 · Recomendado. Ler os logs de acesso para achar a porta de entrada (plugin vulnerável, senha vazada, formulário).
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Limpar
+    options:
+    - label: HCK-13 · Obrigatório. Restaurar um backup limpo anterior à invasão ou reinstalar núcleo, tema e plugins de fonte
+        oficial.
+    - label: HCK-14 · Obrigatório. Remover plugins e temas abandonados ou piratas.
+    - label: HCK-15 · Obrigatório. Fechar a porta de entrada (atualizar, remover ou trocar o que foi explorado).
+    - label: HCK-16 · Obrigatório. Limpar o banco (usuários, opções e conteúdo com script injetado).
+    - label: HCK-17 · Obrigatório. Trocar as chaves e salts do WordPress no wp-config.php.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Recuperar presença
+    options:
+    - label: HCK-18 · Recomendado. Fazer as URLs de spam devolverem 404 ou 410 e, se preciso, pedir remoção temporária.
+    - label: HCK-19 · Obrigatório. Pedir revisão no relatório Problemas de segurança depois da limpeza.
+    - label: HCK-20 · Obrigatório. Conferir sitemaps e usuários extras no Search Console.
+    - label: HCK-21 · Recomendado. Se o e-mail do domínio mandou spam, conferir listas de bloqueio e o DMARC.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Depois
+    options:
+    - label: HCK-22 · Recomendado. Avaliar a comunicação à ANPD e aos titulares se houve dado pessoal exposto.
+    - label: HCK-23 · Opcional. Notificar o CERT.br se o site atacou terceiros.
+    - label: HCK-24 · Recomendado. Registrar a linha do tempo, a causa e a correção.
+    - label: HCK-25 · Recomendado. Fazer uma varredura de conferência 30 dias depois.

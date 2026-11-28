@@ -1,0 +1,55 @@
+name: 20 · Loja virtual (itens extras)
+description: Itens extras para quem vende online, somados aos do checklist de criação de site.
+title: '[ECO] Loja virtual (itens extras): '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Itens extras para quem vende online, somados aos do checklist de criação de site.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/20-loja-virtual.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/20-loja-virtual.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Obrigações
+    options:
+    - label: ECO-01 · Obrigatório. Mostrar no site as informações exigidas para comércio eletrônico (CNPJ, endereço, atendimento,
+        preço total).
+    - label: ECO-02 · Obrigatório. Publicar política de troca e devolução com o direito de arrependimento de 7 dias.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Pagamento
+    options:
+    - label: ECO-03 · Obrigatório. Integrar gateway que não guarda dados de cartão no seu servidor.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Frete
+    options:
+    - label: ECO-04 · Recomendado. Integrar transportadoras e conferir o cálculo com pedidos de teste.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Estoque
+    options:
+    - label: ECO-05 · Recomendado. Integrar o controle de estoque e testar a baixa.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Dados
+    options:
+    - label: ECO-06 · Recomendado. Publicar dados estruturados de produto e oferta.
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Teste
+    options:
+    - label: ECO-07 · Obrigatório. Fazer pedido de ponta a ponta antes de lançar.

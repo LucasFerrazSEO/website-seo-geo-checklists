@@ -1,0 +1,52 @@
+id: ECO
+slug: 20-loja-virtual
+titulo: Loja virtual (itens extras)
+pedido_original: false
+introducao: Itens extras para quem vende online, somados aos do checklist de criação de site.
+itens:
+- id: ECO-01
+  etapa: Obrigações
+  item: Mostrar no site as informações exigidas para comércio eletrônico (CNPJ, endereço, atendimento,
+    preço total)
+  prioridade: obrigatorio
+  porque: exigência do Decreto 7.962/2013
+  fontes:
+  - dec7962
+- id: ECO-02
+  etapa: Obrigações
+  item: Publicar política de troca e devolução com o direito de arrependimento de 7 dias
+  prioridade: obrigatorio
+  porque: previsto no Código de Defesa do Consumidor
+  fontes:
+  - cdc
+- id: ECO-03
+  etapa: Pagamento
+  item: Integrar gateway que não guarda dados de cartão no seu servidor
+  prioridade: obrigatorio
+  porque: dado de cartão no servidor é risco alto
+  fontes: []
+- id: ECO-04
+  etapa: Frete
+  item: Integrar transportadoras e conferir o cálculo com pedidos de teste
+  prioridade: recomendado
+  porque: frete errado vira prejuízo ou carrinho abandonado
+  fontes: []
+- id: ECO-05
+  etapa: Estoque
+  item: Integrar o controle de estoque e testar a baixa
+  prioridade: recomendado
+  porque: vender o que não há gera cancelamento
+  fontes: []
+- id: ECO-06
+  etapa: Dados
+  item: Publicar dados estruturados de produto e oferta
+  prioridade: recomendado
+  porque: elegibilidade para resultado com preço
+  fontes:
+  - rich-test
+- id: ECO-07
+  etapa: Teste
+  item: Fazer pedido de ponta a ponta antes de lançar
+  prioridade: obrigatorio
+  porque: é o único teste que prova a loja
+  fontes: []

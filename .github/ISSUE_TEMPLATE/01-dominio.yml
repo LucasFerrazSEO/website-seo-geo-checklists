@@ -1,0 +1,52 @@
+name: 01 · Comprar domínio
+description: Do nome livre ao domínio protegido, registrado no nome do dono e com DNS anotado.
+title: '[DOM] Comprar domínio: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Do nome livre ao domínio protegido, registrado no nome do dono e com DNS anotado.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/01-dominio.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/01-dominio.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Antes de escolher
+    options:
+    - label: DOM-01 · Obrigatório. Conferir se o nome está livre no registro do domínio (Registro.br para .br, registrador
+        para .com e outros).
+    - label: DOM-02 · Obrigatório. Pesquisar o nome na base de marcas do INPI, na classe da atividade.
+    - label: DOM-03 · Recomendado. Conferir o nome empresarial e o nome fantasia já usados no CNPJ.
+    - label: DOM-04 · Recomendado. Conferir se o mesmo @ está livre nas redes que o negócio vai usar.
+    - label: DOM-05 · Recomendado. Escolher a extensão (.com.br, .com ou outra) pelo público e pelas regras de quem pode registrar.
+    - label: DOM-06 · Opcional. Evitar hífen, número e grafia difícil de ditar.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Registro
+    options:
+    - label: DOM-07 · Obrigatório. Registrar no CPF ou CNPJ do dono do negócio, nunca no do desenvolvedor ou da agência.
+    - label: DOM-08 · Obrigatório. Usar e-mail de contato que não dependa do próprio domínio, e um segundo contato.
+    - label: DOM-09 · Obrigatório. Ativar autenticação em dois fatores na conta do registrador.
+    - label: DOM-10 · Obrigatório. Escolher o prazo do registro e ligar a renovação automática com cartão válido.
+    - label: DOM-11 · Recomendado. Ativar a privacidade dos dados do titular quando o registrador oferecer (no .br, conferir
+        o que o Registro.br publica).
+    - label: DOM-12 · Recomendado. Manter o bloqueio de transferência ligado.
+    - label: DOM-13 · Recomendado. Guardar acesso, data de vencimento e comprovante em um cofre de senhas da empresa.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: DNS
+    options:
+    - label: DOM-14 · Obrigatório. Decidir onde o DNS vai ficar (registrador, hospedagem ou Cloudflare) e anotar.
+    - label: DOM-15 · Obrigatório. Apontar os registros A, AAAA ou CNAME para a hospedagem e testar.
+    - label: DOM-16 · Obrigatório. Criar os registros de e-mail (MX, SPF, DKIM, DMARC) pelo checklist de e-mail do domínio.
+    - label: DOM-17 · Recomendado. Ativar o DNSSEC no provedor de DNS e conferir o registro DS no registro do domínio.
+    - label: DOM-18 · Recomendado. Criar lembrete próprio 60 e 30 dias antes do vencimento.
