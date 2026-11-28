@@ -1,0 +1,492 @@
+anpd-cookies:
+  conferida_em: '2026-11-28'
+  nota: PDF não extraído; versão e data conferidas pela notícia da ANPD
+  titulo: ANPD, guia orientativo de cookies (v1.0, out. 2022)
+  url: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf
+anpd-incidente:
+  conferida_em: '2026-11-28'
+  nota: 3 dias úteis
+  titulo: ANPD, comunicado de incidente de segurança (Resolução CD/ANPD nº 15/2024)
+  url: https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis
+anthropic-bots:
+  conferida_em: '2026-11-28'
+  nota: ClaudeBot, Claude-User, Claude-SearchBot
+  titulo: Anthropic, crawlers
+  url: https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
+bing:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Bing Webmaster Tools
+  url: https://www.bing.com/webmasters/about
+cdc:
+  conferida_em: '2026-11-28'
+  nota: arrependimento em 7 dias
+  titulo: Código de Defesa do Consumidor, art. 49
+  url: https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+certbr-inc:
+  conferida_em: '2026-11-28'
+  nota: cert@cert.br em cópia
+  titulo: CERT.br, recomendações para notificação de incidentes
+  url: https://cert.br/docs/notificacoes/
+cf-ai:
+  conferida_em: '2026-11-28'
+  nota: 'fontes divergem: a documentação diz que vem tudo liberado; o changelog de 01/07/2026 diz que
+    domínio novo, desde 15/09/2026, bloqueia treino e agente em páginas com anúncio. Conferir no painel'
+  titulo: Cloudflare, bloqueio de robôs de IA (AI Crawl Control)
+  url: https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/
+cf-attack:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Under Attack mode
+  url: https://developers.cloudflare.com/fundamentals/reference/under-attack-mode/
+cf-bfm:
+  conferida_em: '2026-11-28'
+  nota: pode desafiar tráfego de API e de app
+  titulo: Cloudflare, Bot Fight Mode
+  url: https://developers.cloudflare.com/bots/get-started/bot-fight-mode/
+cf-cache:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Cache Rules
+  url: https://developers.cloudflare.com/cache/how-to/cache-rules/
+cf-crawler:
+  conferida_em: '2026-11-28'
+  nota: usa IndexNow
+  titulo: Cloudflare, Crawler Hints
+  url: https://developers.cloudflare.com/cache/advanced-configuration/crawler-hints/
+cf-dnssec:
+  conferida_em: '2026-11-28'
+  nota: o DS vai no registrador
+  titulo: Cloudflare, DNSSEC
+  url: https://developers.cloudflare.com/dns/dnssec/
+cf-early:
+  conferida_em: '2026-11-28'
+  nota: só em HTTP/2 e HTTP/3
+  titulo: Cloudflare, Early Hints
+  url: https://developers.cloudflare.com/cache/advanced-configuration/early-hints/
+cf-email:
+  conferida_em: '2026-11-28'
+  nota: vem ligado no cadastro
+  titulo: Cloudflare, Email Address Obfuscation
+  url: https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/
+cf-fonts:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare Fonts
+  url: https://developers.cloudflare.com/speed/optimization/content/fonts/
+cf-hotlink:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Hotlink Protection
+  url: https://developers.cloudflare.com/waf/tools/scrape-shield/hotlink-protection/
+cf-hsts:
+  conferida_em: '2026-11-28'
+  nota: 'aviso: tirar HTTPS com HSTS ativo deixa o site inacessível'
+  titulo: Cloudflare, HSTS
+  url: https://developers.cloudflare.com/ssl/edge-certificates/additional-options/http-strict-transport-security/
+cf-https:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Always Use HTTPS
+  url: https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/
+cf-lockdown:
+  conferida_em: '2026-11-28'
+  nota: ainda existe, mas a Cloudflare recomenda regras personalizadas
+  titulo: Cloudflare, Zone Lockdown
+  url: https://developers.cloudflare.com/waf/tools/zone-lockdown/
+cf-online:
+  conferida_em: '2026-11-28'
+  nota: usa o Internet Archive
+  titulo: Cloudflare, Always Online
+  url: https://developers.cloudflare.com/cache/how-to/always-online/
+cf-proxy:
+  conferida_em: '2026-11-28'
+  nota: só A, AAAA e CNAME passam pelo proxy
+  titulo: Cloudflare, proxy status
+  url: https://developers.cloudflare.com/dns/proxy-status/
+cf-rate:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, rate limiting rules
+  url: https://developers.cloudflare.com/waf/rate-limiting-rules/
+cf-rewrites:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Automatic HTTPS Rewrites
+  url: https://developers.cloudflare.com/ssl/edge-certificates/additional-options/automatic-https-rewrites/
+cf-rocket:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Rocket Loader
+  url: https://developers.cloudflare.com/speed/optimization/content/rocket-loader/
+cf-ssl:
+  conferida_em: '2026-11-28'
+  nota: recomenda Full ou Full (strict)
+  titulo: Cloudflare, modos de criptografia SSL/TLS
+  url: https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/
+cf-status:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare Status
+  url: https://www.cloudflarestatus.com/
+cf-tls:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, Minimum TLS Version
+  url: https://developers.cloudflare.com/ssl/edge-certificates/additional-options/minimum-tls/
+cf-waf:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Cloudflare, WAF custom rules
+  url: https://developers.cloudflare.com/waf/custom-rules/
+cisa-backup:
+  conferida_em: '2026-11-28'
+  nota: regra 3-2-1
+  titulo: CISA, Back Up Business Data
+  url: https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data
+crux:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Chrome UX Report
+  url: https://developer.chrome.com/docs/crux
+dec7962:
+  conferida_em: '2026-11-28'
+  nota: informações obrigatórias em comércio eletrônico
+  titulo: Decreto 7.962/2013
+  url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
+emag:
+  conferida_em: '2026-11-28'
+  nota: modelo do governo; referência, não obrigação para empresa privada
+  titulo: eMAG 3.1
+  url: https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/modelo-de-acessibilidade
+g-503:
+  conferida_em: '2026-11-28'
+  nota: 503 para 1 a 2 dias
+  titulo: Google, pausar ou desativar o site
+  url: https://developers.google.com/search/docs/crawling-indexing/pause-online-business
+g-ai:
+  conferida_em: '2026-11-28'
+  nota: sem requisito técnico adicional
+  titulo: Google, AI features and your website
+  url: https://developers.google.com/search/docs/appearance/ai-features
+g-coa:
+  conferida_em: '2026-11-28'
+  nota: redirects por pelo menos 180 dias
+  titulo: Search Console, ferramenta Mudança de endereço
+  url: https://support.google.com/webmasters/answer/9370220
+g-cwv:
+  conferida_em: '2026-11-28'
+  nota: LCP até 2,5 s, INP até 200 ms, CLS até 0,1
+  titulo: web.dev, Web Vitals
+  url: https://web.dev/articles/vitals
+g-dkim:
+  conferida_em: '2026-11-28'
+  nota: chave de 2048 bits quando o provedor de DNS suporta
+  titulo: Google Workspace, configurar DKIM
+  url: https://support.google.com/a/answer/180504
+g-dmarc:
+  conferida_em: '2026-11-28'
+  nota: recomenda começar com p=none
+  titulo: Google Workspace, configurar DMARC
+  url: https://support.google.com/a/answer/10032169
+g-drops:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, queda de tráfego na Busca
+  url: https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+g-hacked:
+  conferida_em: '2026-11-28'
+  nota: o antigo guia de site hackeado do Search Central dá 404
+  titulo: Google, Prevent abuse on your site
+  url: https://developers.google.com/search/docs/monitor-debug/security
+g-helpful:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, conteúdo útil e feito para pessoas
+  url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+g-https:
+  conferida_em: '2026-11-28'
+  nota: a página atual de HTTPS do Search Central não existe mais; sinal declarado leve
+  titulo: Google, HTTPS como sinal de ranqueamento (blog, 2014)
+  url: https://developers.google.com/search/blog/2014/08/https-as-ranking-signal
+g-images:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, SEO para imagens
+  url: https://developers.google.com/search/docs/appearance/google-images
+g-manual:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Search Console, relatório de ações manuais
+  url: https://support.google.com/webmasters/answer/9044175
+g-mobile:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, indexação mobile-first
+  url: https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
+g-move:
+  conferida_em: '2026-11-28'
+  nota: redirects por pelo menos 1 ano
+  titulo: Google, Site moves with URL changes
+  url: https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes
+g-removals:
+  conferida_em: '2026-11-28'
+  nota: remoção temporária de cerca de seis meses
+  titulo: Search Console, ferramenta de remoções
+  url: https://support.google.com/webmasters/answer/9689846
+g-robots:
+  conferida_em: '2026-11-28'
+  nota: robots.txt não esconde página do índice
+  titulo: Google, introdução ao robots.txt
+  url: https://developers.google.com/search/docs/crawling-indexing/robots/intro
+g-sec-report:
+  conferida_em: '2026-11-28'
+  nota: revisão de alguns dias a algumas semanas
+  titulo: Search Console, relatório Problemas de segurança
+  url: https://support.google.com/webmasters/answer/9044101
+g-sender:
+  conferida_em: '2026-11-28'
+  nota: 'todos: SPF ou DKIM; acima de 5.000 mensagens por dia para Gmail: SPF, DKIM e DMARC'
+  titulo: Google, diretrizes para remetentes de e-mail
+  url: https://support.google.com/a/answer/81126
+g-sitemap:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, criar e enviar sitemap
+  url: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+g-spam:
+  conferida_em: '2026-11-28'
+  nota: compra e venda de links
+  titulo: Google, políticas de spam
+  url: https://developers.google.com/search/docs/essentials/spam-policies
+g-starter:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, SEO Starter Guide
+  url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+g-status:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, como os códigos HTTP afetam o rastreamento
+  url: https://developers.google.com/search/docs/crawling-indexing/http-network-errors
+g-title:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, links de título
+  url: https://developers.google.com/search/docs/appearance/title-link
+g-url:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, estrutura de URL
+  url: https://developers.google.com/search/docs/crawling-indexing/url-structure
+ga4-gsc:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: GA4, integração com Search Console
+  url: https://support.google.com/analytics/answer/10737381
+ga4-key:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: GA4, eventos-chave
+  url: https://support.google.com/analytics/answer/9267568
+ga4-ret:
+  conferida_em: '2026-11-28'
+  nota: opções de 2 e 14 meses
+  titulo: GA4, retenção de dados
+  url: https://support.google.com/analytics/answer/7667196
+gbp:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, diretrizes do Perfil da Empresa
+  url: https://support.google.com/business/answer/3038177
+gsc-verify:
+  conferida_em: '2026-11-28'
+  nota: propriedade de domínio exige DNS
+  titulo: Search Console, verificar propriedade
+  url: https://support.google.com/webmasters/answer/9008080
+hsts-preload:
+  conferida_em: '2026-11-28'
+  nota: requisitos para entrar na lista de preload
+  titulo: HSTS Preload List
+  url: https://hstspreload.org/
+icann-rdap:
+  conferida_em: '2026-11-28'
+  nota: RDAP substitui o WHOIS nos gTLDs
+  titulo: ICANN, RDAP
+  url: https://www.icann.org/rdap
+icann-reg:
+  conferida_em: '2026-11-28'
+  nota: ao menos dois avisos antes de vencer, cerca de um mês e uma semana antes
+  titulo: ICANN, lembretes de renovação (ERRP)
+  url: https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en
+icann-transfer:
+  conferida_em: '2026-11-28'
+  nota: bloqueio de 60 dias após registro e troca de titular; a GNSO recomendou em 2025 eliminar esse
+    bloqueio, adoção não confirmada
+  titulo: ICANN, Transfer Policy
+  url: https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy
+indexnow:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: IndexNow, documentação
+  url: https://www.indexnow.org/documentation
+inpi:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: INPI, marcas (busca e guia básico)
+  url: https://www.gov.br/inpi/pt-br/servicos/marcas
+lbi:
+  conferida_em: '2026-11-28'
+  nota: acessibilidade obrigatória em sites de empresas
+  titulo: Lei 13.146/2015, art. 63
+  url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm
+lcp:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: web.dev, otimizar LCP
+  url: https://web.dev/articles/optimize-lcp
+lgpd:
+  conferida_em: '2026-11-28'
+  nota: 'art. 48: comunicação de incidente'
+  titulo: Lei 13.709/2018 (LGPD)
+  url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+mdn-csp:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: MDN, Content-Security-Policy
+  url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy
+mdn-hsts:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: MDN, Strict-Transport-Security
+  url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security
+nist-61:
+  conferida_em: '2026-11-28'
+  nota: resposta a incidentes
+  titulo: NIST SP 800-61 Rev. 3 (abril de 2025)
+  url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+nist-63b:
+  conferida_em: '2026-11-28'
+  nota: 15 caracteres para senha como fator único; sem troca periódica obrigatória
+  titulo: NIST SP 800-63B Rev. 4
+  url: https://pages.nist.gov/800-63-4/sp800-63b.html
+openai-bots:
+  conferida_em: '2026-11-28'
+  nota: OAI-SearchBot (busca) e GPTBot (treino) independentes
+  titulo: OpenAI, crawlers
+  url: https://platform.openai.com/docs/bots
+owasp-asvs:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: OWASP ASVS 5.0.0
+  url: https://owasp.org/www-project-application-security-verification-standard/
+owasp-auth:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: OWASP, Authentication Cheat Sheet
+  url: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+owasp-headers:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: OWASP, HTTP Headers Cheat Sheet
+  url: https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html
+owasp-top10:
+  conferida_em: '2026-11-28'
+  nota: edição 2025 confirmada; lista das categorias não lida na página
+  titulo: OWASP Top 10:2025
+  url: https://owasp.org/Top10/2025/0x00_2025-Introduction/
+perplexity-bots:
+  conferida_em: '2026-11-28'
+  nota: PerplexityBot não é usado para treino
+  titulo: Perplexity, crawlers
+  url: https://docs.perplexity.ai/guides/bots
+php-ver:
+  conferida_em: '2026-11-28'
+  nota: 8.4 e 8.5 com suporte ativo em 28/11/2026
+  titulo: PHP, versões com suporte
+  url: https://www.php.net/supported-versions.php
+psi:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: PageSpeed Insights
+  url: https://pagespeed.web.dev/
+rb:
+  conferida_em: '2026-11-28'
+  nota: página em JavaScript; texto conferido só por trecho de busca, reler antes de publicar
+  titulo: Registro.br, regras do domínio .br
+  url: https://registro.br/dominio/regras/
+rb-whois:
+  conferida_em: '2026-11-28'
+  nota: 'idem: dados publicados do titular pessoa física conferidos só por trecho de busca'
+  titulo: Registro.br, política de privacidade
+  url: https://registro.br/politica-de-privacidade/
+rfc6376:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: RFC 6376, DKIM
+  url: https://www.rfc-editor.org/info/rfc6376
+rfc7208:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: RFC 7208, SPF
+  url: https://www.rfc-editor.org/info/rfc7208
+rfc8461:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: RFC 8461, MTA-STS
+  url: https://www.rfc-editor.org/info/rfc8461
+rfc9989:
+  conferida_em: '2026-11-28'
+  nota: a RFC 7489 está obsoleta; 9990 e 9991 tratam dos relatórios
+  titulo: RFC 9989, DMARC (substitui a RFC 7489)
+  url: https://www.rfc-editor.org/info/rfc9989
+rich-test:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: Google, Teste de pesquisa aprimorada
+  url: https://search.google.com/test/rich-results
+safe-browsing:
+  conferida_em: '2026-11-28'
+  nota: página em JavaScript, função não lida
+  titulo: Google Transparency Report, Navegação segura
+  url: https://transparencyreport.google.com/safe-browsing/search
+schema-org:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: schema.org, Organization
+  url: https://schema.org/Organization
+wcag22:
+  conferida_em: '2026-11-28'
+  nota: edição atual de 12/12/2024
+  titulo: W3C, WCAG 2.2
+  url: https://www.w3.org/TR/WCAG22/
+wp-auto:
+  conferida_em: '2026-11-28'
+  nota: desde a versão 5.5
+  titulo: WordPress, gerenciar plugins (atualização automática)
+  url: https://wordpress.org/documentation/article/manage-plugins/
+wp-config:
+  conferida_em: '2026-11-28'
+  nota: DISALLOW_FILE_EDIT e salts
+  titulo: WordPress, wp-config.php
+  url: https://developer.wordpress.org/advanced-administration/wordpress/wp-config/
+wp-hardening:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: WordPress, Hardening WordPress
+  url: https://developer.wordpress.org/advanced-administration/security/hardening/
+wp-recovery:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: WordPress, modo de recuperação (5.2)
+  url: https://make.wordpress.org/core/2019/04/16/fatal-error-recovery-mode-in-5-2/
+wp-req:
+  conferida_em: '2026-11-28'
+  nota: PHP 8.3 ou superior em 28/11/2026
+  titulo: WordPress, requisitos
+  url: https://wordpress.org/about/requirements/
+wpcli-checksums:
+  conferida_em: '2026-11-28'
+  nota: ''
+  titulo: WP-CLI, core verify-checksums
+  url: https://developer.wordpress.org/cli/commands/core/verify-checksums/

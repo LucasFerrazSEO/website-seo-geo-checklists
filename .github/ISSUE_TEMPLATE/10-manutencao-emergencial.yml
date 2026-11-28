@@ -1,0 +1,65 @@
+name: 10 · Manutenção emergencial
+description: Preparar antes, fazer a triagem por camada nos primeiros minutos e resolver pelo sintoma.
+title: '[MEM] Manutenção emergencial: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Preparar antes, fazer a triagem por camada nos primeiros minutos e resolver pelo sintoma.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/10-manutencao-emergencial.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/10-manutencao-emergencial.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Preparação
+    options:
+    - label: MEM-01 · Obrigatório. Manter um documento de emergência com acessos (no cofre) e contatos de suporte de registrador,
+        hospedagem, Cloudflare e desenvolvedor.
+    - label: MEM-02 · Obrigatório. Manter backup recente fora do servidor com restauração testada.
+    - label: MEM-03 · Recomendado. Configurar monitor de disponibilidade avisando por dois canais.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Triagem
+    options:
+    - label: MEM-04 · Obrigatório. Confirmar o problema de fora (outra rede, outro aparelho) e anotar a hora.
+    - label: 'MEM-05 · Obrigatório. Achar a camada: domínio vencido, DNS, Cloudflare, servidor ou aplicação.'
+    - label: MEM-06 · Recomendado. Conferir as páginas de status da Cloudflare e da hospedagem.
+    - label: MEM-07 · Obrigatório. Conferir a última mudança (publicação, atualização de plugin) e desfazer.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Por sintoma
+    options:
+    - label: 'MEM-08 · Recomendado. Site fora com erro 5xx: ler o log de erro, conferir recursos e desativar o último plugin
+        (no WordPress, renomear a pasta ou usar o modo de recuperação).'
+    - label: 'MEM-09 · Recomendado. Erro de certificado: conferir validade e o modo SSL da Cloudflare.'
+    - label: 'MEM-10 · Obrigatório. Domínio parou de resolver: conferir vencimento, congelamento e nameservers.'
+    - label: 'MEM-11 · Recomendado. Site lento ou fora por excesso de acesso: ligar o modo I''m Under Attack ou regra de limite
+        de taxa.'
+    - label: 'MEM-12 · Obrigatório. Site invadido: seguir o checklist de site hackeado.'
+    - label: 'MEM-13 · Recomendado. Queda brusca no Google: conferir ações manuais, problemas de segurança e noindex ou robots.txt
+        acidental.'
+    - label: 'MEM-14 · Recomendado. E-mail parou: conferir MX, SPF e DKIM.'
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Durante
+    options:
+    - label: MEM-15 · Recomendado. Se o site precisar ficar fora, responder 503 com Retry-After, nunca página de erro com
+        status 200.
+    - label: MEM-16 · Recomendado. Avisar clientes e equipe por outro canal.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Depois
+    options:
+    - label: MEM-17 · Obrigatório. Escrever o registro do incidente (causa, correção, prevenção).
+    - label: MEM-18 · Recomendado. Acompanhar o Search Console nos dias seguintes.

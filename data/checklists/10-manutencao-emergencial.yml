@@ -1,0 +1,132 @@
+id: MEM
+slug: 10-manutencao-emergencial
+titulo: Manutenção emergencial
+pedido_original: true
+introducao: Preparar antes, fazer a triagem por camada nos primeiros minutos e resolver pelo sintoma.
+itens:
+- id: MEM-01
+  etapa: Preparação
+  item: Manter um documento de emergência com acessos (no cofre) e contatos de suporte de registrador,
+    hospedagem, Cloudflare e desenvolvedor
+  prioridade: obrigatorio
+  porque: na emergência ninguém acha senha
+  fontes: []
+- id: MEM-02
+  etapa: Preparação
+  item: Manter backup recente fora do servidor com restauração testada
+  prioridade: obrigatorio
+  porque: é a saída de quase toda emergência
+  fontes:
+  - cisa-backup
+- id: MEM-03
+  etapa: Preparação
+  item: Configurar monitor de disponibilidade avisando por dois canais
+  prioridade: recomendado
+  porque: um canal falha justo na hora
+  fontes: []
+- id: MEM-04
+  etapa: Triagem
+  item: Confirmar o problema de fora (outra rede, outro aparelho) e anotar a hora
+  prioridade: obrigatorio
+  porque: evita perseguir problema local
+  fontes: []
+- id: MEM-05
+  etapa: Triagem
+  item: 'Achar a camada: domínio vencido, DNS, Cloudflare, servidor ou aplicação'
+  prioridade: obrigatorio
+  porque: cada camada tem um dono e uma correção
+  fontes: []
+- id: MEM-06
+  etapa: Triagem
+  item: Conferir as páginas de status da Cloudflare e da hospedagem
+  prioridade: recomendado
+  porque: a falha pode ser do fornecedor
+  fontes:
+  - cf-status
+- id: MEM-07
+  etapa: Triagem
+  item: Conferir a última mudança (publicação, atualização de plugin) e desfazer
+  prioridade: obrigatorio
+  porque: a causa costuma ser a última coisa que mudou
+  fontes: []
+- id: MEM-08
+  etapa: Por sintoma
+  item: 'Site fora com erro 5xx: ler o log de erro, conferir recursos e desativar o último plugin (no
+    WordPress, renomear a pasta ou usar o modo de recuperação)'
+  prioridade: recomendado
+  porque: isola a causa sem apagar nada
+  fontes:
+  - wp-recovery
+- id: MEM-09
+  etapa: Por sintoma
+  item: 'Erro de certificado: conferir validade e o modo SSL da Cloudflare'
+  prioridade: recomendado
+  porque: certificado vencido ou modo errado são as causas comuns
+  fontes:
+  - cf-ssl
+- id: MEM-10
+  etapa: Por sintoma
+  item: 'Domínio parou de resolver: conferir vencimento, congelamento e nameservers'
+  prioridade: obrigatorio
+  porque: é a queda que leva tudo junto, inclusive e-mail
+  fontes:
+  - rb
+- id: MEM-11
+  etapa: Por sintoma
+  item: 'Site lento ou fora por excesso de acesso: ligar o modo I''m Under Attack ou regra de limite de
+    taxa'
+  prioridade: recomendado
+  porque: segura ataque enquanto se investiga
+  fontes:
+  - cf-attack
+  - cf-rate
+- id: MEM-12
+  etapa: Por sintoma
+  item: 'Site invadido: seguir o checklist de site hackeado'
+  prioridade: obrigatorio
+  porque: tem ordem própria
+  fontes: []
+- id: MEM-13
+  etapa: Por sintoma
+  item: 'Queda brusca no Google: conferir ações manuais, problemas de segurança e noindex ou robots.txt
+    acidental'
+  prioridade: recomendado
+  porque: são as causas que dependem só de você
+  fontes:
+  - g-drops
+  - g-manual
+- id: MEM-14
+  etapa: Por sintoma
+  item: 'E-mail parou: conferir MX, SPF e DKIM'
+  prioridade: recomendado
+  porque: e-mail depende do DNS tanto quanto o site
+  fontes:
+  - rfc7208
+- id: MEM-15
+  etapa: Durante
+  item: Se o site precisar ficar fora, responder 503 com Retry-After, nunca página de erro com status
+    200
+  prioridade: recomendado
+  porque: o Google trata 503 como temporário; a orientação vale para 1 a 2 dias, poucos dias no máximo
+  fontes:
+  - g-503
+- id: MEM-16
+  etapa: Durante
+  item: Avisar clientes e equipe por outro canal
+  prioridade: recomendado
+  porque: silêncio na queda custa mais que a queda
+  fontes: []
+- id: MEM-17
+  etapa: Depois
+  item: Escrever o registro do incidente (causa, correção, prevenção)
+  prioridade: obrigatorio
+  porque: sem registro, o mesmo erro volta
+  fontes:
+  - nist-61
+- id: MEM-18
+  etapa: Depois
+  item: Acompanhar o Search Console nos dias seguintes
+  prioridade: recomendado
+  porque: queda longa gera erro de rastreamento
+  fontes:
+  - g-status

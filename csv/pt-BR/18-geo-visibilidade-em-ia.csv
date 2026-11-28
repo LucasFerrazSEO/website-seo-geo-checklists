@@ -1,0 +1,11 @@
+id,etapa,item,prioridade,porque,fontes,status
+GEO-01,Acesso,"Decidir no robots.txt quais robôs de IA liberar, separando busca (OAI-SearchBot, Claude-SearchBot, PerplexityBot) de treino.",obrigatorio,Bloquear robô de busca tira o site das respostas.,https://platform.openai.com/docs/bots https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler https://docs.perplexity.ai/guides/bots,Não iniciada
+GEO-02,Acesso,Conferir que a Cloudflare ou o WAF não bloqueiam esses robôs sem querer.,obrigatorio,Bloqueio na borda não aparece no robots.txt.,https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/,Não iniciada
+GEO-03,Acesso,"Entregar o conteúdo principal no HTML, sem depender de JavaScript.",recomendado,Vários robôs de IA não executam JavaScript.,,Não iniciada
+GEO-04,Google,Garantir que a página é indexável e pode ter snippet (não há requisito extra para AI Overviews e AI Mode).,obrigatorio,É a regra publicada pelo Google.,https://developers.google.com/search/docs/appearance/ai-features,Não iniciada
+GEO-05,Google,Evitar nosnippet e max-snippet:0 nas páginas que devem ser citadas.,recomendado,Essas diretivas também limitam os recursos de IA.,https://developers.google.com/search/docs/appearance/ai-features,Não iniciada
+GEO-06,Entidade,Publicar Organization ou Person com sameAs coerentes.,recomendado,Ajuda a desambiguar a empresa.,https://schema.org/Organization,Não iniciada
+GEO-07,Bing,Manter o site no Bing Webmaster Tools.,recomendado,O índice do Bing alimenta assistentes.,https://www.bing.com/webmasters/about,Não iniciada
+GEO-08,Arquivos,Avaliar o llms.txt como opcional (proposta sem adoção declarada pelos buscadores).,opcional,"Custo baixo, efeito não comprovado.",,Não iniciada
+GEO-09,Medição,Medir citação com protocolo repetível e datado.,recomendado,"Sem protocolo, a medição é anedota.",,Não iniciada
+GEO-10,Medição,Ler os logs para ver quais robôs de IA visitam o site.,opcional,Mostra o acesso real.,,Não iniciada

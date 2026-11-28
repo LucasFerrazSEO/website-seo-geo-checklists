@@ -1,0 +1,147 @@
+id: MPE
+slug: 09-manutencao-periodica
+titulo: Manutenção periódica
+pedido_original: true
+introducao: Organizada por frequência, para virar rotina com dono e data.
+itens:
+- id: MPE-01
+  etapa: Semanal
+  item: Aplicar atualizações de segurança de CMS e plugins, com backup antes
+  prioridade: obrigatorio
+  porque: janela entre a correção publicada e o ataque é curta
+  fontes:
+  - wp-auto
+- id: MPE-02
+  etapa: Semanal
+  item: Conferir que o backup rodou
+  prioridade: obrigatorio
+  porque: backup que falha em silêncio não existe
+  fontes: []
+- id: MPE-03
+  etapa: Semanal
+  item: Olhar alertas do Search Console e do monitor de disponibilidade
+  prioridade: obrigatorio
+  porque: problema pego cedo custa menos
+  fontes:
+  - gsc-verify
+- id: MPE-04
+  etapa: Semanal
+  item: Testar o formulário principal
+  prioridade: recomendado
+  porque: formulário quebra depois de atualização
+  fontes: []
+- id: MPE-05
+  etapa: Mensal
+  item: Aplicar as demais atualizações, primeiro em homologação
+  prioridade: recomendado
+  porque: atualização grande quebra layout ou função
+  fontes: []
+- id: MPE-06
+  etapa: Mensal
+  item: 'Ler Search Console e GA4: cliques, conversões e páginas que caíram'
+  prioridade: recomendado
+  porque: queda pequena vira queda grande
+  fontes: []
+- id: MPE-07
+  etapa: Mensal
+  item: Procurar links quebrados e redirects em cadeia
+  prioridade: recomendado
+  porque: link quebrado desperdiça visita e rastreamento
+  fontes:
+  - g-status
+- id: MPE-08
+  etapa: Mensal
+  item: Conferir erros 404 e 5xx no Search Console ou nos logs
+  prioridade: recomendado
+  porque: erro de servidor tira página do índice
+  fontes:
+  - g-status
+- id: MPE-09
+  etapa: Mensal
+  item: Revisar usuários e acessos
+  prioridade: recomendado
+  porque: acesso que sobrou é risco
+  fontes: []
+- id: MPE-10
+  etapa: Mensal
+  item: Limpar spam de comentários e formulários, revisões e dados temporários
+  prioridade: opcional
+  porque: banco menor responde mais rápido
+  fontes: []
+- id: MPE-11
+  etapa: Trimestral
+  item: Testar a restauração do backup em ambiente separado
+  prioridade: obrigatorio
+  porque: só o teste prova que o backup serve
+  fontes:
+  - cisa-backup
+- id: MPE-12
+  etapa: Trimestral
+  item: Ler o relatório de Core Web Vitals
+  prioridade: recomendado
+  porque: tema e plugin novos pioram a velocidade
+  fontes:
+  - g-cwv
+- id: MPE-13
+  etapa: Trimestral
+  item: Revisar conteúdo antigo (datas, preços, fatos)
+  prioridade: recomendado
+  porque: informação velha perde confiança
+  fontes: []
+- id: MPE-14
+  etapa: Trimestral
+  item: Trocar plugins abandonados pelo autor
+  prioridade: recomendado
+  porque: plugin sem manutenção não recebe correção
+  fontes:
+  - wp-hardening
+- id: MPE-15
+  etapa: Trimestral
+  item: Conferir dados estruturados no Teste de pesquisa aprimorada
+  prioridade: recomendado
+  porque: tema novo quebra schema em silêncio
+  fontes:
+  - rich-test
+- id: MPE-16
+  etapa: Trimestral
+  item: Conferir robots.txt e regras de robôs de IA na Cloudflare
+  prioridade: recomendado
+  porque: configuração muda com atualização de serviço
+  fontes:
+  - cf-ai
+  - g-robots
+- id: MPE-17
+  etapa: Anual
+  item: Conferir renovação de domínio, hospedagem e certificado e os dados do titular
+  prioridade: obrigatorio
+  porque: domínio ou certificado vencido derruba o site inteiro
+  fontes:
+  - icann-reg
+- id: MPE-18
+  etapa: Anual
+  item: Revisar política de privacidade e cookies
+  prioridade: recomendado
+  porque: ferramentas e tags mudam
+  fontes:
+  - anpd-cookies
+- id: MPE-19
+  etapa: Anual
+  item: Conferir a versão do PHP e o fim do suporte
+  prioridade: obrigatorio
+  porque: versão sem suporte não recebe correção
+  fontes:
+  - php-ver
+- id: MPE-20
+  etapa: Anual
+  item: Fazer a auditoria de segurança completa
+  prioridade: recomendado
+  porque: olhar de fora acha o que a rotina não vê
+  fontes:
+  - owasp-asvs
+- id: MPE-21
+  etapa: Anual
+  item: Revisar a acessibilidade das páginas principais
+  prioridade: opcional
+  porque: conteúdo novo traz problema novo
+  fontes:
+  - wcag22

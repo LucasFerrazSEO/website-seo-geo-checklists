@@ -1,0 +1,59 @@
+id: FOR
+slug: 19-troca-de-fornecedor
+titulo: Troca de fornecedor ou encerramento do site
+pedido_original: false
+introducao: É na troca de fornecedor que o dono costuma descobrir que o domínio, o GA4 ou o Perfil da
+  Empresa estão no nome de outra pessoa.
+itens:
+- id: FOR-01
+  etapa: Propriedade
+  item: Confirmar domínio no nome do dono e senha do registrador com o dono
+  prioridade: obrigatorio
+  porque: é o ativo mais difícil de recuperar
+  fontes:
+  - rb
+  - icann-reg
+- id: FOR-02
+  etapa: Propriedade
+  item: Listar todos os acessos (hospedagem, CMS, Cloudflare, Search Console, GA4, Perfil da Empresa,
+    e-mail, redes) e transferir a propriedade
+  prioridade: obrigatorio
+  porque: acesso de administrador não é propriedade
+  fontes: []
+- id: FOR-03
+  etapa: Propriedade
+  item: Conferir em nome de quem estão as licenças de tema e plugins
+  prioridade: recomendado
+  porque: licença do fornecedor pode ser cancelada
+  fontes: []
+- id: FOR-04
+  etapa: Propriedade
+  item: Conferir em nome de quem estão contas de anúncio e pixels
+  prioridade: recomendado
+  porque: histórico de campanha é do dono
+  fontes: []
+- id: FOR-05
+  etapa: Saída
+  item: Exportar backup completo e conteúdo antes do fim do contrato
+  prioridade: obrigatorio
+  porque: depois do fim, o fornecedor pode apagar
+  fontes: []
+- id: FOR-06
+  etapa: Saída
+  item: Remover os usuários do fornecedor anterior e trocar as senhas
+  prioridade: obrigatorio
+  porque: fecha o acesso antigo
+  fontes: []
+- id: FOR-07
+  etapa: Saída
+  item: Revogar chaves de API e integrações
+  prioridade: obrigatorio
+  porque: integração esquecida continua com acesso
+  fontes: []
+- id: FOR-08
+  etapa: Encerramento
+  item: Ao fechar o site, manter o domínio registrado e redirecionar ou responder 410
+  prioridade: recomendado
+  porque: domínio solto pode ser comprado e usado por outro
+  fontes:
+  - g-status

@@ -1,0 +1,22 @@
+id,etapa,item,prioridade,porque,fontes,status
+MPE-01,Semanal,"Aplicar atualizações de segurança de CMS e plugins, com backup antes.",obrigatorio,Janela entre a correção publicada e o ataque é curta.,https://wordpress.org/documentation/article/manage-plugins/,Não iniciada
+MPE-02,Semanal,Conferir que o backup rodou.,obrigatorio,Backup que falha em silêncio não existe.,,Não iniciada
+MPE-03,Semanal,Olhar alertas do Search Console e do monitor de disponibilidade.,obrigatorio,Problema pego cedo custa menos.,https://support.google.com/webmasters/answer/9008080,Não iniciada
+MPE-04,Semanal,Testar o formulário principal.,recomendado,Formulário quebra depois de atualização.,,Não iniciada
+MPE-05,Mensal,"Aplicar as demais atualizações, primeiro em homologação.",recomendado,Atualização grande quebra layout ou função.,,Não iniciada
+MPE-06,Mensal,"Ler Search Console e GA4: cliques, conversões e páginas que caíram.",recomendado,Queda pequena vira queda grande.,,Não iniciada
+MPE-07,Mensal,Procurar links quebrados e redirects em cadeia.,recomendado,Link quebrado desperdiça visita e rastreamento.,https://developers.google.com/search/docs/crawling-indexing/http-network-errors,Não iniciada
+MPE-08,Mensal,Conferir erros 404 e 5xx no Search Console ou nos logs.,recomendado,Erro de servidor tira página do índice.,https://developers.google.com/search/docs/crawling-indexing/http-network-errors,Não iniciada
+MPE-09,Mensal,Revisar usuários e acessos.,recomendado,Acesso que sobrou é risco.,,Não iniciada
+MPE-10,Mensal,"Limpar spam de comentários e formulários, revisões e dados temporários.",opcional,Banco menor responde mais rápido.,,Não iniciada
+MPE-11,Trimestral,Testar a restauração do backup em ambiente separado.,obrigatorio,Só o teste prova que o backup serve.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+MPE-12,Trimestral,Ler o relatório de Core Web Vitals.,recomendado,Tema e plugin novos pioram a velocidade.,https://web.dev/articles/vitals,Não iniciada
+MPE-13,Trimestral,"Revisar conteúdo antigo (datas, preços, fatos).",recomendado,Informação velha perde confiança.,,Não iniciada
+MPE-14,Trimestral,Trocar plugins abandonados pelo autor.,recomendado,Plugin sem manutenção não recebe correção.,https://developer.wordpress.org/advanced-administration/security/hardening/,Não iniciada
+MPE-15,Trimestral,Conferir dados estruturados no Teste de pesquisa aprimorada.,recomendado,Tema novo quebra schema em silêncio.,https://search.google.com/test/rich-results,Não iniciada
+MPE-16,Trimestral,Conferir robots.txt e regras de robôs de IA na Cloudflare.,recomendado,Configuração muda com atualização de serviço.,https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/ https://developers.google.com/search/docs/crawling-indexing/robots/intro,Não iniciada
+MPE-17,Anual,"Conferir renovação de domínio, hospedagem e certificado e os dados do titular.",obrigatorio,Domínio ou certificado vencido derruba o site inteiro.,https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en,Não iniciada
+MPE-18,Anual,Revisar política de privacidade e cookies.,recomendado,Ferramentas e tags mudam.,https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf,Não iniciada
+MPE-19,Anual,Conferir a versão do PHP e o fim do suporte.,obrigatorio,Versão sem suporte não recebe correção.,https://www.php.net/supported-versions.php,Não iniciada
+MPE-20,Anual,Fazer a auditoria de segurança completa.,recomendado,Olhar de fora acha o que a rotina não vê.,https://owasp.org/www-project-application-security-verification-standard/,Não iniciada
+MPE-21,Anual,Revisar a acessibilidade das páginas principais.,opcional,Conteúdo novo traz problema novo.,https://www.w3.org/TR/WCAG22/,Não iniciada

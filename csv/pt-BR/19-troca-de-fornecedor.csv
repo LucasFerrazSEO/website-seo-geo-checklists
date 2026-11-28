@@ -1,0 +1,9 @@
+id,etapa,item,prioridade,porque,fontes,status
+FOR-01,Propriedade,Confirmar domínio no nome do dono e senha do registrador com o dono.,obrigatorio,É o ativo mais difícil de recuperar.,https://registro.br/dominio/regras/ https://www.icann.org/resources/pages/registrant-about-errp-2018-12-07-en,Não iniciada
+FOR-02,Propriedade,"Listar todos os acessos (hospedagem, CMS, Cloudflare, Search Console, GA4, Perfil da Empresa, e-mail, redes) e transferir a propriedade.",obrigatorio,Acesso de administrador não é propriedade.,,Não iniciada
+FOR-03,Propriedade,Conferir em nome de quem estão as licenças de tema e plugins.,recomendado,Licença do fornecedor pode ser cancelada.,,Não iniciada
+FOR-04,Propriedade,Conferir em nome de quem estão contas de anúncio e pixels.,recomendado,Histórico de campanha é do dono.,,Não iniciada
+FOR-05,Saída,Exportar backup completo e conteúdo antes do fim do contrato.,obrigatorio,"Depois do fim, o fornecedor pode apagar.",,Não iniciada
+FOR-06,Saída,Remover os usuários do fornecedor anterior e trocar as senhas.,obrigatorio,Fecha o acesso antigo.,,Não iniciada
+FOR-07,Saída,Revogar chaves de API e integrações.,obrigatorio,Integração esquecida continua com acesso.,,Não iniciada
+FOR-08,Encerramento,"Ao fechar o site, manter o domínio registrado e redirecionar ou responder 410.",recomendado,Domínio solto pode ser comprado e usado por outro.,https://developers.google.com/search/docs/crawling-indexing/http-network-errors,Não iniciada

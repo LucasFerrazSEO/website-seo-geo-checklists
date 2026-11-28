@@ -1,0 +1,70 @@
+id: LGP
+slug: 16-lgpd-e-cookies
+titulo: LGPD e cookies
+pedido_original: false
+introducao: Todo site com formulário trata dado pessoal. Este checklist não substitui orientação jurídica.
+itens:
+- id: LGP-01
+  etapa: Transparência
+  item: Publicar política de privacidade com controlador, finalidades, bases legais, direitos e canal
+    de contato
+  prioridade: obrigatorio
+  porque: a LGPD exige informação clara ao titular
+  fontes:
+  - lgpd
+- id: LGP-02
+  etapa: Transparência
+  item: Indicar o encarregado ou o canal de comunicação com o titular
+  prioridade: recomendado
+  porque: o titular precisa de um canal para exercer os direitos
+  fontes:
+  - lgpd
+- id: LGP-03
+  etapa: Cookies
+  item: Banner em que recusar é tão fácil quanto aceitar; cookie não necessário só depois do consentimento
+  prioridade: obrigatorio
+  porque: é a orientação do guia de cookies da ANPD
+  fontes:
+  - anpd-cookies
+- id: LGP-04
+  etapa: Cookies
+  item: Manter inventário de cookies e tags
+  prioridade: recomendado
+  porque: não dá para pedir consentimento do que não se conhece
+  fontes:
+  - anpd-cookies
+- id: LGP-05
+  etapa: Formulários
+  item: Pedir só o dado necessário e dizer para que serve
+  prioridade: obrigatorio
+  porque: princípio da necessidade
+  fontes:
+  - lgpd
+- id: LGP-06
+  etapa: Formulários
+  item: Definir quanto tempo o lead fica guardado e como é excluído
+  prioridade: recomendado
+  porque: dado guardado sem prazo é risco
+  fontes:
+  - lgpd
+- id: LGP-07
+  etapa: Registro
+  item: Guardar o registro do consentimento
+  prioridade: recomendado
+  porque: prova o consentimento se for questionado
+  fontes: []
+- id: LGP-08
+  etapa: Fornecedores
+  item: Conferir os termos de quem trata dado por você (hospedagem, CRM, e-mail)
+  prioridade: recomendado
+  porque: o controlador responde pelo operador
+  fontes:
+  - lgpd
+- id: LGP-09
+  etapa: Incidente
+  item: Ter o roteiro de comunicação de incidente à ANPD e aos titulares
+  prioridade: recomendado
+  porque: o prazo para comunicar é de 3 dias úteis
+  fontes:
+  - lgpd
+  - anpd-incidente

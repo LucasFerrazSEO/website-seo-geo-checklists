@@ -1,0 +1,14 @@
+id,etapa,item,prioridade,porque,fontes,status
+MIG-01,Antes,"Fazer inventário de URLs (sitemap, páginas com cliques no Search Console, links externos, logs).",obrigatorio,URL fora do inventário fica sem redirect.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,Não iniciada
+MIG-02,Antes,Montar o mapa de redirect 1 para 1 (URL antiga para a nova equivalente).,obrigatorio,Redirect para a Home vira soft 404.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,Não iniciada
+MIG-03,Antes,"Registrar o ponto de partida (posições, cliques, páginas principais).",recomendado,Sem base não se mede o impacto.,,Não iniciada
+MIG-04,Antes,Montar a homologação com noindex ou senha.,obrigatorio,Evita indexar a cópia.,,Não iniciada
+MIG-05,Antes,"Manter título, conteúdo e dados estruturados das páginas que ranqueiam.",recomendado,Mudar tudo junto dificulta achar a causa da queda.,,Não iniciada
+MIG-06,Virada,Usar redirect 301 sem cadeias.,obrigatorio,Sinal de mudança permanente.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,Não iniciada
+MIG-07,Virada,Usar a ferramenta Mudança de endereço no Search Console (troca de domínio).,obrigatorio,Avisa o Google da troca.,https://support.google.com/webmasters/answer/9370220,Não iniciada
+MIG-08,Virada,"Atualizar links internos, canonical, hreflang e sitemap para as URLs novas.",obrigatorio,Sinal coerente acelera a troca.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,Não iniciada
+MIG-09,Virada,"Manter os redirects por pelo menos 1 ano, como pede o guia de migração (a ferramenta Mudança de endereço exige no mínimo 180 dias), e o domínio antigo registrado.",obrigatorio,Tirar cedo perde o sinal acumulado.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes https://support.google.com/webmasters/answer/9370220,Não iniciada
+MIG-10,Virada,"Trocar só de hospedagem: baixar o TTL, copiar, testar pelo arquivo hosts, virar o DNS e manter o servidor antigo alguns dias.",recomendado,Troca sem queda.,,Não iniciada
+MIG-11,Depois,"Acompanhar as duas propriedades no Search Console, 404 e rastreamento.",obrigatorio,Pega redirect que faltou.,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,Não iniciada
+MIG-12,Depois,"Atualizar Perfil da Empresa, redes e os principais links externos.",recomendado,Reduz dependência do redirect.,https://support.google.com/business/answer/3038177,Não iniciada
+MIG-13,Depois,"Comparar com o ponto de partida em 30, 60 e 90 dias.",recomendado,A migração se mede em meses.,,Não iniciada

@@ -1,0 +1,129 @@
+id: DOM
+slug: 01-dominio
+titulo: Comprar domínio
+pedido_original: true
+introducao: Do nome livre ao domínio protegido, registrado no nome do dono e com DNS anotado.
+itens:
+- id: DOM-01
+  etapa: Antes de escolher
+  item: Conferir se o nome está livre no registro do domínio (Registro.br para .br, registrador para .com
+    e outros)
+  prioridade: obrigatorio
+  porque: sem isso não há o que registrar
+  fontes:
+  - rb
+- id: DOM-02
+  etapa: Antes de escolher
+  item: Pesquisar o nome na base de marcas do INPI, na classe da atividade
+  prioridade: obrigatorio
+  porque: marca registrada por outro pode levar à disputa e à perda do domínio
+  fontes:
+  - inpi
+- id: DOM-03
+  etapa: Antes de escolher
+  item: Conferir o nome empresarial e o nome fantasia já usados no CNPJ
+  prioridade: recomendado
+  porque: evita usar um nome que já identifica outra empresa
+  fontes: []
+- id: DOM-04
+  etapa: Antes de escolher
+  item: Conferir se o mesmo @ está livre nas redes que o negócio vai usar
+  prioridade: recomendado
+  porque: nome igual em todo lugar facilita achar e citar a marca
+  fontes: []
+- id: DOM-05
+  etapa: Antes de escolher
+  item: Escolher a extensão (.com.br, .com ou outra) pelo público e pelas regras de quem pode registrar
+  prioridade: recomendado
+  porque: o .br tem regras próprias de titularidade
+  fontes:
+  - rb
+- id: DOM-06
+  etapa: Antes de escolher
+  item: Evitar hífen, número e grafia difícil de ditar
+  prioridade: opcional
+  porque: o domínio é falado em telefone, rádio e conversa
+  fontes: []
+- id: DOM-07
+  etapa: Registro
+  item: Registrar no CPF ou CNPJ do dono do negócio, nunca no do desenvolvedor ou da agência
+  prioridade: obrigatorio
+  porque: quem consta como titular é quem controla o domínio
+  fontes:
+  - rb
+  - icann-reg
+- id: DOM-08
+  etapa: Registro
+  item: Usar e-mail de contato que não dependa do próprio domínio, e um segundo contato
+  prioridade: obrigatorio
+  porque: avisos de vencimento chegam a esse e-mail; se o domínio cair, o e-mail cai junto
+  fontes:
+  - icann-reg
+- id: DOM-09
+  etapa: Registro
+  item: Ativar autenticação em dois fatores na conta do registrador
+  prioridade: obrigatorio
+  porque: a conta do registrador controla o DNS de tudo
+  fontes: []
+- id: DOM-10
+  etapa: Registro
+  item: Escolher o prazo do registro e ligar a renovação automática com cartão válido
+  prioridade: obrigatorio
+  porque: prazo longo e renovação automática reduzem o risco de vencer; não é atalho de SEO
+  fontes:
+  - icann-reg
+- id: DOM-11
+  etapa: Registro
+  item: Ativar a privacidade dos dados do titular quando o registrador oferecer (no .br, conferir o que
+    o Registro.br publica)
+  prioridade: recomendado
+  porque: reduz spam e golpe com os dados do titular
+  fontes:
+  - rb-whois
+  - icann-rdap
+- id: DOM-12
+  etapa: Registro
+  item: Manter o bloqueio de transferência ligado
+  prioridade: recomendado
+  porque: dificulta a transferência do domínio sem autorização
+  fontes:
+  - icann-transfer
+- id: DOM-13
+  etapa: Registro
+  item: Guardar acesso, data de vencimento e comprovante em um cofre de senhas da empresa
+  prioridade: recomendado
+  porque: a informação não pode morar só na cabeça de uma pessoa
+  fontes: []
+- id: DOM-14
+  etapa: DNS
+  item: Decidir onde o DNS vai ficar (registrador, hospedagem ou Cloudflare) e anotar
+  prioridade: obrigatorio
+  porque: quem não sabe onde está o DNS não resolve uma queda
+  fontes: []
+- id: DOM-15
+  etapa: DNS
+  item: Apontar os registros A, AAAA ou CNAME para a hospedagem e testar
+  prioridade: obrigatorio
+  porque: é o que liga o domínio ao site
+  fontes: []
+- id: DOM-16
+  etapa: DNS
+  item: Criar os registros de e-mail (MX, SPF, DKIM, DMARC) pelo checklist de e-mail do domínio
+  prioridade: obrigatorio
+  porque: e-mail sem autenticação cai no spam ou é falsificado
+  fontes:
+  - g-sender
+- id: DOM-17
+  etapa: DNS
+  item: Ativar o DNSSEC no provedor de DNS e conferir o registro DS no registro do domínio
+  prioridade: recomendado
+  porque: protege contra respostas de DNS falsificadas
+  fontes:
+  - rb
+  - cf-dnssec
+- id: DOM-18
+  etapa: DNS
+  item: Criar lembrete próprio 60 e 30 dias antes do vencimento
+  prioridade: recomendado
+  porque: o lembrete do registrador pode ir para um e-mail que ninguém lê
+  fontes: []

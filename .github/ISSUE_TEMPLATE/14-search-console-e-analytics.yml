@@ -1,0 +1,52 @@
+name: 14 · Search Console e Analytics
+description: Marketing, lançamento e manutenção dependem de medição montada direito desde o primeiro dia.
+title: '[MED] Search Console e Analytics: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Marketing, lançamento e manutenção dependem de medição montada direito desde o primeiro dia.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/14-search-console-e-analytics.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/14-search-console-e-analytics.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Search Console
+    options:
+    - label: MED-01 · Obrigatório. Criar propriedade de domínio com verificação por DNS.
+    - label: MED-02 · Obrigatório. Enviar o sitemap.
+    - label: MED-03 · Recomendado. Revisar os usuários com acesso.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Bing
+    options:
+    - label: MED-04 · Recomendado. Criar o Bing Webmaster Tools (dá para importar do Search Console).
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: GA4
+    options:
+    - label: MED-05 · Recomendado. Criar a propriedade com filtro de tráfego interno e retenção de dados no máximo disponível.
+    - label: MED-06 · Obrigatório. Marcar eventos-chave (formulário, WhatsApp, telefone).
+    - label: MED-07 · Recomendado. Vincular o GA4 ao Search Console.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Consentimento
+    options:
+    - label: MED-08 · Obrigatório. Carregar as tags só depois do consentimento.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Rotina
+    options:
+    - label: MED-09 · Recomendado. Padronizar UTMs.
+    - label: MED-10 · Recomendado. Anotar publicações e atualizações para ler as quedas.

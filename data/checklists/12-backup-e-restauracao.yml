@@ -1,0 +1,76 @@
+id: BKP
+slug: 12-backup-e-restauracao
+titulo: Backup e restauração
+pedido_original: false
+introducao: Base dos checklists de segurança, site hackeado e manutenção emergencial. Backup só conta
+  depois do teste de restauração.
+itens:
+- id: BKP-01
+  etapa: Escopo
+  item: 'Listar o que entra: arquivos, banco, configurações, zona de DNS, regras da Cloudflare e e-mails'
+  prioridade: obrigatorio
+  porque: backup só do site não restaura o resto
+  fontes: []
+- id: BKP-02
+  etapa: Escopo
+  item: Seguir a regra 3-2-1 (três cópias, duas mídias, uma fora do local)
+  prioridade: recomendado
+  porque: régua simples e conhecida
+  fontes:
+  - cisa-backup
+- id: BKP-03
+  etapa: Frequência
+  item: Definir a frequência pelo ritmo de mudança (diária para loja ou blog ativo)
+  prioridade: recomendado
+  porque: o que mudou depois do último backup se perde
+  fontes: []
+- id: BKP-04
+  etapa: Frequência
+  item: Manter retenção de pelo menos 30 dias
+  prioridade: recomendado
+  porque: invasão silenciosa só aparece depois
+  fontes: []
+- id: BKP-05
+  etapa: Onde
+  item: Guardar uma cópia fora do servidor e fora da conta da hospedagem
+  prioridade: obrigatorio
+  porque: conta suspensa ou invadida leva o backup junto
+  fontes:
+  - cisa-backup
+- id: BKP-06
+  etapa: Onde
+  item: Criptografar a cópia externa
+  prioridade: recomendado
+  porque: backup tem dado pessoal e senha
+  fontes: []
+- id: BKP-07
+  etapa: Rotina
+  item: Fazer backup antes de toda atualização
+  prioridade: obrigatorio
+  porque: permite desfazer em minutos
+  fontes: []
+- id: BKP-08
+  etapa: Rotina
+  item: Configurar alerta de falha de backup
+  prioridade: recomendado
+  porque: falha sem aviso só aparece no dia em que o backup faz falta
+  fontes: []
+- id: BKP-09
+  etapa: Restauração
+  item: Testar a restauração a cada trimestre em ambiente separado e cronometrar
+  prioridade: obrigatorio
+  porque: só o teste prova que funciona
+  fontes:
+  - cisa-backup
+- id: BKP-10
+  etapa: Restauração
+  item: Escrever o passo a passo da restauração
+  prioridade: recomendado
+  porque: na emergência ninguém lembra a ordem
+  fontes: []
+- id: BKP-11
+  etapa: Restauração
+  item: Exportar a zona de DNS e as configurações da Cloudflare
+  prioridade: recomendado
+  porque: refazer DNS de memória derruba serviço
+  fontes: []

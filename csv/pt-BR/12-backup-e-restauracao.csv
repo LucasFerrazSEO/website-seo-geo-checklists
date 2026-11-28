@@ -1,0 +1,12 @@
+id,etapa,item,prioridade,porque,fontes,status
+BKP-01,Escopo,"Listar o que entra: arquivos, banco, configurações, zona de DNS, regras da Cloudflare e e-mails.",obrigatorio,Backup só do site não restaura o resto.,,Não iniciada
+BKP-02,Escopo,"Seguir a regra 3-2-1 (três cópias, duas mídias, uma fora do local).",recomendado,Régua simples e conhecida.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+BKP-03,Frequência,Definir a frequência pelo ritmo de mudança (diária para loja ou blog ativo).,recomendado,O que mudou depois do último backup se perde.,,Não iniciada
+BKP-04,Frequência,Manter retenção de pelo menos 30 dias.,recomendado,Invasão silenciosa só aparece depois.,,Não iniciada
+BKP-05,Onde,Guardar uma cópia fora do servidor e fora da conta da hospedagem.,obrigatorio,Conta suspensa ou invadida leva o backup junto.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+BKP-06,Onde,Criptografar a cópia externa.,recomendado,Backup tem dado pessoal e senha.,,Não iniciada
+BKP-07,Rotina,Fazer backup antes de toda atualização.,obrigatorio,Permite desfazer em minutos.,,Não iniciada
+BKP-08,Rotina,Configurar alerta de falha de backup.,recomendado,Falha sem aviso só aparece no dia em que o backup faz falta.,,Não iniciada
+BKP-09,Restauração,Testar a restauração a cada trimestre em ambiente separado e cronometrar.,obrigatorio,Só o teste prova que funciona.,https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data,Não iniciada
+BKP-10,Restauração,Escrever o passo a passo da restauração.,recomendado,Na emergência ninguém lembra a ordem.,,Não iniciada
+BKP-11,Restauração,Exportar a zona de DNS e as configurações da Cloudflare.,recomendado,Refazer DNS de memória derruba serviço.,,Não iniciada

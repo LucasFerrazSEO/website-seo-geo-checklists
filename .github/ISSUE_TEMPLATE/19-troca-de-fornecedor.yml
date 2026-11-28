@@ -1,0 +1,43 @@
+name: 19 · Troca de fornecedor ou encerramento do site
+description: É na troca de fornecedor que o dono costuma descobrir que o domínio, o GA4 ou o Perfil da Empresa estão no nome
+  de outra pessoa.
+title: '[FOR] Troca de fornecedor ou encerramento do site: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'É na troca de fornecedor que o dono costuma descobrir que o domínio, o GA4 ou o Perfil da Empresa estão no nome
+      de outra pessoa.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/19-troca-de-fornecedor.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/19-troca-de-fornecedor.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Propriedade
+    options:
+    - label: FOR-01 · Obrigatório. Confirmar domínio no nome do dono e senha do registrador com o dono.
+    - label: FOR-02 · Obrigatório. Listar todos os acessos (hospedagem, CMS, Cloudflare, Search Console, GA4, Perfil da Empresa,
+        e-mail, redes) e transferir a propriedade.
+    - label: FOR-03 · Recomendado. Conferir em nome de quem estão as licenças de tema e plugins.
+    - label: FOR-04 · Recomendado. Conferir em nome de quem estão contas de anúncio e pixels.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Saída
+    options:
+    - label: FOR-05 · Obrigatório. Exportar backup completo e conteúdo antes do fim do contrato.
+    - label: FOR-06 · Obrigatório. Remover os usuários do fornecedor anterior e trocar as senhas.
+    - label: FOR-07 · Obrigatório. Revogar chaves de API e integrações.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Encerramento
+    options:
+    - label: FOR-08 · Recomendado. Ao fechar o site, manter o domínio registrado e redirecionar ou responder 410.

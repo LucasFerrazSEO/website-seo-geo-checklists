@@ -1,0 +1,73 @@
+name: 17 · Acessibilidade
+description: A régua é a WCAG 2.2 nível AA, e a Lei Brasileira de Inclusão exige acessibilidade em sites de empresas.
+title: '[ACE] Acessibilidade: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'A régua é a WCAG 2.2 nível AA, e a Lei Brasileira de Inclusão exige acessibilidade em sites de empresas.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/17-acessibilidade.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/17-acessibilidade.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Texto
+    options:
+    - label: ACE-01 · Obrigatório. Garantir contraste mínimo de 4,5:1 no texto comum.
+    - label: ACE-02 · Obrigatório. Declarar o idioma da página (lang="pt-BR").
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Imagem
+    options:
+    - label: ACE-03 · Obrigatório. Dar alt descritivo às imagens que informam e alt vazio às decorativas.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Navegação
+    options:
+    - label: ACE-04 · Obrigatório. Navegar tudo pelo teclado com foco visível.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Formulários
+    options:
+    - label: ACE-05 · Obrigatório. Dar rótulo visível a cada campo e mensagem de erro clara.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Estrutura
+    options:
+    - label: ACE-06 · Recomendado. Usar headings em ordem e regiões (header, main, nav, footer).
+- type: checkboxes
+  id: etapa-6
+  attributes:
+    label: Mídia
+    options:
+    - label: ACE-07 · Recomendado. Legendar os vídeos.
+- type: checkboxes
+  id: etapa-7
+  attributes:
+    label: Layout
+    options:
+    - label: ACE-08 · Recomendado. Conferir zoom de 200% e tela de 320 px sem rolagem lateral.
+    - label: ACE-09 · Recomendado. Dar alvo de toque de pelo menos 24 por 24 pixels.
+- type: checkboxes
+  id: etapa-8
+  attributes:
+    label: Teste
+    options:
+    - label: ACE-10 · Recomendado. Testar com leitor de tela e com verificador automático.
+- type: checkboxes
+  id: etapa-9
+  attributes:
+    label: Declaração
+    options:
+    - label: ACE-11 · Opcional. Publicar declaração de acessibilidade com contato.

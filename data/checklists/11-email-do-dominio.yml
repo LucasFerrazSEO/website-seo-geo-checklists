@@ -1,0 +1,91 @@
+id: EML
+slug: 11-email-do-dominio
+titulo: E-mail do domínio (SPF, DKIM, DMARC)
+pedido_original: false
+introducao: Autenticação de e-mail é exigência dos grandes provedores e proteção contra golpe com o nome
+  da empresa.
+itens:
+- id: EML-01
+  etapa: Provedor
+  item: Escolher o provedor de e-mail sem depender só da hospedagem compartilhada
+  prioridade: recomendado
+  porque: e-mail da hospedagem cai junto com o site
+  fontes: []
+- id: EML-02
+  etapa: DNS
+  item: Configurar e testar os registros MX
+  prioridade: obrigatorio
+  porque: é o que faz o e-mail chegar
+  fontes: []
+- id: EML-03
+  etapa: DNS
+  item: Publicar um único registro SPF por domínio, com até 10 consultas de DNS
+  prioridade: obrigatorio
+  porque: dois SPF ou mais de 10 consultas fazem o SPF falhar
+  fontes:
+  - rfc7208
+- id: EML-04
+  etapa: DNS
+  item: Ativar DKIM no provedor, com chave de 2048 bits quando suportado
+  prioridade: obrigatorio
+  porque: assina a mensagem e prova a origem
+  fontes:
+  - rfc6376
+  - g-dkim
+- id: EML-05
+  etapa: DNS
+  item: Publicar DMARC começando em p=none com relatório e subir para quarantine ou reject
+  prioridade: obrigatorio
+  porque: dá visibilidade antes de bloquear
+  fontes:
+  - rfc9989
+  - g-dmarc
+- id: EML-06
+  etapa: DNS
+  item: Incluir no SPF e no DKIM todo serviço que envia em nome do domínio (site, CRM, newsletter)
+  prioridade: obrigatorio
+  porque: envio esquecido falha na autenticação
+  fontes:
+  - g-sender
+- id: EML-07
+  etapa: Site
+  item: Enviar e-mails do site por SMTP autenticado, não pela função mail() do servidor
+  prioridade: recomendado
+  porque: e-mail sem autenticação vai para o spam
+  fontes: []
+- id: EML-08
+  etapa: DNS
+  item: Em domínios que não enviam e-mail, publicar SPF v=spf1 -all e DMARC p=reject
+  prioridade: recomendado
+  porque: impede falsificação do domínio parado
+  fontes:
+  - rfc7208
+  - rfc9989
+- id: EML-09
+  etapa: DNS
+  item: Publicar MTA-STS e TLS-RPT
+  prioridade: opcional
+  porque: exige TLS na entrega
+  fontes:
+  - rfc8461
+- id: EML-10
+  etapa: Teste
+  item: Enviar para Gmail e Outlook e conferir no cabeçalho spf=pass, dkim=pass e dmarc=pass
+  prioridade: obrigatorio
+  porque: a única prova é o cabeçalho
+  fontes:
+  - g-sender
+- id: EML-11
+  etapa: Envio em volume
+  item: Seguir as exigências para envio em volume (descadastro em um clique, taxa de spam baixa)
+  prioridade: recomendado
+  porque: sem isso o Gmail recusa a mensagem
+  fontes:
+  - g-sender
+- id: EML-12
+  etapa: Monitorar
+  item: Ler os relatórios de DMARC
+  prioridade: recomendado
+  porque: mostra quem envia em nome do domínio
+  fontes:
+  - rfc9989

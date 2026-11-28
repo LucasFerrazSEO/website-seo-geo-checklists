@@ -1,0 +1,73 @@
+id: PER
+slug: 15-performance-core-web-vitals
+titulo: Performance e Core Web Vitals
+pedido_original: false
+introducao: A parte de velocidade do site, medida com os limites publicados para Core Web Vitals.
+itens:
+- id: PER-01
+  etapa: Medir
+  item: Ler os dados de campo (relatório de Core Web Vitals, CrUX) e os de laboratório (PageSpeed Insights)
+  prioridade: obrigatorio
+  porque: campo é o que o usuário vive; laboratório explica
+  fontes:
+  - g-cwv
+  - crux
+  - psi
+- id: PER-02
+  etapa: Metas
+  item: Atingir LCP, INP e CLS na faixa boa no percentil 75
+  prioridade: obrigatorio
+  porque: são os limites publicados pelo Google
+  fontes:
+  - g-cwv
+- id: PER-03
+  etapa: Imagem
+  item: Não usar lazy-load na imagem do LCP e dar prioridade alta a ela
+  prioridade: recomendado
+  porque: a maior imagem precisa chegar primeiro
+  fontes:
+  - lcp
+- id: PER-04
+  etapa: Imagem
+  item: Definir largura e altura em toda imagem e embed
+  prioridade: obrigatorio
+  porque: evita pulo de layout (CLS)
+  fontes:
+  - g-cwv
+- id: PER-05
+  etapa: Imagem
+  item: Servir WebP ou AVIF com srcset
+  prioridade: recomendado
+  porque: arquivo menor no celular
+  fontes:
+  - g-images
+- id: PER-06
+  etapa: Entrega
+  item: Usar cache de página, cache de navegador e CDN
+  prioridade: recomendado
+  porque: reduz o tempo de resposta
+  fontes: []
+- id: PER-07
+  etapa: Scripts
+  item: Auditar scripts de terceiros e adiar o que não é crítico
+  prioridade: recomendado
+  porque: script de terceiro ocupa o navegador e piora o INP
+  fontes: []
+- id: PER-08
+  etapa: Fontes
+  item: Usar font-display e pré-carregar só a fonte principal
+  prioridade: recomendado
+  porque: evita texto invisível
+  fontes: []
+- id: PER-09
+  etapa: Servidor
+  item: Medir o TTFB e corrigir servidor ou cache
+  prioridade: recomendado
+  porque: sem resposta rápida nada mais adianta
+  fontes: []
+- id: PER-10
+  etapa: Rotina
+  item: Medir de novo a cada troca de tema ou plugin
+  prioridade: recomendado
+  porque: mudança pequena pesa
+  fontes: []

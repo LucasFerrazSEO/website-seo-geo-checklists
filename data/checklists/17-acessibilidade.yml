@@ -1,0 +1,83 @@
+id: ACE
+slug: 17-acessibilidade
+titulo: Acessibilidade
+pedido_original: false
+introducao: A régua é a WCAG 2.2 nível AA, e a Lei Brasileira de Inclusão exige acessibilidade em sites
+  de empresas.
+itens:
+- id: ACE-01
+  etapa: Texto
+  item: Garantir contraste mínimo de 4,5:1 no texto comum
+  prioridade: obrigatorio
+  porque: critério 1.4.3 da WCAG
+  fontes:
+  - wcag22
+- id: ACE-02
+  etapa: Texto
+  item: Declarar o idioma da página (lang="pt-BR")
+  prioridade: obrigatorio
+  porque: o leitor de tela pronuncia certo
+  fontes:
+  - wcag22
+- id: ACE-03
+  etapa: Imagem
+  item: Dar alt descritivo às imagens que informam e alt vazio às decorativas
+  prioridade: obrigatorio
+  porque: critério 1.1.1
+  fontes:
+  - wcag22
+- id: ACE-04
+  etapa: Navegação
+  item: Navegar tudo pelo teclado com foco visível
+  prioridade: obrigatorio
+  porque: quem não usa mouse precisa chegar a tudo
+  fontes:
+  - wcag22
+- id: ACE-05
+  etapa: Formulários
+  item: Dar rótulo visível a cada campo e mensagem de erro clara
+  prioridade: obrigatorio
+  porque: formulário inacessível perde contato
+  fontes:
+  - wcag22
+- id: ACE-06
+  etapa: Estrutura
+  item: Usar headings em ordem e regiões (header, main, nav, footer)
+  prioridade: recomendado
+  porque: leitor de tela navega por elas
+  fontes:
+  - wcag22
+- id: ACE-07
+  etapa: Mídia
+  item: Legendar os vídeos
+  prioridade: recomendado
+  porque: critério 1.2.2
+  fontes:
+  - wcag22
+- id: ACE-08
+  etapa: Layout
+  item: Conferir zoom de 200% e tela de 320 px sem rolagem lateral
+  prioridade: recomendado
+  porque: critérios 1.4.4 e 1.4.10
+  fontes:
+  - wcag22
+- id: ACE-09
+  etapa: Layout
+  item: Dar alvo de toque de pelo menos 24 por 24 pixels
+  prioridade: recomendado
+  porque: critério 2.5.8, novo na WCAG 2.2
+  fontes:
+  - wcag22
+- id: ACE-10
+  etapa: Teste
+  item: Testar com leitor de tela e com verificador automático
+  prioridade: recomendado
+  porque: o verificador acha só parte dos problemas
+  fontes: []
+- id: ACE-11
+  etapa: Declaração
+  item: Publicar declaração de acessibilidade com contato
+  prioridade: opcional
+  porque: canal para quem encontrar barreira
+  fontes:
+  - emag

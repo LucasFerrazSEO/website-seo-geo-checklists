@@ -1,0 +1,74 @@
+id: MED
+slug: 14-search-console-e-analytics
+titulo: Search Console e Analytics
+pedido_original: false
+introducao: Marketing, lançamento e manutenção dependem de medição montada direito desde o primeiro dia.
+itens:
+- id: MED-01
+  etapa: Search Console
+  item: Criar propriedade de domínio com verificação por DNS
+  prioridade: obrigatorio
+  porque: cobre todos os subdomínios e protocolos
+  fontes:
+  - gsc-verify
+- id: MED-02
+  etapa: Search Console
+  item: Enviar o sitemap
+  prioridade: obrigatorio
+  porque: acelera a descoberta
+  fontes:
+  - g-sitemap
+- id: MED-03
+  etapa: Search Console
+  item: Revisar os usuários com acesso
+  prioridade: recomendado
+  porque: acesso que sobrou é risco
+  fontes:
+  - gsc-verify
+- id: MED-04
+  etapa: Bing
+  item: Criar o Bing Webmaster Tools (dá para importar do Search Console)
+  prioridade: recomendado
+  porque: o Bing alimenta outros buscadores e assistentes
+  fontes:
+  - bing
+- id: MED-05
+  etapa: GA4
+  item: Criar a propriedade com filtro de tráfego interno e retenção de dados no máximo disponível
+  prioridade: recomendado
+  porque: dado interno distorce; retenção curta limita comparação
+  fontes:
+  - ga4-ret
+- id: MED-06
+  etapa: GA4
+  item: Marcar eventos-chave (formulário, WhatsApp, telefone)
+  prioridade: obrigatorio
+  porque: é o que mede orçamento
+  fontes:
+  - ga4-key
+- id: MED-07
+  etapa: GA4
+  item: Vincular o GA4 ao Search Console
+  prioridade: recomendado
+  porque: junta busca e comportamento
+  fontes:
+  - ga4-gsc
+- id: MED-08
+  etapa: Consentimento
+  item: Carregar as tags só depois do consentimento
+  prioridade: obrigatorio
+  porque: LGPD e o guia de cookies da ANPD
+  fontes:
+  - anpd-cookies
+- id: MED-09
+  etapa: Rotina
+  item: Padronizar UTMs
+  prioridade: recomendado
+  porque: origem coerente entre campanhas
+  fontes: []
+- id: MED-10
+  etapa: Rotina
+  item: Anotar publicações e atualizações para ler as quedas
+  prioridade: recomendado
+  porque: sem anotação, queda vira mistério
+  fontes: []

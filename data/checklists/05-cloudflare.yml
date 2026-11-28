@@ -1,0 +1,184 @@
+id: CFL
+slug: 05-cloudflare
+titulo: Configurar a Cloudflare
+pedido_original: true
+introducao: DNS, SSL, segurança e cache na ordem que não derruba o site, com o cuidado de não bloquear
+  robôs de busca e de IA sem querer.
+itens:
+- id: CFL-01
+  etapa: Conta e DNS
+  item: Criar a conta no nome do dono, com dois fatores e membros com papel próprio
+  prioridade: obrigatorio
+  porque: a Cloudflare passa a controlar o tráfego do site
+  fontes: []
+- id: CFL-02
+  etapa: Conta e DNS
+  item: Conferir a zona importada registro a registro antes de trocar os nameservers (MX, TXT de verificação,
+    subdomínios)
+  prioridade: obrigatorio
+  porque: registro esquecido derruba e-mail ou verificação
+  fontes: []
+- id: CFL-03
+  etapa: Conta e DNS
+  item: Trocar os nameservers no registrador e esperar a zona ficar ativa
+  prioridade: obrigatorio
+  porque: é o que liga a Cloudflare ao domínio
+  fontes: []
+- id: CFL-04
+  etapa: Conta e DNS
+  item: Decidir o que passa pelo proxy e o que fica só no DNS (MX e serviços que não são web ficam fora
+    do proxy)
+  prioridade: obrigatorio
+  porque: proxy em registro errado quebra o serviço
+  fontes:
+  - cf-proxy
+- id: CFL-05
+  etapa: Conta e DNS
+  item: Ativar o DNSSEC na Cloudflare e cadastrar o DS no registrador
+  prioridade: recomendado
+  porque: a ativação só vale com o DS no registro
+  fontes:
+  - cf-dnssec
+- id: CFL-06
+  etapa: SSL/TLS
+  item: Usar o modo Full (strict) com certificado válido na origem; nunca Flexible
+  prioridade: obrigatorio
+  porque: Flexible deixa o trecho até o servidor sem criptografia
+  fontes:
+  - cf-ssl
+- id: CFL-07
+  etapa: SSL/TLS
+  item: Ligar Always Use HTTPS
+  prioridade: obrigatorio
+  porque: manda todo acesso para HTTPS
+  fontes:
+  - cf-https
+- id: CFL-08
+  etapa: SSL/TLS
+  item: Ligar Automatic HTTPS Rewrites
+  prioridade: recomendado
+  porque: corrige recursos misturados em HTTP
+  fontes:
+  - cf-rewrites
+- id: CFL-09
+  etapa: SSL/TLS
+  item: Ligar HSTS só com o site todo em HTTPS, começando com max-age curto
+  prioridade: recomendado
+  porque: HSTS errado tranca visitantes fora do site
+  fontes:
+  - cf-hsts
+  - hsts-preload
+- id: CFL-10
+  etapa: SSL/TLS
+  item: Definir a versão mínima de TLS em 1.2
+  prioridade: recomendado
+  porque: versões antigas têm falhas conhecidas
+  fontes:
+  - cf-tls
+- id: CFL-11
+  etapa: Segurança
+  item: Criar regra personalizada do WAF para login e admin (desafio ou bloqueio por país ou IP)
+  prioridade: recomendado
+  porque: corta força bruta antes do servidor
+  fontes:
+  - cf-waf
+- id: CFL-12
+  etapa: Segurança
+  item: Restringir áreas administrativas a IPs conhecidos com regra personalizada (no lugar do antigo
+    Zone Lockdown)
+  prioridade: opcional
+  porque: só quem precisa enxerga o painel
+  fontes:
+  - cf-waf
+  - cf-lockdown
+- id: CFL-13
+  etapa: Segurança
+  item: Avaliar o Bot Fight Mode antes de ligar
+  prioridade: opcional
+  porque: pode afetar integrações e robôs legítimos
+  fontes:
+  - cf-bfm
+- id: CFL-14
+  etapa: Segurança
+  item: Conferir a configuração de bloqueio de robôs de IA e decidir quais liberar (busca) e quais bloquear
+    (treino)
+  prioridade: obrigatorio
+  porque: bloqueio padrão pode tirar o site das respostas de IA sem ninguém perceber
+  fontes:
+  - cf-ai
+- id: CFL-15
+  etapa: Segurança
+  item: Criar regra de limite de taxa para login e formulários
+  prioridade: opcional
+  porque: reduz abuso e spam
+  fontes:
+  - cf-rate
+- id: CFL-16
+  etapa: Velocidade e cache
+  item: 'Criar Cache Rules: estáticos em cache, admin, carrinho e área logada fora'
+  prioridade: obrigatorio
+  porque: cache em página logada mostra dado de um usuário para outro
+  fontes:
+  - cf-cache
+- id: CFL-17
+  etapa: Velocidade e cache
+  item: Ligar Early Hints
+  prioridade: opcional
+  porque: o navegador começa a baixar recursos antes
+  fontes:
+  - cf-early
+- id: CFL-18
+  etapa: Velocidade e cache
+  item: Ligar Cloudflare Fonts se o site usa Google Fonts
+  prioridade: opcional
+  porque: serve as fontes pelo próprio domínio
+  fontes:
+  - cf-fonts
+- id: CFL-19
+  etapa: Velocidade e cache
+  item: Testar o Rocket Loader antes de deixar ligado
+  prioridade: opcional
+  porque: pode quebrar scripts do site
+  fontes:
+  - cf-rocket
+- id: CFL-20
+  etapa: Velocidade e cache
+  item: Ligar Crawler Hints
+  prioridade: opcional
+  porque: avisa buscadores quando o conteúdo muda
+  fontes:
+  - cf-crawler
+- id: CFL-21
+  etapa: Velocidade e cache
+  item: Avaliar o Always Online
+  prioridade: opcional
+  porque: mostra uma cópia quando a origem cai, com limitações
+  fontes:
+  - cf-online
+- id: CFL-22
+  etapa: Velocidade e cache
+  item: Limpar o cache a cada publicação ou automatizar a limpeza
+  prioridade: recomendado
+  porque: evita servir versão velha
+  fontes: []
+- id: CFL-23
+  etapa: Scrape Shield
+  item: Conferir o Email Address Obfuscation, que vem ligado no cadastro, e desligar se quebrar algum
+    script
+  prioridade: opcional
+  porque: esconde e-mails de robôs coletores
+  fontes:
+  - cf-email
+- id: CFL-24
+  etapa: Scrape Shield
+  item: Ligar Hotlink Protection
+  prioridade: opcional
+  porque: impede outros sites de usar suas imagens e sua banda
+  fontes:
+  - cf-hotlink
+- id: CFL-25
+  etapa: Conferência
+  item: Conferir cabeçalhos (cf-cache-status) e testar login, formulário e carrinho depois de cada regra
+  prioridade: recomendado
+  porque: regra nova quebra fluxo sem dar erro visível
+  fontes: []

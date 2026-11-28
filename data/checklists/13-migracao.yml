@@ -1,0 +1,96 @@
+id: MIG
+slug: 13-migracao
+titulo: Migração de site, domínio ou hospedagem sem perder SEO
+pedido_original: false
+introducao: 'A operação que mais derruba tráfego orgânico. Leitura técnica complementar: checklist técnico
+  de migração em lucasferraz.com.'
+itens:
+- id: MIG-01
+  etapa: Antes
+  item: Fazer inventário de URLs (sitemap, páginas com cliques no Search Console, links externos, logs)
+  prioridade: obrigatorio
+  porque: URL fora do inventário fica sem redirect
+  fontes:
+  - g-move
+- id: MIG-02
+  etapa: Antes
+  item: Montar o mapa de redirect 1 para 1 (URL antiga para a nova equivalente)
+  prioridade: obrigatorio
+  porque: redirect para a Home vira soft 404
+  fontes:
+  - g-move
+- id: MIG-03
+  etapa: Antes
+  item: Registrar o ponto de partida (posições, cliques, páginas principais)
+  prioridade: recomendado
+  porque: sem base não se mede o impacto
+  fontes: []
+- id: MIG-04
+  etapa: Antes
+  item: Montar a homologação com noindex ou senha
+  prioridade: obrigatorio
+  porque: evita indexar a cópia
+  fontes: []
+- id: MIG-05
+  etapa: Antes
+  item: Manter título, conteúdo e dados estruturados das páginas que ranqueiam
+  prioridade: recomendado
+  porque: mudar tudo junto dificulta achar a causa da queda
+  fontes: []
+- id: MIG-06
+  etapa: Virada
+  item: Usar redirect 301 sem cadeias
+  prioridade: obrigatorio
+  porque: sinal de mudança permanente
+  fontes:
+  - g-move
+- id: MIG-07
+  etapa: Virada
+  item: Usar a ferramenta Mudança de endereço no Search Console (troca de domínio)
+  prioridade: obrigatorio
+  porque: avisa o Google da troca
+  fontes:
+  - g-coa
+- id: MIG-08
+  etapa: Virada
+  item: Atualizar links internos, canonical, hreflang e sitemap para as URLs novas
+  prioridade: obrigatorio
+  porque: sinal coerente acelera a troca
+  fontes:
+  - g-move
+- id: MIG-09
+  etapa: Virada
+  item: Manter os redirects por pelo menos 1 ano, como pede o guia de migração (a ferramenta Mudança de
+    endereço exige no mínimo 180 dias), e o domínio antigo registrado
+  prioridade: obrigatorio
+  porque: tirar cedo perde o sinal acumulado
+  fontes:
+  - g-move
+  - g-coa
+- id: MIG-10
+  etapa: Virada
+  item: 'Trocar só de hospedagem: baixar o TTL, copiar, testar pelo arquivo hosts, virar o DNS e manter
+    o servidor antigo alguns dias'
+  prioridade: recomendado
+  porque: troca sem queda
+  fontes: []
+- id: MIG-11
+  etapa: Depois
+  item: Acompanhar as duas propriedades no Search Console, 404 e rastreamento
+  prioridade: obrigatorio
+  porque: pega redirect que faltou
+  fontes:
+  - g-move
+- id: MIG-12
+  etapa: Depois
+  item: Atualizar Perfil da Empresa, redes e os principais links externos
+  prioridade: recomendado
+  porque: reduz dependência do redirect
+  fontes:
+  - gbp
+- id: MIG-13
+  etapa: Depois
+  item: Comparar com o ponto de partida em 30, 60 e 90 dias
+  prioridade: recomendado
+  porque: a migração se mede em meses
+  fontes: []

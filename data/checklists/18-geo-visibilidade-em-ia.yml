@@ -1,0 +1,77 @@
+id: GEO
+slug: 18-geo-visibilidade-em-ia
+titulo: GEO e visibilidade em IA (técnico)
+pedido_original: false
+introducao: A camada técnica para o site poder ser lido e citado por buscadores com IA. Entidade e prova
+  social estão nos checklists do repositório a-empresa-que-a-ia-recomenda. Nenhum item garante citação.
+itens:
+- id: GEO-01
+  etapa: Acesso
+  item: Decidir no robots.txt quais robôs de IA liberar, separando busca (OAI-SearchBot, Claude-SearchBot,
+    PerplexityBot) de treino
+  prioridade: obrigatorio
+  porque: bloquear robô de busca tira o site das respostas
+  fontes:
+  - openai-bots
+  - anthropic-bots
+  - perplexity-bots
+- id: GEO-02
+  etapa: Acesso
+  item: Conferir que a Cloudflare ou o WAF não bloqueiam esses robôs sem querer
+  prioridade: obrigatorio
+  porque: bloqueio na borda não aparece no robots.txt
+  fontes:
+  - cf-ai
+- id: GEO-03
+  etapa: Acesso
+  item: Entregar o conteúdo principal no HTML, sem depender de JavaScript
+  prioridade: recomendado
+  porque: vários robôs de IA não executam JavaScript
+  fontes: []
+- id: GEO-04
+  etapa: Google
+  item: Garantir que a página é indexável e pode ter snippet (não há requisito extra para AI Overviews
+    e AI Mode)
+  prioridade: obrigatorio
+  porque: é a regra publicada pelo Google
+  fontes:
+  - g-ai
+- id: GEO-05
+  etapa: Google
+  item: Evitar nosnippet e max-snippet:0 nas páginas que devem ser citadas
+  prioridade: recomendado
+  porque: essas diretivas também limitam os recursos de IA
+  fontes:
+  - g-ai
+- id: GEO-06
+  etapa: Entidade
+  item: Publicar Organization ou Person com sameAs coerentes
+  prioridade: recomendado
+  porque: ajuda a desambiguar a empresa
+  fontes:
+  - schema-org
+- id: GEO-07
+  etapa: Bing
+  item: Manter o site no Bing Webmaster Tools
+  prioridade: recomendado
+  porque: o índice do Bing alimenta assistentes
+  fontes:
+  - bing
+- id: GEO-08
+  etapa: Arquivos
+  item: Avaliar o llms.txt como opcional (proposta sem adoção declarada pelos buscadores)
+  prioridade: opcional
+  porque: custo baixo, efeito não comprovado
+  fontes: []
+- id: GEO-09
+  etapa: Medição
+  item: Medir citação com protocolo repetível e datado
+  prioridade: recomendado
+  porque: sem protocolo, a medição é anedota
+  fontes: []
+- id: GEO-10
+  etapa: Medição
+  item: Ler os logs para ver quais robôs de IA visitam o site
+  prioridade: opcional
+  porque: mostra o acesso real
+  fontes: []

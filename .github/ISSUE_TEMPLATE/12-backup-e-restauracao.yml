@@ -1,0 +1,55 @@
+name: 12 · Backup e restauração
+description: Base dos checklists de segurança, site hackeado e manutenção emergencial. Backup só conta depois do teste de
+  restauração.
+title: '[BKP] Backup e restauração: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Base dos checklists de segurança, site hackeado e manutenção emergencial. Backup só conta depois do teste de restauração.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/12-backup-e-restauracao.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/12-backup-e-restauracao.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Escopo
+    options:
+    - label: 'BKP-01 · Obrigatório. Listar o que entra: arquivos, banco, configurações, zona de DNS, regras da Cloudflare
+        e e-mails.'
+    - label: BKP-02 · Recomendado. Seguir a regra 3-2-1 (três cópias, duas mídias, uma fora do local).
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Frequência
+    options:
+    - label: BKP-03 · Recomendado. Definir a frequência pelo ritmo de mudança (diária para loja ou blog ativo).
+    - label: BKP-04 · Recomendado. Manter retenção de pelo menos 30 dias.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Onde
+    options:
+    - label: BKP-05 · Obrigatório. Guardar uma cópia fora do servidor e fora da conta da hospedagem.
+    - label: BKP-06 · Recomendado. Criptografar a cópia externa.
+- type: checkboxes
+  id: etapa-4
+  attributes:
+    label: Rotina
+    options:
+    - label: BKP-07 · Obrigatório. Fazer backup antes de toda atualização.
+    - label: BKP-08 · Recomendado. Configurar alerta de falha de backup.
+- type: checkboxes
+  id: etapa-5
+  attributes:
+    label: Restauração
+    options:
+    - label: BKP-09 · Obrigatório. Testar a restauração a cada trimestre em ambiente separado e cronometrar.
+    - label: BKP-10 · Recomendado. Escrever o passo a passo da restauração.
+    - label: BKP-11 · Recomendado. Exportar a zona de DNS e as configurações da Cloudflare.

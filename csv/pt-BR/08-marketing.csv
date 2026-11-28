@@ -1,0 +1,16 @@
+id,etapa,item,prioridade,porque,fontes,status
+MKT-01,Base,"Definir metas e indicadores (sessões orgânicas, conversões, custo por contato).",obrigatorio,Sem meta não se sabe se o marketing funciona.,,Não iniciada
+MKT-02,Base,Mapear quem aparece no Google e nas IAs para as buscas do negócio.,recomendado,Mostra o padrão do que já é escolhido.,,Não iniciada
+MKT-03,Base,"Montar o plano de conteúdo por intenção de busca, com calendário.",recomendado,Conteúdo sem plano repete assunto e canibaliza.,https://developers.google.com/search/docs/fundamentals/creating-helpful-content,Não iniciada
+MKT-04,Base,Criar e verificar o Perfil da Empresa no Google seguindo as diretrizes (negócio com atendimento local).,obrigatorio,É a vitrine no Maps e na busca local.,https://support.google.com/business/answer/3038177,Não iniciada
+MKT-05,Base,"Criar perfis nas redes com o mesmo nome, mesma descrição e link do site.",recomendado,Coerência de nome e dados reforça a entidade.,,Não iniciada
+MKT-06,SEO,Revisar o SEO técnico pelos checklists de criação e de performance.,recomendado,Base técnica antes de conteúdo.,,Não iniciada
+MKT-07,SEO,"Revisar título, headings, conteúdo e links internos de cada página.",recomendado,É o SEO da página.,https://developers.google.com/search/docs/fundamentals/seo-starter-guide,Não iniciada
+MKT-08,SEO,"Buscar links e menções em diretórios, parceiros e imprensa, sem comprar links.",obrigatorio,Comprar link que passa PageRank viola as políticas do Google.,https://developers.google.com/search/docs/essentials/spam-policies,Não iniciada
+MKT-09,SEO,Revisar conteúdo antigo a cada trimestre.,recomendado,Dado e preço velhos perdem confiança.,,Não iniciada
+MKT-10,GEO,Rodar o checklist de GEO e visibilidade em IA.,recomendado,Ser recomendado pelas IAs depende de base técnica e de entidade.,,Não iniciada
+MKT-11,E-mail,Montar lista de e-mail só com consentimento e descadastro em um clique.,recomendado,É exigência dos provedores para envio em volume.,https://support.google.com/a/answer/81126 https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm,Não iniciada
+MKT-12,Mídia paga,"Se houver mídia paga, medir pelo mesmo evento-chave do orgânico.",opcional,Permite comparar canais com a mesma régua.,https://support.google.com/analytics/answer/9267568,Não iniciada
+MKT-13,Medição,Usar UTMs padronizadas em campanhas e links externos.,recomendado,"Sem UTM a origem vira ""direto"".",,Não iniciada
+MKT-14,Medição,Gerar relatório mensal com o mesmo recorte.,recomendado,Comparação só vale com a mesma régua.,,Não iniciada
+MKT-15,Medição,Revisar o plano a cada trimestre com base no dado.,recomendado,"Substitui o ""ajustar conforme o necessário"" por uma data.",,Não iniciada

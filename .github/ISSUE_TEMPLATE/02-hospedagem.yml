@@ -1,0 +1,52 @@
+name: 02 · Contratar hospedagem
+description: Escolher pelo que o site precisa, contratar no nome do dono e deixar o acesso seguro desde o primeiro dia.
+title: '[HOS] Contratar hospedagem: '
+labels:
+- checklist
+body:
+- type: markdown
+  attributes:
+    value: 'Escolher pelo que o site precisa, contratar no nome do dono e deixar o acesso seguro desde o primeiro dia.
+
+
+      Marque cada item quando estiver feito. O porquê e a fonte de cada item estão em [checklists/pt-BR/02-hospedagem.md](https://github.com/LucasFerrazSEO/website-seo-geo-checklists/blob/main/checklists/pt-BR/02-hospedagem.md).'
+- type: input
+  id: site
+  attributes:
+    label: Site
+    placeholder: https://exemplo.com.br
+- type: checkboxes
+  id: etapa-1
+  attributes:
+    label: Requisitos
+    options:
+    - label: HOS-01 · Obrigatório. Definir o tipo (compartilhada, VPS, gerenciada ou estática) pelo tráfego e pela tecnologia
+        do site.
+    - label: HOS-02 · Obrigatório. Conferir se o plano roda as versões de PHP e banco que o CMS pede.
+    - label: HOS-03 · Recomendado. Conferir a localização do servidor e a latência para onde está o público.
+    - label: HOS-04 · Obrigatório. Conferir certificado TLS gratuito com renovação automática.
+    - label: 'HOS-05 · Obrigatório. Conferir o backup do plano: frequência, retenção, onde fica e se o cliente restaura sozinho.'
+    - label: HOS-06 · Recomendado. Conferir acesso por SFTP ou SSH (não FTP sem criptografia).
+    - label: HOS-07 · Recomendado. Ler os limites do contrato (CPU, memória, inodes, e-mails por hora).
+    - label: HOS-08 · Recomendado. Conferir canais e horário do suporte e se há garantia de disponibilidade por escrito.
+    - label: 'HOS-09 · Recomendado. Conferir proteção contra DDoS ou compatibilidade com proxy na frente (ex.: Cloudflare).'
+    - label: HOS-10 · Recomendado. Ler a política de cancelamento e de exportação dos arquivos.
+- type: checkboxes
+  id: etapa-2
+  attributes:
+    label: Contratação
+    options:
+    - label: HOS-11 · Obrigatório. Contratar no nome e no e-mail do dono do negócio.
+    - label: HOS-12 · Obrigatório. Ativar autenticação em dois fatores no painel.
+    - label: HOS-13 · Recomendado. Criar um usuário para cada pessoa ou fornecedor, sem dividir a senha principal.
+- type: checkboxes
+  id: etapa-3
+  attributes:
+    label: Configuração
+    options:
+    - label: HOS-14 · Recomendado. Desligar FTP sem TLS e usar SFTP ou SSH com chave.
+    - label: HOS-15 · Obrigatório. Instalar o certificado e testar HTTPS com e sem www.
+    - label: HOS-16 · Obrigatório. Selecionar uma versão de PHP com suporte ativo.
+    - label: HOS-17 · Recomendado. Desligar a listagem de diretórios.
+    - label: HOS-18 · Recomendado. Ligar logs de acesso e de erro com retenção.
+    - label: HOS-19 · Obrigatório. Ativar um backup fora do servidor, pelo checklist de backup.

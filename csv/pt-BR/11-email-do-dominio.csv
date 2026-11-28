@@ -1,0 +1,13 @@
+id,etapa,item,prioridade,porque,fontes,status
+EML-01,Provedor,Escolher o provedor de e-mail sem depender só da hospedagem compartilhada.,recomendado,E-mail da hospedagem cai junto com o site.,,Não iniciada
+EML-02,DNS,Configurar e testar os registros MX.,obrigatorio,É o que faz o e-mail chegar.,,Não iniciada
+EML-03,DNS,"Publicar um único registro SPF por domínio, com até 10 consultas de DNS.",obrigatorio,Dois SPF ou mais de 10 consultas fazem o SPF falhar.,https://www.rfc-editor.org/info/rfc7208,Não iniciada
+EML-04,DNS,"Ativar DKIM no provedor, com chave de 2048 bits quando suportado.",obrigatorio,Assina a mensagem e prova a origem.,https://www.rfc-editor.org/info/rfc6376 https://support.google.com/a/answer/180504,Não iniciada
+EML-05,DNS,Publicar DMARC começando em p=none com relatório e subir para quarantine ou reject.,obrigatorio,Dá visibilidade antes de bloquear.,https://www.rfc-editor.org/info/rfc9989 https://support.google.com/a/answer/10032169,Não iniciada
+EML-06,DNS,"Incluir no SPF e no DKIM todo serviço que envia em nome do domínio (site, CRM, newsletter).",obrigatorio,Envio esquecido falha na autenticação.,https://support.google.com/a/answer/81126,Não iniciada
+EML-07,Site,"Enviar e-mails do site por SMTP autenticado, não pela função mail() do servidor.",recomendado,E-mail sem autenticação vai para o spam.,,Não iniciada
+EML-08,DNS,"Em domínios que não enviam e-mail, publicar SPF v=spf1 -all e DMARC p=reject.",recomendado,Impede falsificação do domínio parado.,https://www.rfc-editor.org/info/rfc7208 https://www.rfc-editor.org/info/rfc9989,Não iniciada
+EML-09,DNS,Publicar MTA-STS e TLS-RPT.,opcional,Exige TLS na entrega.,https://www.rfc-editor.org/info/rfc8461,Não iniciada
+EML-10,Teste,"Enviar para Gmail e Outlook e conferir no cabeçalho spf=pass, dkim=pass e dmarc=pass.",obrigatorio,A única prova é o cabeçalho.,https://support.google.com/a/answer/81126,Não iniciada
+EML-11,Envio em volume,"Seguir as exigências para envio em volume (descadastro em um clique, taxa de spam baixa).",recomendado,Sem isso o Gmail recusa a mensagem.,https://support.google.com/a/answer/81126,Não iniciada
+EML-12,Monitorar,Ler os relatórios de DMARC.,recomendado,Mostra quem envia em nome do domínio.,https://www.rfc-editor.org/info/rfc9989,Não iniciada

@@ -1,0 +1,167 @@
+id: SIT
+slug: 03-criar-site
+titulo: Criar um site
+pedido_original: true
+introducao: Da estratégia ao site pronto para lançar, com SEO, acessibilidade e medição embutidos.
+itens:
+- id: SIT-01
+  etapa: Estratégia
+  item: Definir o objetivo do site e a conversão principal (formulário, WhatsApp, ligação, venda)
+  prioridade: obrigatorio
+  porque: sem conversão definida não há como medir se o site funciona
+  fontes: []
+- id: SIT-02
+  etapa: Estratégia
+  item: Definir o público e a intenção de busca de cada página principal
+  prioridade: recomendado
+  porque: cada página responde a uma pergunta de quem procura
+  fontes:
+  - g-starter
+- id: SIT-03
+  etapa: Estratégia
+  item: Fazer a pesquisa de palavras-chave e atribuir uma intenção por URL
+  prioridade: recomendado
+  porque: duas páginas para a mesma busca disputam entre si
+  fontes:
+  - g-starter
+- id: SIT-04
+  etapa: Estratégia
+  item: Desenhar a arquitetura de páginas e as URLs legíveis antes do layout
+  prioridade: obrigatorio
+  porque: mudar URL depois custa redirect e posição
+  fontes:
+  - g-url
+- id: SIT-05
+  etapa: Estratégia
+  item: Definir tom de voz e identidade da marca
+  prioridade: opcional
+  porque: texto e visual coerentes reforçam a marca
+  fontes: []
+- id: SIT-06
+  etapa: Conteúdo
+  item: Criar as páginas base (Home, Sobre, Serviços ou Produtos, Contato, Política de privacidade, Termos)
+  prioridade: obrigatorio
+  porque: são as páginas que todo visitante e todo robô procura
+  fontes: []
+- id: SIT-07
+  etapa: Conteúdo
+  item: Mostrar os dados da empresa (razão social, CNPJ, endereço, contato) no rodapé ou no Sobre
+  prioridade: recomendado
+  porque: obrigatório em comércio eletrônico e sinal de confiança nos demais
+  fontes:
+  - dec7962
+- id: SIT-08
+  etapa: Conteúdo
+  item: Escrever título e meta description únicos por página
+  prioridade: obrigatorio
+  porque: é o que aparece no resultado do Google
+  fontes:
+  - g-title
+- id: SIT-09
+  etapa: Conteúdo
+  item: Organizar o texto com headings que descrevem cada seção
+  prioridade: recomendado
+  porque: ajuda leitor, leitor de tela e buscador
+  fontes:
+  - g-starter
+  - wcag22
+- id: SIT-10
+  etapa: Conteúdo
+  item: Usar imagens com alt descritivo, largura e altura definidas e formato moderno
+  prioridade: recomendado
+  porque: acessibilidade, Google Imagens e estabilidade de layout
+  fontes:
+  - g-images
+- id: SIT-11
+  etapa: Conteúdo
+  item: Escrever conteúdo útil para pessoas, com autor e fonte quando houver dado
+  prioridade: obrigatorio
+  porque: é o critério que o Google declara para ranquear conteúdo
+  fontes:
+  - g-helpful
+- id: SIT-12
+  etapa: Técnico
+  item: Servir tudo em HTTPS com uma versão canônica (com ou sem www) e 301 para ela
+  prioridade: obrigatorio
+  porque: evita conteúdo duplicado e aviso de site inseguro
+  fontes:
+  - g-https
+- id: SIT-13
+  etapa: Técnico
+  item: Testar o site no celular como primeira versão
+  prioridade: obrigatorio
+  porque: o Google indexa pela versão de celular
+  fontes:
+  - g-mobile
+- id: SIT-14
+  etapa: Técnico
+  item: Publicar dados estruturados (Organization ou LocalBusiness) e validar no Teste de pesquisa aprimorada
+  prioridade: recomendado
+  porque: deixa explícito quem é a empresa
+  fontes:
+  - schema-org
+  - rich-test
+- id: SIT-15
+  etapa: Técnico
+  item: Publicar sitemap.xml com lastmod real e robots.txt sem bloquear CSS e JS
+  prioridade: obrigatorio
+  porque: o robô precisa achar e renderizar as páginas
+  fontes:
+  - g-sitemap
+  - g-robots
+- id: SIT-16
+  etapa: Técnico
+  item: Configurar os cabeçalhos de segurança pelo checklist de segurança
+  prioridade: recomendado
+  porque: HSTS, CSP e afins fecham ataques comuns no navegador
+  fontes:
+  - owasp-headers
+- id: SIT-17
+  etapa: Técnico
+  item: Atingir a faixa boa de Core Web Vitals nas páginas principais
+  prioridade: recomendado
+  porque: experiência de página medida pelo Google
+  fontes:
+  - g-cwv
+- id: SIT-18
+  etapa: Técnico
+  item: Configurar cache de página e otimização de imagem (no WordPress, por plugin ou tema)
+  prioridade: recomendado
+  porque: é o ganho de velocidade mais barato
+  fontes: []
+- id: SIT-19
+  etapa: Técnico
+  item: Seguir WCAG 2.2 nível AA nas páginas principais
+  prioridade: recomendado
+  porque: a lei brasileira exige acessibilidade em sites de empresas
+  fontes:
+  - wcag22
+  - lbi
+- id: SIT-20
+  etapa: Técnico
+  item: Proteger formulários contra spam e testar a entrega de cada um
+  prioridade: obrigatorio
+  porque: formulário que não entrega é venda perdida
+  fontes: []
+- id: SIT-21
+  etapa: Técnico
+  item: Criar página 404 útil que devolve status 404 de verdade
+  prioridade: recomendado
+  porque: status errado vira soft 404 no Search Console
+  fontes:
+  - g-status
+- id: SIT-22
+  etapa: Medição
+  item: Instalar GA4 com eventos-chave de conversão e verificar o Search Console, tudo depois do consentimento
+  prioridade: obrigatorio
+  porque: sem medição não há decisão; sem consentimento, risco de LGPD
+  fontes:
+  - ga4-key
+  - gsc-verify
+  - anpd-cookies
+- id: SIT-23
+  etapa: Medição
+  item: Instalar mapa de calor ou gravação de sessão
+  prioridade: opcional
+  porque: mostra onde o visitante trava
+  fontes: []

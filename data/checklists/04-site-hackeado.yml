@@ -1,0 +1,182 @@
+id: HCK
+slug: 04-site-hackeado
+titulo: Recuperar site hackeado
+pedido_original: true
+introducao: Conter, diagnosticar, limpar e recuperar a presença no Google, nessa ordem.
+itens:
+- id: HCK-01
+  etapa: Conter
+  item: Copiar arquivos, banco e logs antes de mexer em qualquer coisa
+  prioridade: obrigatorio
+  porque: é a evidência para achar a porta de entrada
+  fontes:
+  - nist-61
+  - certbr-inc
+- id: HCK-02
+  etapa: Conter
+  item: Colocar o site em manutenção (503) ou tirar do ar se estiver servindo malware ou phishing
+  prioridade: obrigatorio
+  porque: protege visitantes e reduz dano à reputação
+  fontes:
+  - g-hacked
+  - g-503
+- id: HCK-03
+  etapa: Conter
+  item: Trocar, de um dispositivo limpo, as senhas de registrador, hospedagem, CMS, SFTP ou SSH, banco
+    e e-mail
+  prioridade: obrigatorio
+  porque: com senha vazada, o invasor volta pela mesma porta
+  fontes:
+  - g-hacked
+- id: HCK-04
+  etapa: Conter
+  item: Encerrar sessões ativas e revogar chaves de API e tokens
+  prioridade: obrigatorio
+  porque: sessão aberta continua valendo depois da troca de senha
+  fontes: []
+- id: HCK-05
+  etapa: Conter
+  item: Avisar a hospedagem
+  prioridade: recomendado
+  porque: ela tem logs e às vezes ferramenta de limpeza
+  fontes: []
+- id: HCK-06
+  etapa: Conter
+  item: Conferir se o registrador e o DNS não foram alterados
+  prioridade: obrigatorio
+  porque: invasão no DNS desvia o site inteiro
+  fontes: []
+- id: HCK-07
+  etapa: Diagnosticar
+  item: Ler o relatório Problemas de segurança no Search Console e o status no Navegação segura
+  prioridade: obrigatorio
+  porque: mostra o que o Google viu e quais URLs foram marcadas
+  fontes:
+  - g-sec-report
+  - safe-browsing
+- id: HCK-08
+  etapa: Diagnosticar
+  item: 'Identificar o tipo: spam de SEO, redirecionamento, phishing, malware ou desfiguração'
+  prioridade: recomendado
+  porque: cada tipo tem limpeza própria
+  fontes:
+  - g-hacked
+- id: HCK-09
+  etapa: Diagnosticar
+  item: Procurar administradores desconhecidos no CMS, no servidor e no Search Console
+  prioridade: obrigatorio
+  porque: o invasor costuma deixar um acesso de volta
+  fontes:
+  - g-hacked
+- id: HCK-10
+  etapa: Diagnosticar
+  item: Comparar os arquivos do núcleo com a versão oficial (no WordPress, wp core verify-checksums)
+  prioridade: recomendado
+  porque: acha arquivo alterado sem olhar um por um
+  fontes:
+  - wpcli-checksums
+- id: HCK-11
+  etapa: Diagnosticar
+  item: Procurar arquivos alterados recentemente, PHP na pasta de uploads, .htaccess modificado e tarefas
+    agendadas estranhas
+  prioridade: recomendado
+  porque: são os esconderijos mais comuns
+  fontes: []
+- id: HCK-12
+  etapa: Diagnosticar
+  item: Ler os logs de acesso para achar a porta de entrada (plugin vulnerável, senha vazada, formulário)
+  prioridade: recomendado
+  porque: sem fechar a porta, a invasão volta
+  fontes:
+  - nist-61
+- id: HCK-13
+  etapa: Limpar
+  item: Restaurar um backup limpo anterior à invasão ou reinstalar núcleo, tema e plugins de fonte oficial
+  prioridade: obrigatorio
+  porque: arquivo limpo da fonte oficial é mais seguro que limpeza manual
+  fontes:
+  - wp-hardening
+- id: HCK-14
+  etapa: Limpar
+  item: Remover plugins e temas abandonados ou piratas
+  prioridade: obrigatorio
+  porque: código pirata costuma vir com porta dos fundos
+  fontes:
+  - wp-hardening
+- id: HCK-15
+  etapa: Limpar
+  item: Fechar a porta de entrada (atualizar, remover ou trocar o que foi explorado)
+  prioridade: obrigatorio
+  porque: é a diferença entre limpar e resolver
+  fontes: []
+- id: HCK-16
+  etapa: Limpar
+  item: Limpar o banco (usuários, opções e conteúdo com script injetado)
+  prioridade: obrigatorio
+  porque: a injeção costuma ficar no banco, não só nos arquivos
+  fontes:
+  - wp-hardening
+- id: HCK-17
+  etapa: Limpar
+  item: Trocar as chaves e salts do WordPress no wp-config.php
+  prioridade: obrigatorio
+  porque: derruba qualquer sessão que tenha sobrado
+  fontes:
+  - wp-config
+- id: HCK-18
+  etapa: Recuperar presença
+  item: Fazer as URLs de spam devolverem 404 ou 410 e, se preciso, pedir remoção temporária
+  prioridade: recomendado
+  porque: tira o lixo do resultado mais rápido
+  fontes:
+  - g-removals
+  - g-status
+- id: HCK-19
+  etapa: Recuperar presença
+  item: Pedir revisão no relatório Problemas de segurança depois da limpeza
+  prioridade: obrigatorio
+  porque: o aviso só sai depois da revisão
+  fontes:
+  - g-sec-report
+- id: HCK-20
+  etapa: Recuperar presença
+  item: Conferir sitemaps e usuários extras no Search Console
+  prioridade: obrigatorio
+  porque: invasor adiciona sitemap de spam e propriedade própria
+  fontes:
+  - g-hacked
+- id: HCK-21
+  etapa: Recuperar presença
+  item: Se o e-mail do domínio mandou spam, conferir listas de bloqueio e o DMARC
+  prioridade: recomendado
+  porque: reputação do e-mail cai junto com o site
+  fontes:
+  - rfc9989
+- id: HCK-22
+  etapa: Depois
+  item: Avaliar a comunicação à ANPD e aos titulares se houve dado pessoal exposto
+  prioridade: recomendado
+  porque: a LGPD obriga a comunicar incidente com risco relevante
+  fontes:
+  - lgpd
+  - anpd-incidente
+- id: HCK-23
+  etapa: Depois
+  item: Notificar o CERT.br se o site atacou terceiros
+  prioridade: opcional
+  porque: ajuda a conter a origem do ataque
+  fontes:
+  - certbr-inc
+- id: HCK-24
+  etapa: Depois
+  item: Registrar a linha do tempo, a causa e a correção
+  prioridade: recomendado
+  porque: o registro evita repetir o erro
+  fontes:
+  - nist-61
+- id: HCK-25
+  etapa: Depois
+  item: Fazer uma varredura de conferência 30 dias depois
+  prioridade: recomendado
+  porque: reinfecção costuma aparecer em semanas
+  fontes: []

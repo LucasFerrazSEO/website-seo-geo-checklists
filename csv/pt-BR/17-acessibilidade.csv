@@ -1,0 +1,12 @@
+id,etapa,item,prioridade,porque,fontes,status
+ACE-01,Texto,"Garantir contraste mínimo de 4,5:1 no texto comum.",obrigatorio,Critério 1.4.3 da WCAG.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-02,Texto,"Declarar o idioma da página (lang=""pt-BR"").",obrigatorio,O leitor de tela pronuncia certo.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-03,Imagem,Dar alt descritivo às imagens que informam e alt vazio às decorativas.,obrigatorio,Critério 1.1.1.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-04,Navegação,Navegar tudo pelo teclado com foco visível.,obrigatorio,Quem não usa mouse precisa chegar a tudo.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-05,Formulários,Dar rótulo visível a cada campo e mensagem de erro clara.,obrigatorio,Formulário inacessível perde contato.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-06,Estrutura,"Usar headings em ordem e regiões (header, main, nav, footer).",recomendado,Leitor de tela navega por elas.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-07,Mídia,Legendar os vídeos.,recomendado,Critério 1.2.2.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-08,Layout,Conferir zoom de 200% e tela de 320 px sem rolagem lateral.,recomendado,Critérios 1.4.4 e 1.4.10.,https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-09,Layout,Dar alvo de toque de pelo menos 24 por 24 pixels.,recomendado,"Critério 2.5.8, novo na WCAG 2.2.",https://www.w3.org/TR/WCAG22/,Não iniciada
+ACE-10,Teste,Testar com leitor de tela e com verificador automático.,recomendado,O verificador acha só parte dos problemas.,,Não iniciada
+ACE-11,Declaração,Publicar declaração de acessibilidade com contato.,opcional,Canal para quem encontrar barreira.,https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/modelo-de-acessibilidade,Não iniciada
