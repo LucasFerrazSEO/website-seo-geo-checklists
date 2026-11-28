@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # website-seo-geo-checklists
 
@@ -23,8 +23,9 @@ English version is planned.
 - [Priorities](#priorities)
 - [File formats](#file-formats)
 - [Building and validating](#building-and-validating)
-- [Related repositories](#related-repositories)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -107,17 +108,6 @@ python scripts/build.py --check     # fails if a generated file is out of date
 The GitHub Actions workflow runs the validation and the `--check` on every
 push and pull request, and the link check once a week.
 
-## Related repositories
-
-- [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips): `.htaccess`, `functions.php` and Cloudflare WAF rules that carry out several items of the security and Cloudflare checklists.
-- [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions): snippets for cleanup, images and login protection.
-- [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin): cookie consent for the LGPD checklist.
-- [a-empresa-que-a-ia-recomenda](https://github.com/LucasFerrazSEO/a-empresa-que-a-ia-recomenda): entity and social proof checklists, which the GEO checklist links to instead of repeating.
-- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check), [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list), [anti-citation-directives-check](https://github.com/LucasFerrazSEO/anti-citation-directives-check) and [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): tools for the GEO checklist.
-- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit), [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit) and [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): tools for building, launch and routine maintenance.
-- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): open source tools by task. The checklists name no paid tool and point here instead.
-- Technical reading on migrations: [checklist técnico de migração](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/) (pt-BR).
-
 ## Limitations
 
 - The checklists are general. They do not replace an audit of a specific
@@ -128,6 +118,25 @@ push and pull request, and the link check once a week.
   `data/sources.yml` record what could not be read in full (for example,
   Registro.br pages rendered by JavaScript).
 - The English version of the checklists is not written yet.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (glossary entry, Lucas Ferraz SEO): what an SEO audit covers across technical, on-page and off-page, and when to run one.
+- [Como fazer uma auditoria de SEO para aumentar vendas](https://lucasferrazseo.com/blog/seo-estrategico/como-fazer-uma-auditoria-de-seo/) (article on the Lucas Ferraz SEO blog): a step-by-step SEO audit with free tests.
+- [Checklist de migração de site SEO segundo o Google](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/) (article on lucasferraz.com): 301 map, canonical, sitemap, Change of Address and post-migration monitoring, in the order Google's documentation asks for.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips): Code snippets to harden a WordPress site: .htaccess rules, functions.php and Cloudflare WAF rules, no plugin.
+- [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions): Functions and features to add to a WordPress theme's functions.php.
+- [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin): Privacy and cookie notice for WordPress without a plugin.
+- [a-empresa-que-a-ia-recomenda](https://github.com/LucasFerrazSEO/a-empresa-que-a-ia-recomenda): Companion materials for the book *A Empresa que a IA Recomenda*: checklists, llms.txt, robots.txt and JSON-LD.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Contributing
 
