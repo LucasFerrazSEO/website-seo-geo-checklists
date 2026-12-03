@@ -12,6 +12,8 @@ primária em que se apoia (Google Search Central, Cloudflare Docs, OWASP,
 NIST, ICANN, CERT.br, W3C, WordPress, legislação brasileira). Item sem
 documentação oficial por trás aparece como boa prática.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Checklists](#checklists)

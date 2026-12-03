@@ -12,6 +12,8 @@ primary documentation it relies on (Google Search Central, Cloudflare Docs,
 OWASP, NIST, ICANN, CERT.br, W3C, WordPress, Brazilian law). An item with no
 official documentation behind it is labeled as good practice.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The checklists are written in **Brazilian Portuguese**, because several items
 depend on Brazilian rules (Registro.br, INPI, LGPD, the consumer code). An
 English version is planned.
