@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Limitações | Checklists gerais que não substituem a auditoria de um site específico, a orientação jurídica sobre a LGPD nem a resposta a incidente |
 | Licença | Conteúdo CC BY 4.0, código MIT |
 | Versão | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | `Cite this repository` (`CITATION.cff`), IDs estáveis de item como `DOM-07` |
 
 ## Sumário
