@@ -18,8 +18,26 @@ The checklists are written in **Brazilian Portuguese**, because several items
 depend on Brazilian rules (Registro.br, INPI, LGPD, the consumer code). An
 English version is planned.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Verifiable website, SEO and GEO checklists |
+| Who it is for | People who build and run websites |
+| Problem it solves | Knowing what to check from buying the domain to emergency maintenance, with each item backed by primary documentation or labeled as good practice |
+| What it includes | 20 checklists and 307 items with priority, one-line reason and primary source, in Markdown, CSV, JSON, GitHub issue forms and an interactive page |
+| Requirements | None to use, Python with PyYAML only to build and validate |
+| Content language | Brazilian Portuguese (English version planned) |
+| Related surfaces | Google Search, Google Search Console, Google Analytics, AI assistants (GEO checklist) |
+| Limitations | General checklists that do not replace an audit of a specific site, legal advice on the LGPD or incident response |
+| License | Content CC BY 4.0, code MIT |
+| Version | v1.0.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`), stable item IDs such as `DOM-07` |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Checklists](#checklists)
 - [How to use](#how-to-use)
 - [Priorities](#priorities)

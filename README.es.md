@@ -19,8 +19,26 @@ Los checklists están escritos en **portugués de Brasil**, porque varios
 ítems dependen de normas brasileñas (Registro.br, INPI, LGPD, el código de
 defensa del consumidor). Hay una versión en inglés planificada.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Checklists verificables de sitio web, SEO y GEO |
+| Para quién es | Quienes crean y mantienen sitios web |
+| Problema que resuelve | Saber qué revisar desde la compra del dominio hasta el mantenimiento de emergencia, con cada ítem respaldado por documentación primaria o marcado como buena práctica |
+| Qué incluye | 20 checklists y 307 ítems con prioridad, motivo en una línea y fuente primaria, en Markdown, CSV, JSON, formularios de issue de GitHub y una página interactiva |
+| Requisitos | Ninguno para usarlos, Python con PyYAML solo para generar y validar |
+| Idioma del contenido | Portugués de Brasil (versión en inglés planificada) |
+| Superficies relacionadas | Búsqueda de Google, Google Search Console, Google Analytics, asistentes de IA (checklist de GEO) |
+| Limitaciones | Checklists generales que no sustituyen la auditoría de un sitio concreto, la asesoría legal sobre la LGPD ni la respuesta a incidentes |
+| Licencia | Contenido CC BY 4.0, código MIT |
+| Versión | v1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`), ID estables de ítem como `DOM-07` |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Checklists](#checklists)
 - [Cómo usarlos](#cómo-usarlos)
 - [Prioridades](#prioridades)
