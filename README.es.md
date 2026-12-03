@@ -13,6 +13,8 @@ Search Central, Cloudflare Docs, OWASP, NIST, ICANN, CERT.br, W3C,
 WordPress, legislación brasileña). Un ítem sin documentación oficial detrás
 aparece como buena práctica.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Los checklists están escritos en **portugués de Brasil**, porque varios
 ítems dependen de normas brasileñas (Registro.br, INPI, LGPD, el código de
 defensa del consumidor). Hay una versión en inglés planificada.
