@@ -14,8 +14,26 @@ documentação oficial por trás aparece como boa prática.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Checklists verificáveis de site, SEO e GEO |
+| Para quem é | Quem cria e mantém sites |
+| Problema que resolve | Saber o que conferir da compra do domínio à manutenção de emergência, com cada item apoiado em documentação primária ou marcado como boa prática |
+| O que inclui | 20 checklists e 307 itens com prioridade, porquê em uma linha e fonte primária, em Markdown, CSV, JSON, formulários de issue do GitHub e uma página interativa |
+| Requisitos | Nenhum para usar, Python com PyYAML só para gerar e validar |
+| Idioma do conteúdo | Português do Brasil (versão em inglês planejada) |
+| Superfícies relacionadas | Busca do Google, Google Search Console, Google Analytics, assistentes de IA (checklist de GEO) |
+| Limitações | Checklists gerais que não substituem a auditoria de um site específico, a orientação jurídica sobre a LGPD nem a resposta a incidente |
+| Licença | Conteúdo CC BY 4.0, código MIT |
+| Versão | v1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`), IDs estáveis de item como `DOM-07` |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Checklists](#checklists)
 - [Como usar](#como-usar)
 - [Prioridades](#prioridades)
