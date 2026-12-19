@@ -13,7 +13,7 @@ Search Central, Cloudflare Docs, OWASP, NIST, ICANN, CERT.br, W3C,
 WordPress, legislación brasileña). Un ítem sin documentación oficial detrás
 aparece como buena práctica.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 Los checklists están escritos en **portugués de Brasil**, porque varios
 ítems dependen de normas brasileñas (Registro.br, INPI, LGPD, el código de
@@ -33,7 +33,7 @@ defensa del consumidor). Hay una versión en inglés planificada.
 | Limitaciones | Checklists generales que no sustituyen la auditoría de un sitio concreto, la asesoría legal sobre la LGPD ni la respuesta a incidentes |
 | Licencia | Contenido CC BY 4.0, código MIT |
 | Versión | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ID estables de ítem como `DOM-07` |
 
 ## Contenido
@@ -156,10 +156,8 @@ push y pull request, y la verificación de enlaces una vez por semana.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (entrada del glosario de Lucas Ferraz SEO): qué cubre una auditoría de SEO en los pilares técnico, on-page y off-page, y cuándo hacerla.
-- [Como fazer uma auditoria de SEO para aumentar vendas](https://lucasferrazseo.com/blog/seo-estrategico/como-fazer-uma-auditoria-de-seo/) (artículo del blog de Lucas Ferraz SEO): el paso a paso de una auditoría de SEO con pruebas gratuitas.
 - [Checklist de migração de site SEO segundo o Google](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/) (artículo en lucasferraz.com): mapa de 301, canonical, sitemap, Cambio de dirección y monitoreo posterior a la migración, en el orden que pide la documentación de Google.
 
 ## Cómo contribuir

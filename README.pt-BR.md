@@ -12,7 +12,7 @@ primária em que se apoia (Google Search Central, Cloudflare Docs, OWASP,
 NIST, ICANN, CERT.br, W3C, WordPress, legislação brasileira). Item sem
 documentação oficial por trás aparece como boa prática.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Limitações | Checklists gerais que não substituem a auditoria de um site específico, a orientação jurídica sobre a LGPD nem a resposta a incidente |
 | Licença | Conteúdo CC BY 4.0, código MIT |
 | Versão | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), IDs estáveis de item como `DOM-07` |
 
 ## Sumário
@@ -149,10 +149,8 @@ pull request, e a conferência de links uma vez por semana.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (verbete do glossário da Lucas Ferraz SEO): o que a auditoria de SEO cobre nos pilares técnico, on-page e off-page, e quando fazer.
-- [Como fazer uma auditoria de SEO para aumentar vendas](https://lucasferrazseo.com/blog/seo-estrategico/como-fazer-uma-auditoria-de-seo/) (artigo do blog da Lucas Ferraz SEO): o passo a passo da auditoria de SEO com testes grátis.
 - [Checklist de migração de site SEO segundo o Google](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/) (artigo no lucasferraz.com): mapa de 301, canonical, sitemap, Alteração de endereço e monitoramento pós-migração, na ordem da documentação do Google.
 
 ## Como contribuir
